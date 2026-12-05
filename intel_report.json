@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:08:27.421531+00:00",
+  "updated_at": "2026-12-05T20:14:46.835890+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -20,6 +20,12 @@
       "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
       "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
       "published": "Sat, 05 Dec 2026 19:27:35 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Leicester put five past non-league Dover to reach third round",
+      "summary": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
+      "published": "Sat, 05 Dec 2026 20:10:12 GMT"
     },
     {
       "source": "BBC Sport",
@@ -44,12 +50,6 @@
       "title": "Exeter upset League One Stevenage to reach FA Cup third round",
       "summary": "League Two Exeter reach the FA Cup third round with a 3-1 victory over League One Stevenage .",
       "published": "Sat, 05 Dec 2026 17:21:00 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Former Stockport County player Stokes  hits double to send Reading through",
-      "summary": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
-      "published": "Sat, 05 Dec 2026 17:30:38 GMT"
     },
     {
       "source": "BBC Sport",
@@ -83,7 +83,7 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Brentford vs Man City LIVE!",
+      "title": "Brentford and Man City pushing for opener LIVE!",
       "summary": "",
       "published": "Sat, 05 Dec 2026 18:30:00 GMT"
     },
@@ -104,6 +104,54 @@
       "title": "Gallagher Prem leaders Leicester edge Harlequins for fifth straight victory",
       "summary": "Gallagher Prem table toppers Leicester racked up a fifth win in a row after fighting back from 14-0 down to pip Harlequins 32-28 at Twickenham Stoop.",
       "published": "Sat, 05 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Man United record much-needed win over Coventry after day of fan protests",
+      "summary": "Manchester United completed a remarkable escape to victory as Mauricio Pochettino's side overcame a protesters' blockade and Coventry on their way to a vital 3-1 win in Saturday's heavily delayed Old Trafford fixture.",
+      "published": "Sat, 5 Dec 2026 14:59:40 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "1 arrest, 2 police officers injured after Man United fans block team bus",
+      "summary": "One man was arrested and two police officers were injured, police said, after protesting Manchester United fans blocked the team bus from leaving their training base.",
+      "published": "Sat, 5 Dec 2026 14:59:40 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Emma Hayes says 'developing' USWNT ready to rebound after Jamaica shock",
+      "summary": "U.S. women's national team coach Emma Hayes said her team needs to show resilience against Mexico on Saturday to put the historic 1-0 loss to Jamaica behind them.",
+      "published": "Sat, 5 Dec 2026 14:59:40 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "USL team Oakland Roots ceases operations, won't compete in 2027 season",
+      "summary": "USL Championship side Oakland Roots has ceased operations the league and team announced on Friday.",
+      "published": "Sat, 5 Dec 2026 14:59:40 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Ronaldo scores Al Nassr winner, moves closer to 1000-goal mark",
+      "summary": "Cristiano Ronaldo scored the only goal of the game as Al-Nassr earned a 1-0 win over Saudi Pro League title rivals Al Qadsiah.",
+      "published": "Sat, 5 Dec 2026 14:59:40 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Third-choice keeper Ulreich's heroics send depleted Bayern top of Bundesliga",
+      "summary": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
+      "published": "Sat, 5 Dec 2026 14:59:40 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "LAFC names Wilfried Nancy manager after MLS playoffs exit",
+      "summary": "Los Angeles FC has named Wilfried Nancy as its new manager the club announced on Friday.",
+      "published": "Sat, 5 Dec 2026 14:59:40 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+      "summary": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+      "published": "Sat, 5 Dec 2026 14:59:40 EST"
     },
     {
       "source": "Football | The Guardian",
