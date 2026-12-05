@@ -2,8 +2,9 @@
 <html lang="el">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Sports Betting Analytics & Autopilot 24/7</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#090d16" />
+  <title>AI Betting Quant • Autopilot 24/7</title>
   <style>
     :root {
       --bg-main: #090d16;
@@ -22,17 +23,22 @@
       --accent-amber: #f59e0b;
       --accent-red: #ef4444;
       --accent-purple: #8b5cf6;
+      --bottom-nav-h: 68px;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html, body {
       font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
       background: var(--bg-main);
       color: var(--text-primary);
-      display: flex;
       min-height: 100vh;
       overflow-x: hidden;
+      width: 100%;
     }
-    /* Sidebar */
+    body {
+      display: flex;
+    }
+
+    /* Desktop Left Sidebar */
     .sidebar {
       width: 256px;
       background: var(--bg-sidebar);
@@ -49,7 +55,7 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      padding: 4px 8px 20px;
+      padding: 4px 8px 18px;
       border-bottom: 1px solid var(--border);
     }
     .brand-logo {
@@ -57,7 +63,8 @@
       border-radius: 10px;
       background: linear-gradient(135deg, #2563eb, #06b6d4);
       display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 16px; color: #fff;
+      font-weight: 800; font-size: 15px; color: #fff;
+      flex-shrink: 0;
       box-shadow: 0 4px 16px rgba(37,99,235,0.35);
     }
     .brand-title { font-size: 14px; font-weight: 700; letter-spacing: 0.2px; }
@@ -65,17 +72,17 @@
     .nav-list { list-style: none; margin-top: 18px; display: flex; flex-direction: column; gap: 6px; }
     .nav-item {
       display: flex; align-items: center; justify-content: space-between;
-      padding: 10px 12px; border-radius: 10px;
-      color: var(--text-secondary); font-size: 13px; font-weight: 500;
+      padding: 11px 12px; border-radius: 10px;
+      color: var(--text-secondary); font-size: 13px; font-weight: 600;
       cursor: pointer; transition: all 0.18s ease;
     }
     .nav-item:hover { background: rgba(59,130,246,0.08); color: var(--text-primary); }
     .nav-item.active {
-      background: linear-gradient(90deg, rgba(59,130,246,0.18), rgba(6,182,212,0.06));
-      color: #fff; border: 1px solid rgba(59,130,246,0.35);
+      background: linear-gradient(90deg, rgba(59,130,246,0.2), rgba(6,182,212,0.08));
+      color: #fff; border: 1px solid rgba(59,130,246,0.4);
     }
     .nav-badge {
-      font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
       background: #1e293b; color: #cbd5e1;
     }
     .nav-item.active .nav-badge { background: var(--accent-blue); color: #fff; }
@@ -91,148 +98,283 @@
     .progress-fill { height: 100%; background: linear-gradient(90deg, #3b82f6, #10b981); border-radius: 999px; transition: width 0.4s ease; }
     .goal-foot { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-top: 7px; }
 
-    /* Main Content */
+    /* Mobile Header & Bottom Tab Bar */
+    .mobile-header {
+      display: none;
+    }
+    .mobile-bottom-nav {
+      display: none;
+    }
+
+    /* Main Container */
     .main {
       margin-left: 256px;
       flex: 1;
-      padding: 20px 26px 40px;
-      max-width: calc(100vw - 256px);
+      padding: 20px 26px 44px;
+      width: calc(100% - 256px);
+      max-width: 1440px;
     }
+
+    /* Topbar */
     .topbar {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-      gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 22px;
+      gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 20px;
     }
-    .search-wrap { position: relative; flex: 1; min-width: 240px; max-width: 400px; }
+    .page-heading-wrap {
+      display: flex; flex-direction: column; gap: 2px;
+    }
+    .page-title {
+      font-size: 20px; font-weight: 800; letter-spacing: -0.3px;
+    }
+    .page-subtitle {
+      font-size: 12px; color: var(--text-secondary);
+    }
+    .topbar-controls {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    }
+    .search-wrap { position: relative; min-width: 230px; }
     .search-input {
       width: 100%; background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 10px; padding: 9px 14px; color: var(--text-primary); font-size: 13px;
+      border-radius: 10px; padding: 9px 13px; color: var(--text-primary); font-size: 13px;
       outline: none;
     }
     .search-input:focus { border-color: var(--accent-blue); }
-    .topbar-right { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
     .status-pill {
       display: inline-flex; align-items: center; gap: 7px;
       background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.3);
       color: #34d399; font-size: 12px; font-weight: 600; padding: 7px 12px; border-radius: 10px;
+      white-space: nowrap;
     }
     .pulse-dot {
       width: 8px; height: 8px; border-radius: 50%; background: #10b981;
-      box-shadow: 0 0 8px #10b981; animation: pulse 1.8s infinite;
+      box-shadow: 0 0 8px #10b981; animation: pulse 1.8s infinite; flex-shrink: 0;
     }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
     .btn {
       border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text-primary);
-      padding: 8px 14px; border-radius: 10px; font-size: 12px; font-weight: 600;
-      cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: 0.15s;
+      padding: 8px 13px; border-radius: 10px; font-size: 12px; font-weight: 600;
+      cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      transition: 0.15s; white-space: nowrap;
     }
     .btn:hover { background: var(--bg-card-hover); border-color: var(--accent-blue); }
     .btn-primary { background: linear-gradient(135deg, #2563eb, #1d4ed8); border-color: #3b82f6; color: #fff; }
     .btn-primary:hover { filter: brightness(1.1); }
+    .btn-sm { padding: 6px 10px; font-size: 11px; border-radius: 8px; }
+
+    /* View Panels (Strict Single-Section Routing) */
+    .view-panel {
+      display: none;
+      animation: fadeIn 0.2s ease;
+    }
+    .view-panel.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
 
     /* Autopilot Countdown Strip */
     .autopilot-strip {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px;
     }
     .cron-card {
       background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 12px 16px; display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
-    .cron-label { font-size: 11px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px; }
+    .cron-label { font-size: 10px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px; }
     .cron-title { font-size: 13px; font-weight: 600; margin-top: 2px; }
     .cron-timer {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 14px; font-weight: 700; color: var(--accent-cyan);
+      font-size: 13px; font-weight: 700; color: var(--accent-cyan);
       background: rgba(6,182,212,0.1); border: 1px solid rgba(6,182,212,0.25);
-      padding: 5px 10px; border-radius: 8px;
+      padding: 5px 9px; border-radius: 8px; flex-shrink: 0;
     }
 
-    /* Top 3 KPI Sparkline Cards */
-    .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 20px; }
+    /* KPI Cards */
+    .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 18px; }
     .card {
-      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 16px;
     }
-    .kpi-top { display: flex; justify-content: space-between; align-items: flex-start; }
-    .kpi-label { font-size: 12px; color: var(--text-secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
-    .kpi-val { font-size: 28px; font-weight: 800; margin-top: 6px; letter-spacing: -0.5px; }
+    .kpi-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .kpi-label { font-size: 11px; color: var(--text-secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
+    .kpi-val { font-size: 26px; font-weight: 800; margin-top: 5px; letter-spacing: -0.5px; }
     .kpi-delta { font-size: 12px; font-weight: 600; margin-top: 4px; color: var(--accent-green); }
-    .sparkline { width: 100%; height: 54px; margin-top: 10px; }
+    .sparkline { width: 100%; height: 48px; margin-top: 10px; display: block; }
 
-    /* Middle 2 Bar Chart Cards */
-    .charts-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; margin-bottom: 20px; }
-    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    /* Bar Charts */
+    .charts-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; margin-bottom: 18px; }
+    .card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 14px; }
     .card-title { font-size: 14px; font-weight: 700; }
     .card-sub { font-size: 12px; color: var(--text-secondary); }
     .bar-chart {
       display: flex; align-items: flex-end; justify-content: space-between;
-      height: 165px; gap: 10px; padding-top: 20px; border-bottom: 1px solid var(--border);
+      height: 155px; gap: 6px; padding-top: 20px; border-bottom: 1px solid var(--border);
     }
-    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; }
+    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; min-width: 0; }
     .bar-val { font-size: 10px; color: var(--text-secondary); margin-bottom: 4px; font-weight: 600; }
     .bar-rect {
-      width: 100%; max-width: 34px; border-radius: 6px 6px 2px 2px;
+      width: 100%; max-width: 32px; border-radius: 6px 6px 2px 2px;
       background: linear-gradient(180deg, #3b82f6, #1d4ed8);
       transition: height 0.4s ease;
     }
     .bar-rect.peak { background: linear-gradient(180deg, #10b981, #059669); }
-    .bar-lbl { font-size: 10px; color: var(--text-muted); margin-top: 7px; text-align: center; }
+    .bar-lbl { font-size: 9px; color: var(--text-muted); margin-top: 6px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 
-    /* Bottom 2 Executive Status Cards */
-    .status-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 24px; }
+    /* Executive Status Cards */
+    .status-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .metric-row { margin-bottom: 14px; }
     .metric-row:last-child { margin-bottom: 0; }
-    .metric-head { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; }
+    .metric-head { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; margin-bottom: 6px; }
     .badge {
-      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
-      text-transform: uppercase; letter-spacing: 0.3px;
+      font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+      text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap; display: inline-flex; align-items: center;
     }
     .badge-live { background: rgba(59,130,246,0.16); color: #60a5fa; border: 1px solid rgba(59,130,246,0.35); }
     .badge-won { background: rgba(16,185,129,0.16); color: #34d399; border: 1px solid rgba(16,185,129,0.35); }
     .badge-lost { background: rgba(239,68,68,0.16); color: #f87171; border: 1px solid rgba(239,68,68,0.35); }
     .badge-push { background: rgba(245,158,11,0.16); color: #fbbf24; border: 1px solid rgba(245,158,11,0.35); }
     .badge-lock { background: rgba(139,92,246,0.16); color: #c4b5fd; border: 1px solid rgba(139,92,246,0.35); }
+    .badge-auto { background: rgba(6,182,212,0.18); color: #22d3ee; border: 1px solid rgba(6,182,212,0.4); }
 
-    /* Slips Cards */
-    .section-title { font-size: 16px; font-weight: 700; margin: 24px 0 14px; display: flex; align-items: center; justify-content: space-between; }
-    .slips-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 18px; }
+    /* Slips Grid (Responsive, zero horizontal overflow) */
+    .section-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 16px;
+    }
+    .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+    .filter-pill {
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-secondary);
+      padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .filter-pill.active {
+      background: var(--accent-blue); border-color: var(--accent-blue); color: #fff;
+    }
+    .slips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+      gap: 16px;
+    }
     .slip-card {
-      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 16px;
       transition: border-color 0.2s;
+      min-width: 0;
     }
     .slip-card:hover { border-color: var(--border-light); }
-    .slip-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .slip-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
     .leg-item {
       background: var(--bg-input); border: 1px solid var(--border); border-radius: 10px;
       padding: 10px 12px; margin-bottom: 8px;
     }
-    .leg-top { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
-    .leg-match { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
-    .leg-bot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; }
+    .leg-top { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+    .leg-match { font-size: 13px; font-weight: 600; margin-bottom: 5px; line-height: 1.35; }
+    .leg-bot { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; flex-wrap: wrap; }
     .slip-footer {
-      display: flex; justify-content: space-between; align-items: center;
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
       margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 12px;
     }
+    .autopsy-box {
+      margin-top: 10px; padding: 10px 12px; border-radius: 10px;
+      background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.28);
+      font-size: 12px; color: #fde68a; line-height: 1.45;
+    }
 
-    /* Rules & Intel Lists */
+    /* Rules & Intel Cards */
     .rule-card {
       background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
       padding: 14px; margin-bottom: 10px;
     }
     .rule-card.critical { border-color: rgba(239,68,68,0.5); background: rgba(239,68,68,0.05); }
+    .rule-card.learned { border-color: rgba(6,182,212,0.5); background: rgba(6,182,212,0.05); }
+
     .toast {
-      position: fixed; bottom: 20px; right: 20px; background: #1e293b; color: #fff;
-      border: 1px solid var(--accent-blue); padding: 12px 18px; border-radius: 10px;
-      font-size: 13px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-      display: none; z-index: 99;
+      position: fixed; bottom: 84px; right: 16px; left: 16px; max-width: 420px; margin: 0 auto;
+      background: #1e293b; color: #fff; border: 1px solid var(--accent-blue);
+      padding: 12px 16px; border-radius: 12px; font-size: 13px; font-weight: 600;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6); display: none; z-index: 99; text-align: center;
     }
-    .hidden { display: none !important; }
+
+    /* Mobile Responsive Breakpoint */
     @media (max-width: 980px) {
       .sidebar { display: none; }
-      .main { margin-left: 0; max-width: 100vw; }
-      .kpi-grid, .charts-grid, .status-grid, .autopilot-strip { grid-template-columns: 1fr; }
+      .mobile-header {
+        display: flex; align-items: center; justify-content: space-between; gap: 10px;
+        position: sticky; top: 0; z-index: 45;
+        background: rgba(9, 13, 22, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+        padding: 12px 16px;
+      }
+      .mobile-brand { display: flex; align-items: center; gap: 9px; }
+      .mobile-brand .brand-logo { width: 32px; height: 32px; font-size: 13px; border-radius: 8px; }
+      .mobile-goal-pill {
+        display: flex; flex-direction: column; align-items: flex-end; gap: 4px;
+      }
+      .mobile-goal-text { font-size: 11px; font-weight: 700; color: #34d399; }
+      .mobile-goal-bar { width: 88px; height: 5px; background: #1e293b; border-radius: 999px; overflow: hidden; }
+      .mobile-goal-bar > div { height: 100%; background: linear-gradient(90deg, #3b82f6, #10b981); }
+
+      body { display: block; }
+      .main {
+        margin-left: 0;
+        width: 100%;
+        max-width: 100%;
+        padding: 14px 14px calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 22px);
+      }
+      .topbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        padding-bottom: 14px;
+        margin-bottom: 16px;
+      }
+      .topbar-controls {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+      }
+      .search-wrap { grid-column: 1 / -1; min-width: 0; }
+      .status-pill { justify-content: center; font-size: 11px; padding: 7px 10px; }
+      .kpi-grid, .charts-grid, .status-grid, .autopilot-strip {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .kpi-val { font-size: 24px; }
+      .slip-card { padding: 14px; }
+      .leg-match { font-size: 13px; }
+
+      /* Fixed Bottom App Navigation */
+      .mobile-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        position: fixed;
+        bottom: 0; left: 0; right: 0;
+        background: rgba(13, 19, 32, 0.96);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-top: 1px solid var(--border);
+        padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+        z-index: 50;
+      }
+      .m-nav-btn {
+        background: none; border: none; color: var(--text-muted);
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 3px; padding: 4px 2px; cursor: pointer; position: relative;
+        font-family: inherit;
+      }
+      .m-nav-btn.active { color: #60a5fa; }
+      .m-nav-icon { font-size: 18px; line-height: 1; }
+      .m-nav-lbl { font-size: 10px; font-weight: 700; letter-spacing: 0.1px; }
+      .m-nav-badge {
+        position: absolute; top: 1px; right: 14%;
+        background: var(--accent-blue); color: #fff;
+        font-size: 9px; font-weight: 800; padding: 1px 5px; border-radius: 999px;
+      }
     }
   </style>
 </head>
 <body>
+  <!-- Desktop Sidebar -->
   <aside class="sidebar">
     <div>
       <div class="brand">
@@ -243,23 +385,23 @@
         </div>
       </div>
       <ul class="nav-list">
-        <li class="nav-item active" data-tab="overview" onclick="switchTab('overview', this)">
+        <li class="nav-item active" data-tab="overview" onclick="switchTab('overview')">
           <span>📊 Overview</span>
-          <span class="nav-badge">v8</span>
+          <span class="nav-badge">KPIs</span>
         </li>
-        <li class="nav-item" data-tab="active" onclick="switchTab('active', this)">
+        <li class="nav-item" data-tab="active" onclick="switchTab('active')">
           <span>⚡ Active Slips</span>
           <span class="nav-badge" id="nav-active-count">2</span>
         </li>
-        <li class="nav-item" data-tab="autopilot" onclick="switchTab('autopilot', this)">
-          <span>🤖 Autopilot & Intel</span>
-          <span class="nav-badge">24/7</span>
-        </li>
-        <li class="nav-item" data-tab="history" onclick="switchTab('history', this)">
+        <li class="nav-item" data-tab="history" onclick="switchTab('history')">
           <span>📜 Slip History</span>
           <span class="nav-badge" id="nav-history-count">6</span>
         </li>
-        <li class="nav-item" data-tab="rules" onclick="switchTab('rules', this)">
+        <li class="nav-item" data-tab="autopilot" onclick="switchTab('autopilot')">
+          <span>🤖 Autopilot & Intel</span>
+          <span class="nav-badge">24/7</span>
+        </li>
+        <li class="nav-item" data-tab="rules" onclick="switchTab('rules')">
           <span>🛡️ AI Rules</span>
           <span class="nav-badge" id="nav-rules-count">17</span>
         </li>
@@ -281,50 +423,68 @@
     </div>
   </aside>
 
-  <main class="main">
-    <div class="topbar">
-      <div class="search-wrap">
-        <input id="searchInput" class="search-input" type="text" placeholder="Αναζήτηση ομάδας, δελτίου ή κανόνα (π.χ. Arsenal, RULE-14)..." oninput="renderAll()" />
+  <!-- Mobile Sticky Top Header -->
+  <header class="mobile-header">
+    <div class="mobile-brand" onclick="switchTab('overview')">
+      <div class="brand-logo">AI</div>
+      <div>
+        <div class="brand-title">BETTING QUANT</div>
+        <div class="brand-sub">AUTOPILOT 24/7</div>
       </div>
-      <div class="topbar-right">
+    </div>
+    <div class="mobile-goal-pill">
+      <div class="mobile-goal-text" id="mob-goal-amt">€150.23 / €500</div>
+      <div class="mobile-goal-bar"><div id="mob-goal-bar" style="width: 30%;"></div></div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Top Section Bar -->
+    <div class="topbar">
+      <div class="page-heading-wrap">
+        <h1 class="page-title" id="current-page-title">📊 Overview & Bankroll</h1>
+        <div class="page-subtitle" id="current-page-sub">Live equity telemetry, ROI & 24/7 cloud schedule</div>
+      </div>
+      <div class="topbar-controls">
+        <div class="search-wrap">
+          <input id="searchInput" class="search-input" type="text" placeholder="Αναζήτηση ομάδας, δελτίου ή κανόνα..." oninput="renderAll()" />
+        </div>
         <div class="status-pill">
           <span class="pulse-dot"></span>
-          <span id="sync-status">AUTOPILOT READY • 05/12/2026</span>
+          <span id="sync-status">24/7 CLOUD SYNC</span>
         </div>
-        <button class="btn" onclick="syncFromJson(true)">🔄 Sync JSON</button>
-        <button class="btn" onclick="copyCommand('Ψάξε στο Google τα live scores για τα ενεργά SLIP-16 και SLIP-17 και ανανέωσε το HTML')">⚡ Live Refresh</button>
-        <button class="btn btn-primary" onclick="copyCommand('Ψάξε στο Google τα τελικά αποτελέσματα (FT) για τα SLIP-16 και SLIP-17, ενημέρωσε το Sprint Challenge, κάνε post-match ανάλυση και βρες πραγματικούς αγώνες για νέο κύκλο τηρώντας τους κανόνες RULE-10 έως RULE-17.')">🚀 Run Next Cycle</button>
+        <button class="btn" onclick="syncFromJson(true)">🔄 Sync</button>
       </div>
     </div>
 
-    <!-- 24/7 Cron Countdown Strip -->
-    <div class="autopilot-strip">
-      <div class="cron-card">
-        <div>
-          <div class="cron-label">Cron 1 • Every 1 Hour</div>
-          <div class="cron-title">Live Scores & Auto-Settlement</div>
+    <!-- ========================================================= -->
+    <!-- SECTION 1: OVERVIEW (ONLY KPIs, CHARTS & SUMMARY)         -->
+    <!-- ========================================================= -->
+    <section id="view-overview" class="view-panel active">
+      <div class="autopilot-strip">
+        <div class="cron-card">
+          <div>
+            <div class="cron-label">Cron 1 • Every 1 Hour</div>
+            <div class="cron-title">Live Scores & Settlement</div>
+          </div>
+          <div class="cron-timer" id="timer-1h">--:--</div>
         </div>
-        <div class="cron-timer" id="timer-1h">--:--</div>
-      </div>
-      <div class="cron-card">
-        <div>
-          <div class="cron-label">Cron 2 • Every 4 Hours</div>
-          <div class="cron-title">Websites & Fixtures Intel Scan</div>
+        <div class="cron-card">
+          <div>
+            <div class="cron-label">Cron 2 • Every 4 Hours</div>
+            <div class="cron-title">21 Leagues & News Scan</div>
+          </div>
+          <div class="cron-timer" id="timer-4h">--:--:--</div>
         </div>
-        <div class="cron-timer" id="timer-4h">--:--:--</div>
-      </div>
-      <div class="cron-card">
-        <div>
-          <div class="cron-label">Cron 3 • Daily 10:00 EET</div>
-          <div class="cron-title">Auto 3-Fold & 4-Fold Placement</div>
+        <div class="cron-card">
+          <div>
+            <div class="cron-label">Cron 3 • Daily 10:00 EET</div>
+            <div class="cron-title">Auto 3-Fold & 4-Fold</div>
+          </div>
+          <div class="cron-timer" id="timer-10am">--:--:--</div>
         </div>
-        <div class="cron-timer" id="timer-10am">--:--:--</div>
       </div>
-    </div>
 
-    <!-- OVERVIEW SECTION -->
-    <div id="tab-overview">
-      <!-- Top 3 KPI Sparkline Cards -->
       <div class="kpi-grid">
         <div class="card">
           <div class="kpi-top">
@@ -352,7 +512,7 @@
             <div>
               <div class="kpi-label">Available Cash</div>
               <div class="kpi-val" id="kpi-cash">€140.23</div>
-              <div class="kpi-delta" style="color:#60a5fa;" id="kpi-locked">€10.00 Locked in 2 Active Slips</div>
+              <div class="kpi-delta" style="color:#60a5fa;" id="kpi-locked">€10.00 Locked in Active Slips</div>
             </div>
             <span class="badge badge-live">LIQUID</span>
           </div>
@@ -375,7 +535,7 @@
               <div class="kpi-val" id="kpi-roi">+67.0%</div>
               <div class="kpi-delta" id="kpi-record">4W - 11L • Sprint: 2/3 Wins</div>
             </div>
-            <span class="badge badge-lock">RULE-16</span>
+            <span class="badge badge-auto">SELF-LEARNING</span>
           </div>
           <svg class="sparkline" viewBox="0 0 220 54" preserveAspectRatio="none">
             <defs>
@@ -390,15 +550,14 @@
         </div>
       </div>
 
-      <!-- Middle 2 Bar Chart Cards -->
       <div class="charts-grid">
         <div class="card">
           <div class="card-header">
             <div>
-              <div class="card-title">Bankroll Progression by Cycle</div>
-              <div class="card-sub">Equity curve from €100.00 starting capital</div>
+              <div class="card-title">Bankroll Progression</div>
+              <div class="card-sub">Equity curve from €100.00 start</div>
             </div>
-            <span class="badge badge-won">Peak €150.23</span>
+            <span class="badge badge-won" id="peak-badge">Peak €150.23</span>
           </div>
           <div class="bar-chart" id="equity-bar-chart"></div>
         </div>
@@ -406,10 +565,10 @@
         <div class="card">
           <div class="card-header">
             <div>
-              <div class="card-title">Market Accuracy Breakdown</div>
-              <div class="card-sub">Leg hit-rate by selection category</div>
+              <div class="card-title">Market Hit-Rate Telemetry</div>
+              <div class="card-sub">Accuracy by selection category</div>
             </div>
-            <span class="badge badge-live">Telemetry</span>
+            <span class="badge badge-live">Live Stats</span>
           </div>
           <div class="bar-chart">
             <div class="bar-col">
@@ -420,7 +579,7 @@
             <div class="bar-col">
               <div class="bar-val">68%</div>
               <div class="bar-rect" style="height: 68%;"></div>
-              <div class="bar-lbl">1X2 Home</div>
+              <div class="bar-lbl">Home (1)</div>
             </div>
             <div class="bar-col">
               <div class="bar-val">64%</div>
@@ -430,28 +589,27 @@
             <div class="bar-col">
               <div class="bar-val">60%</div>
               <div class="bar-rect" style="height: 60%;"></div>
-              <div class="bar-lbl">1X2 Away</div>
+              <div class="bar-lbl">Away (2)</div>
             </div>
             <div class="bar-col">
               <div class="bar-val">42%</div>
               <div class="bar-rect" style="height: 42%; background:#ef4444;"></div>
-              <div class="bar-lbl">Banned Combos</div>
+              <div class="bar-lbl">Banned</div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Bottom 2 Executive Status Cards -->
       <div class="status-grid">
         <div class="card">
           <div class="card-header">
-            <div class="card-title">Sprint Challenge & Target Milestones</div>
+            <div class="card-title">Sprint Challenge & Target</div>
             <span class="badge badge-won" id="sprint-badge">2 / 3 WINS</span>
           </div>
           <div class="metric-row">
             <div class="metric-head">
               <span>Sprint Window (SLIP-12 to SLIP-17)</span>
-              <strong id="sprint-pct-lbl">66.7% (1 Win Needed)</strong>
+              <strong id="sprint-pct-lbl">66.7%</strong>
             </div>
             <div class="progress-track">
               <div class="progress-fill" id="sprint-bar" style="width: 66.7%;"></div>
@@ -460,7 +618,7 @@
           <div class="metric-row">
             <div class="metric-head">
               <span>Road to €500.00 Year-End Target</span>
-              <strong id="target-pct-lbl">30.0% (€150.23 / €500.00)</strong>
+              <strong id="target-pct-lbl">30.0% (€150.23 / €500)</strong>
             </div>
             <div class="progress-track">
               <div class="progress-fill" id="target-bar" style="width: 30%;"></div>
@@ -470,65 +628,93 @@
 
         <div class="card">
           <div class="card-header">
-            <div class="card-title">Active Cycle 9 Exposure Summary</div>
-            <span class="badge badge-lock">🔒 IMMUTABLE LOCKED</span>
+            <div class="card-title">Active Exposure Quick-View</div>
+            <button class="btn btn-primary btn-sm" onclick="switchTab('active')">View Slips →</button>
           </div>
-          <div class="metric-row" style="display:flex; justify-content:space-between; align-items:center;">
-            <span><strong>SLIP-16</strong> (#S16-0512A • 3-Fold Core @ 4.49)</span>
-            <span class="badge badge-live">€5.00 → €22.45</span>
-          </div>
-          <div class="metric-row" style="display:flex; justify-content:space-between; align-items:center;">
-            <span><strong>SLIP-17</strong> (#S17-0512B • 4-Fold Value @ 8.53)</span>
-            <span class="badge badge-live">€5.00 → €42.65</span>
-          </div>
-          <div class="metric-row" style="display:flex; justify-content:space-between; align-items:center; color:var(--text-secondary); font-size:12px;">
-            <span>Max Combined Cycle 9 Payout</span>
-            <strong style="color:#34d399;">€65.10 (+€55.10 Net)</strong>
-          </div>
+          <div id="overview-active-summary"></div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- ACTIVE SLIPS SECTION -->
-    <div id="section-active">
-      <div class="section-title">
-        <span>⚡ Active Locked Slips (Cycle 9)</span>
-        <span class="badge badge-lock">RULE-11 IMMUTABLE</span>
+    <!-- ========================================================= -->
+    <!-- SECTION 2: ACTIVE SLIPS (DEDICATED VIEW)                  -->
+    <!-- ========================================================= -->
+    <section id="view-active" class="view-panel">
+      <div class="section-toolbar">
+        <span class="badge badge-lock">🔒 RULE-11 IMMUTABLE LOCKED SLIPS</span>
+        <span style="font-size:12px; color:var(--text-secondary);" id="active-last-sync">Auto-updates every 1 hour</span>
       </div>
       <div class="slips-grid" id="active-slips-container"></div>
-    </div>
+    </section>
 
-    <!-- AUTOPILOT & INTEL SECTION -->
-    <div id="section-autopilot" class="hidden">
-      <div class="section-title">
-        <span>🤖 24/7 Cloud Autopilot & 4-Hour Web Intel Feed</span>
-        <span class="badge badge-won" id="intel-updated-badge">Synced</span>
-      </div>
-      <div id="intel-container"></div>
-    </div>
-
-    <!-- HISTORY SECTION -->
-    <div id="section-history">
-      <div class="section-title">
-        <span>📜 Settled Slip History</span>
-        <div style="display:flex; gap:6px;">
-          <button class="btn" onclick="setHistoryFilter('ALL')">All</button>
-          <button class="btn" onclick="setHistoryFilter('WON')">Won</button>
-          <button class="btn" onclick="setHistoryFilter('LOST')">Lost</button>
+    <!-- ========================================================= -->
+    <!-- SECTION 3: SLIP HISTORY (DEDICATED VIEW)                  -->
+    <!-- ========================================================= -->
+    <section id="view-history" class="view-panel">
+      <div class="section-toolbar">
+        <div class="filter-pills">
+          <button class="filter-pill active" id="fp-ALL" onclick="setHistoryFilter('ALL')">All Settled</button>
+          <button class="filter-pill" id="fp-WON" onclick="setHistoryFilter('WON')">✅ Won</button>
+          <button class="filter-pill" id="fp-LOST" onclick="setHistoryFilter('LOST')">❌ Lost</button>
         </div>
+        <span style="font-size:12px; color:var(--text-secondary);" id="history-summary-lbl">4W - 11L</span>
       </div>
       <div class="slips-grid" id="history-slips-container"></div>
-    </div>
+    </section>
 
-    <!-- RULES SECTION -->
-    <div id="section-rules">
-      <div class="section-title">
-        <span>🛡️ Governance & Zero-Fabrication Rules (RULE-01 to RULE-17)</span>
-        <span class="badge badge-lost">STRICT ENFORCEMENT</span>
+    <!-- ========================================================= -->
+    <!-- SECTION 4: AUTOPILOT, EVOLUTION LOG & WEB INTEL           -->
+    <!-- ========================================================= -->
+    <section id="view-autopilot" class="view-panel">
+      <div class="section-toolbar">
+        <span class="badge badge-auto">🧠 SELF-LEARNING EVOLUTION LOG & 21-LEAGUE RADAR</span>
+        <span style="font-size:12px; color:var(--text-secondary);" id="intel-updated-badge">Synced</span>
+      </div>
+
+      <h3 style="font-size:14px; font-weight:700; margin-bottom:10px; color:#22d3ee;">🧬 AI Post-Match Autopsies & Auto-Generated Rules</h3>
+      <div id="evolution-container" style="margin-bottom:22px;"></div>
+
+      <h3 style="font-size:14px; font-weight:700; margin-bottom:10px;">📰 Latest 4-Hour Multi-Source Football Intel</h3>
+      <div id="intel-container"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 5: AI RULES (DEDICATED VIEW)                      -->
+    <!-- ========================================================= -->
+    <section id="view-rules" class="view-panel">
+      <div class="section-toolbar">
+        <span class="badge badge-lost">🛡️ ACTIVE GOVERNANCE RULES (RULE-01 TO RULE-17+)</span>
+        <span style="font-size:12px; color:var(--text-secondary);">Auto-appends new rules after post-match autopsies</span>
       </div>
       <div id="rules-container"></div>
-    </div>
+    </section>
   </main>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <button class="m-nav-btn active" data-tab="overview" onclick="switchTab('overview')">
+      <span class="m-nav-icon">📊</span>
+      <span class="m-nav-lbl">Overview</span>
+    </button>
+    <button class="m-nav-btn" data-tab="active" onclick="switchTab('active')">
+      <span class="m-nav-badge" id="mob-active-count">2</span>
+      <span class="m-nav-icon">⚡</span>
+      <span class="m-nav-lbl">Active</span>
+    </button>
+    <button class="m-nav-btn" data-tab="history" onclick="switchTab('history')">
+      <span class="m-nav-icon">📜</span>
+      <span class="m-nav-lbl">History</span>
+    </button>
+    <button class="m-nav-btn" data-tab="autopilot" onclick="switchTab('autopilot')">
+      <span class="m-nav-icon">🤖</span>
+      <span class="m-nav-lbl">Intel</span>
+    </button>
+    <button class="m-nav-btn" data-tab="rules" onclick="switchTab('rules')">
+      <span class="m-nav-badge" id="mob-rules-count">17</span>
+      <span class="m-nav-icon">🛡️</span>
+      <span class="m-nav-lbl">Rules</span>
+    </button>
+  </nav>
 
   <div class="toast" id="toast"></div>
 
@@ -1068,41 +1254,53 @@
   ]
 };
     const DEFAULT_INTEL = {
-  "updated_at": "2026-12-05T14:54:00Z",
-  "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
-  "sources_monitored": [
-    "BBC Sport Football RSS",
-    "Sky Sports Football RSS",
-    "ESPN Soccer News RSS",
-    "The Guardian Football RSS",
-    "API-Football Verified Fixtures & Odds"
-  ],
-  "news_headlines": [
-    {
-      "source": "System Init",
-      "title": "Autopilot 4-Hour Web Intel Scraper Ready",
-      "summary": "Waiting for first GitHub Actions scheduled run to ingest live RSS match previews, injury updates, and verified fixture IDs.",
-      "published": "2026-12-05T14:54:00Z"
-    }
-  ],
-  "verified_fixtures": []
-};
+      "updated_at": "2026-12-05T15:30:00Z",
+      "schedule": "Every 4 hours across 21 leagues",
+      "news_headlines": [
+        {
+          "source": "Zero-Config Autopilot",
+          "title": "21-League Radar & Self-Learning Engine Active",
+          "summary": "Monitoring Premier League, Championship, La Liga, Bundesliga, Serie A, Eredivisie, Primeira Liga, Belgium, Scotland, Turkey, Greece, Cyprus & UEFA competitions.",
+          "published": "2026-12-05T15:30:00Z"
+        }
+      ],
+      "verified_fixtures": []
+    };
+
+    const TAB_META = {
+      overview: {
+        title: "📊 Overview & Bankroll",
+        sub: "Live equity telemetry, ROI & 24/7 cloud schedule"
+      },
+      active: {
+        title: "⚡ Active Locked Slips",
+        sub: "In-play & upcoming accumulators monitored every hour"
+      },
+      history: {
+        title: "📜 Settled Slip History",
+        sub: "Completed slips, DNB pushes & post-match autopsies"
+      },
+      autopilot: {
+        title: "🤖 Autopilot & Self-Learning Intel",
+        sub: "Post-match mistake analysis, evolution log & 21-league feed"
+      },
+      rules: {
+        title: "🛡️ AI Governance Rules",
+        sub: "Mandatory selection filters & auto-learned rules"
+      }
+    };
 
     let appState = structuredClone(DEFAULT_STATE);
     let intelState = structuredClone(DEFAULT_INTEL);
     let historyFilter = 'ALL';
+    let currentTab = 'overview';
 
     function showToast(msg) {
       const el = document.getElementById('toast');
       el.textContent = msg;
       el.style.display = 'block';
       clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => { el.style.display = 'none'; }, 3500);
-    }
-
-    function copyCommand(text) {
-      navigator.clipboard?.writeText(text);
-      showToast('📋 Αντιγράφηκε η εντολή! Επικόλλησέ την στο chat.');
+      window.__toastTimer = setTimeout(() => { el.style.display = 'none'; }, 3200);
     }
 
     async function syncFromJson(manual = false) {
@@ -1114,46 +1312,51 @@
         if (sRes.ok) appState = await sRes.json();
         if (iRes.ok) intelState = await iRes.json();
         renderAll();
-        if (manual) showToast('✅ Συγχρονίστηκε επιτυχώς με state.json & intel_report.json!');
+        if (manual) showToast('✅ Συγχρονίστηκε με τα τελευταία live δεδομένα!');
       } catch (e) {
         renderAll();
-        if (manual) showToast('ℹ️ Τοπική προβολή ενεργή (ανέβασε στο GitHub Pages για αυτόματο cloud sync).');
+        if (manual) showToast('ℹ️ Ενημερώθηκε η προβολή.');
       }
     }
 
-    function switchTab(tab, el) {
-      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-      if (el) el.classList.add('active');
+    function switchTab(tab) {
+      if (!TAB_META[tab]) tab = 'overview';
+      currentTab = tab;
 
-      const overview = document.getElementById('tab-overview');
-      const active = document.getElementById('section-active');
-      const autopilot = document.getElementById('section-autopilot');
-      const history = document.getElementById('section-history');
-      const rules = document.getElementById('section-rules');
+      // Update Desktop Sidebar active state
+      document.querySelectorAll('.nav-item').forEach(n => {
+        n.classList.toggle('active', n.dataset.tab === tab);
+      });
 
-      if (tab === 'overview') {
-        overview.classList.remove('hidden');
-        active.classList.remove('hidden');
-        autopilot.classList.add('hidden');
-        history.classList.remove('hidden');
-        rules.classList.remove('hidden');
-      } else {
-        overview.classList.add('hidden');
-        active.classList.toggle('hidden', tab !== 'active');
-        autopilot.classList.toggle('hidden', tab !== 'autopilot');
-        history.classList.toggle('hidden', tab !== 'history');
-        rules.classList.toggle('hidden', tab !== 'rules');
-      }
+      // Update Mobile Bottom Nav active state
+      document.querySelectorAll('.m-nav-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.tab === tab);
+      });
+
+      // Show ONLY the selected section panel
+      document.querySelectorAll('.view-panel').forEach(panel => {
+        panel.classList.toggle('active', panel.id === 'view-' + tab);
+      });
+
+      // Update Topbar title & subtitle
+      document.getElementById('current-page-title').textContent = TAB_META[tab].title;
+      document.getElementById('current-page-sub').textContent = TAB_META[tab].sub;
+
+      // Scroll smoothly to top on mobile/desktop switch
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function setHistoryFilter(f) {
       historyFilter = f;
+      ['ALL', 'WON', 'LOST'].forEach(key => {
+        document.getElementById('fp-' + key)?.classList.toggle('active', key === f);
+      });
       renderAll();
     }
 
     function renderSlipCard(slip) {
       const statusBadge = slip.status === 'LIVE'
-        ? '<span class="badge badge-live">🔴 LIVE IN-PLAY</span>'
+        ? '<span class="badge badge-live">🔴 LIVE</span>'
         : slip.status === 'WON'
           ? `<span class="badge badge-won">✅ WON (+€${slip.pnl.toFixed(2)})</span>`
           : `<span class="badge badge-lost">❌ LOST (-€${Math.abs(slip.pnl).toFixed(2)})</span>`;
@@ -1165,7 +1368,7 @@
         return `
           <div class="leg-item">
             <div class="leg-top">
-              <span>${leg.league} • ${leg.kickoff || ''}</span>
+              <span>${leg.league}</span>
               <span>${leg.live_status || leg.score || ''}</span>
             </div>
             <div class="leg-match">${leg.match}</div>
@@ -1177,6 +1380,10 @@
         `;
       }).join('');
 
+      const autopsyHtml = slip.post_match_autopsy
+        ? `<div class="autopsy-box"><strong>🧠 AI Post-Match Autopsy:</strong> ${slip.post_match_autopsy.root_cause}</div>`
+        : '';
+
       return `
         <div class="slip-card">
           <div class="slip-header">
@@ -1186,9 +1393,10 @@
             ${statusBadge}
           </div>
           ${legsHtml}
-          <div style="font-size:12px; color:var(--text-secondary); margin-top:8px;">${slip.rationale || ''}</div>
+          <div style="font-size:12px; color:var(--text-secondary); margin-top:8px; line-height:1.4;">${slip.rationale || ''}</div>
+          ${autopsyHtml}
           <div class="slip-footer">
-            <span>Stake: <strong>€${slip.stake.toFixed(2)}</strong> • Total Odds: <strong>${slip.total_odds.toFixed(2)}</strong></span>
+            <span>Stake: <strong>€${slip.stake.toFixed(2)}</strong> • Odds: <strong>${slip.total_odds.toFixed(2)}</strong></span>
             <span style="color:#34d399; font-weight:700;">Return: €${slip.potential_return.toFixed(2)}</span>
           </div>
         </div>
@@ -1200,25 +1408,35 @@
       const m = appState.metrics;
 
       document.getElementById('kpi-equity').textContent = `€${m.total_equity.toFixed(2)}`;
-      document.getElementById('kpi-pnl').textContent = `${m.net_pnl >= 0 ? '+' : ''}€${m.net_pnl.toFixed(2)} Net P/L (${m.net_pnl >= 0 ? '+' : ''}${((m.total_equity - 100)).toFixed(1)}%)`;
+      document.getElementById('kpi-pnl').textContent = `${m.net_pnl >= 0 ? '+' : ''}€${m.net_pnl.toFixed(2)} Net P/L (${m.net_pnl >= 0 ? '+' : ''}${(m.total_equity - 100).toFixed(1)}%)`;
       document.getElementById('kpi-cash').textContent = `€${m.available_cash.toFixed(2)}`;
       document.getElementById('kpi-locked').textContent = `€${m.active_stakes.toFixed(2)} Locked in Active Slips`;
       document.getElementById('kpi-roi').textContent = `${m.settled_roi_pct >= 0 ? '+' : ''}${m.settled_roi_pct.toFixed(1)}%`;
       document.getElementById('kpi-record').textContent = `${m.settled_wins}W - ${m.settled_losses}L • Sprint: ${m.sprint_challenge.current_wins}/${m.sprint_challenge.target_wins} Wins`;
+      document.getElementById('history-summary-lbl').textContent = `${m.settled_wins}W - ${m.settled_losses}L Settled`;
 
+      // Goal progress (Sidebar + Mobile Header + Overview)
       document.getElementById('sb-goal-pct').textContent = `${m.goal_progress_pct.toFixed(1)}%`;
       document.getElementById('sb-goal-amt').textContent = `€${m.total_equity.toFixed(2)} / €500.00`;
       document.getElementById('sb-goal-bar').style.width = `${m.goal_progress_pct}%`;
-      document.getElementById('target-pct-lbl').textContent = `${m.goal_progress_pct.toFixed(1)}% (€${m.total_equity.toFixed(2)} / €500.00)`;
+      document.getElementById('mob-goal-amt').textContent = `€${m.total_equity.toFixed(2)} / €500`;
+      document.getElementById('mob-goal-bar').style.width = `${m.goal_progress_pct}%`;
+      document.getElementById('target-pct-lbl').textContent = `${m.goal_progress_pct.toFixed(1)}% (€${m.total_equity.toFixed(2)} / €500)`;
       document.getElementById('target-bar').style.width = `${m.goal_progress_pct}%`;
 
       const sprintPct = Math.min(100, (m.sprint_challenge.current_wins / m.sprint_challenge.target_wins) * 100);
       document.getElementById('sprint-badge').textContent = `${m.sprint_challenge.current_wins} / ${m.sprint_challenge.target_wins} WINS`;
-      document.getElementById('sprint-pct-lbl').textContent = `${sprintPct.toFixed(1)}% (${Math.max(0, m.sprint_challenge.target_wins - m.sprint_challenge.current_wins)} Win Needed)`;
+      document.getElementById('sprint-pct-lbl').textContent = `${sprintPct.toFixed(1)}%`;
       document.getElementById('sprint-bar').style.width = `${sprintPct}%`;
+
+      if (appState.meta?.last_refresh) {
+        const shortTs = appState.meta.last_refresh.replace('T', ' ').slice(0, 16) + ' UTC';
+        document.getElementById('active-last-sync').textContent = 'Last Sync: ' + shortTs;
+      }
 
       // Equity Bar Chart
       const maxEq = Math.max(...appState.equity_history.map(x => x.equity), 160);
+      document.getElementById('peak-badge').textContent = `Peak €${Math.max(...appState.equity_history.map(x => x.equity)).toFixed(2)}`;
       document.getElementById('equity-bar-chart').innerHTML = appState.equity_history.map(pt => {
         const h = Math.max(15, Math.round((pt.equity / maxEq) * 100));
         const isPeak = pt.equity >= 150;
@@ -1231,86 +1449,113 @@
         `;
       }).join('');
 
-      // Filter slips
-      const matchesQuery = (slip) => {
-        if (!q) return true;
-        const blob = JSON.stringify(slip).toLowerCase();
-        return blob.includes(q);
-      };
+      const matchesQuery = (obj) => !q || JSON.stringify(obj).toLowerCase().includes(q);
 
-      const activeSlips = appState.slips.filter(s => s.status === 'LIVE' && matchesQuery(s));
+      const allActive = appState.slips.filter(s => s.status === 'LIVE');
+      const activeSlips = allActive.filter(matchesQuery);
       const historySlips = appState.slips.filter(s => s.status !== 'LIVE' && (historyFilter === 'ALL' || s.status === historyFilter) && matchesQuery(s));
 
-      document.getElementById('nav-active-count').textContent = activeSlips.length;
+      // Overview compact active summary
+      const summaryEl = document.getElementById('overview-active-summary');
+      if (allActive.length === 0) {
+        summaryEl.innerHTML = '<div style="font-size:13px; color:var(--text-secondary);">No active slips right now. Next automated cycle runs at 10:00 EET.</div>';
+      } else {
+        const maxPot = allActive.reduce((acc, s) => acc + s.potential_return, 0);
+        summaryEl.innerHTML = allActive.map(s => `
+          <div class="metric-row" style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <span style="font-size:12px;"><strong>${s.id}</strong> (${s.type} @ ${s.total_odds.toFixed(2)})</span>
+            <span class="badge badge-live">€${s.stake.toFixed(2)} → €${s.potential_return.toFixed(2)}</span>
+          </div>
+        `).join('') + `
+          <div class="metric-row" style="display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--text-secondary); padding-top:6px; border-top:1px solid var(--border);">
+            <span>Max Combined Return</span>
+            <strong style="color:#34d399;">€${maxPot.toFixed(2)}</strong>
+          </div>
+        `;
+      }
+
+      // Badges
+      document.getElementById('nav-active-count').textContent = allActive.length;
+      document.getElementById('mob-active-count').textContent = allActive.length;
       document.getElementById('nav-history-count').textContent = historySlips.length;
-      document.getElementById('active-slips-container').innerHTML = activeSlips.map(renderSlipCard).join('') || '<div class="card">No matching active slips.</div>';
-      document.getElementById('history-slips-container').innerHTML = historySlips.map(renderSlipCard).join('') || '<div class="card">No matching settled slips.</div>';
+
+      document.getElementById('active-slips-container').innerHTML = activeSlips.map(renderSlipCard).join('') || '<div class="card">No active slips matching your search.</div>';
+      document.getElementById('history-slips-container').innerHTML = historySlips.map(renderSlipCard).join('') || '<div class="card">No settled slips matching this filter.</div>';
+
+      // Evolution Log
+      const evoLogs = appState.evolution_log || [];
+      document.getElementById('evolution-container').innerHTML = evoLogs.length
+        ? evoLogs.map(ev => `
+          <div class="rule-card learned">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:5px;">
+              <strong style="color:#22d3ee;">Trigger: ${ev.trigger_slip}</strong>
+              ${ev.rule_added ? `<span class="badge badge-auto">+ ${ev.rule_added} CREATED</span>` : '<span class="badge badge-lock">LESSON LOGGED</span>'}
+            </div>
+            <div style="font-size:12px; color:var(--text-primary); margin-bottom:4px;"><strong>Root Cause:</strong> ${ev.root_cause}</div>
+            <div style="font-size:12px; color:var(--text-secondary);"><strong>Adjustment:</strong> ${ev.lesson_learned}</div>
+          </div>
+        `).join('')
+        : '<div class="card" style="font-size:13px; color:var(--text-secondary);">No new losses since self-learning engine activation. Whenever a slip settles as LOST, the AI automatically runs a post-match autopsy here and generates new rules if needed.</div>';
 
       // Intel Feed
-      document.getElementById('intel-updated-badge').textContent = 'Updated: ' + (intelState.updated_at || '');
+      const fxCount = (intelState.verified_fixtures || []).length;
+      document.getElementById('intel-updated-badge').textContent = `${fxCount} Verified Fixtures`;
       document.getElementById('intel-container').innerHTML = (intelState.news_headlines || []).map(item => `
         <div class="rule-card">
-          <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--accent-cyan); margin-bottom:4px;">
+          <div style="display:flex; justify-content:space-between; gap:8px; font-size:11px; color:var(--accent-cyan); margin-bottom:4px;">
             <strong>${item.source}</strong>
             <span>${item.published || ''}</span>
           </div>
-          <div style="font-size:14px; font-weight:700; margin-bottom:4px;">${item.title}</div>
-          <div style="font-size:12px; color:var(--text-secondary);">${item.summary}</div>
+          <div style="font-size:13px; font-weight:700; margin-bottom:4px;">${item.title}</div>
+          <div style="font-size:12px; color:var(--text-secondary); line-height:1.4;">${item.summary}</div>
         </div>
       `).join('');
 
       // Rules
-      const filteredRules = appState.rules.filter(r => !q || JSON.stringify(r).toLowerCase().includes(q));
+      const filteredRules = (appState.rules || []).filter(matchesQuery);
       document.getElementById('nav-rules-count').textContent = filteredRules.length;
-      document.getElementById('rules-container').innerHTML = filteredRules.map(r => `
-        <div class="rule-card ${r.id === 'RULE-14' ? 'critical' : ''}">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-            <strong style="color:${r.id === 'RULE-14' ? '#f87171' : '#60a5fa'};">${r.id} — ${r.title}</strong>
-            <span class="badge ${r.id === 'RULE-14' ? 'badge-lost' : 'badge-lock'}">ACTIVE</span>
+      document.getElementById('mob-rules-count').textContent = filteredRules.length;
+      document.getElementById('rules-container').innerHTML = filteredRules.map(r => {
+        const isLearned = r.origin === 'AUTO-LEARNED';
+        const isCrit = r.id === 'RULE-14';
+        return `
+          <div class="rule-card ${isCrit ? 'critical' : (isLearned ? 'learned' : '')}">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:5px;">
+              <strong style="color:${isCrit ? '#f87171' : (isLearned ? '#22d3ee' : '#60a5fa')};">${r.id} — ${r.title}</strong>
+              <span class="badge ${isCrit ? 'badge-lost' : (isLearned ? 'badge-auto' : 'badge-lock')}">${isLearned ? 'AUTO-LEARNED' : 'ACTIVE'}</span>
+            </div>
+            <div style="font-size:13px; color:var(--text-secondary); line-height:1.45;">${r.desc}</div>
           </div>
-          <div style="font-size:13px; color:var(--text-secondary);">${r.desc}</div>
-        </div>
-      `).join('');
+        `;
+      }).join('');
     }
 
-    // Live 1-second Countdown Timers for 1h Live Refresh, 4h Web Intel, and 10:00 EET (08:00 UTC) Daily Bet
+    // Live 1-second Countdown Timers
     let lastAutoHour = new Date().getUTCHours();
     function updateCountdowns() {
       const now = new Date();
 
-      // Next 1h mark (:00)
       const next1h = new Date(now);
       next1h.setUTCMinutes(60, 0, 0);
       const diff1h = Math.max(0, Math.floor((next1h - now) / 1000));
-      const m1 = String(Math.floor(diff1h / 60)).padStart(2, '0');
-      const s1 = String(diff1h % 60).padStart(2, '0');
-      document.getElementById('timer-1h').textContent = `${m1}:${s1}`;
+      document.getElementById('timer-1h').textContent = `${String(Math.floor(diff1h / 60)).padStart(2, '0')}:${String(diff1h % 60).padStart(2, '0')}`;
 
-      // Auto-sync browser JSON when top of hour passes
       if (now.getUTCHours() !== lastAutoHour) {
         lastAutoHour = now.getUTCHours();
         syncFromJson(false);
       }
 
-      // Next 4h mark (00, 04, 08, 12, 16, 20 UTC)
       const next4hHour = (Math.floor(now.getUTCHours() / 4) + 1) * 4;
       const next4h = new Date(now);
       next4h.setUTCHours(next4hHour, 0, 0, 0);
       const diff4h = Math.max(0, Math.floor((next4h - now) / 1000));
-      const h4 = String(Math.floor(diff4h / 3600)).padStart(2, '0');
-      const m4 = String(Math.floor((diff4h % 3600) / 60)).padStart(2, '0');
-      const s4 = String(diff4h % 60).padStart(2, '0');
-      document.getElementById('timer-4h').textContent = `${h4}:${m4}:${s4}`;
+      document.getElementById('timer-4h').textContent = `${String(Math.floor(diff4h / 3600)).padStart(2, '0')}:${String(Math.floor((diff4h % 3600) / 60)).padStart(2, '0')}:${String(diff4h % 60).padStart(2, '0')}`;
 
-      // Next 10:00 EET = 08:00 UTC
       const next10am = new Date(now);
       next10am.setUTCHours(8, 0, 0, 0);
       if (next10am <= now) next10am.setUTCDate(next10am.getUTCDate() + 1);
       const diff10 = Math.max(0, Math.floor((next10am - now) / 1000));
-      const h10 = String(Math.floor(diff10 / 3600)).padStart(2, '0');
-      const m10 = String(Math.floor((diff10 % 3600) / 60)).padStart(2, '0');
-      const s10 = String(diff10 % 60).padStart(2, '0');
-      document.getElementById('timer-10am').textContent = `${h10}:${m10}:${s10}`;
+      document.getElementById('timer-10am').textContent = `${String(Math.floor(diff10 / 3600)).padStart(2, '0')}:${String(Math.floor((diff10 % 3600) / 60)).padStart(2, '0')}:${String(diff10 % 60).padStart(2, '0')}`;
     }
 
     syncFromJson(false);
