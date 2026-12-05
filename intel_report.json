@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:14:46.835890+00:00",
+  "updated_at": "2026-12-05T20:46:11.068630+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -20,6 +20,12 @@
       "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
       "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
       "published": "Sat, 05 Dec 2026 19:27:35 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+      "summary": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
+      "published": "Sat, 05 Dec 2026 20:32:02 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,10 +58,16 @@
       "published": "Sat, 05 Dec 2026 17:21:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
-      "summary": "Xabi Alonso says Chelsea produced their \"most complete performance of the year\" in a dominant 3-0 win against Liverpool at Stamford Bridge.",
-      "published": "Sat, 05 Dec 2026 16:36:06 GMT"
+      "source": "SkySports | News",
+      "title": "200 days until Women's World Cup 2027: What shape are England in?",
+      "summary": "England have secured their place at World Cup 2027. With just over 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go deep in the competition?",
+      "published": "Sat, 05 Dec 2026 20:10:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Ireland seal 2027 Women's World Cup spot",
+      "summary": "The Republic of Ireland are through to their second consecutive Women's World Cup as a record crowd in Dublin enjoyed a 2-0 win over Poland that wrapped up a 3-0 aggregate win.",
+      "published": "Sat, 05 Dec 2026 20:04:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -94,75 +106,15 @@
       "published": "Sat, 05 Dec 2026 17:09:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Palace crumble again to surrender three-goal lead at Villa",
-      "summary": "Crystal Palace suffered a second late collapse in four days as they conspired to blow a three-goal lead in the final 16 minutes and draw 3-3 at Aston Villa to remain rooted to the bottom of the Premier League.",
-      "published": "Sat, 05 Dec 2026 17:25:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Gallagher Prem leaders Leicester edge Harlequins for fifth straight victory",
-      "summary": "Gallagher Prem table toppers Leicester racked up a fifth win in a row after fighting back from 14-0 down to pip Harlequins 32-28 at Twickenham Stoop.",
-      "published": "Sat, 05 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Man United record much-needed win over Coventry after day of fan protests",
-      "summary": "Manchester United completed a remarkable escape to victory as Mauricio Pochettino's side overcame a protesters' blockade and Coventry on their way to a vital 3-1 win in Saturday's heavily delayed Old Trafford fixture.",
-      "published": "Sat, 5 Dec 2026 14:59:40 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "1 arrest, 2 police officers injured after Man United fans block team bus",
-      "summary": "One man was arrested and two police officers were injured, police said, after protesting Manchester United fans blocked the team bus from leaving their training base.",
-      "published": "Sat, 5 Dec 2026 14:59:40 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Emma Hayes says 'developing' USWNT ready to rebound after Jamaica shock",
-      "summary": "U.S. women's national team coach Emma Hayes said her team needs to show resilience against Mexico on Saturday to put the historic 1-0 loss to Jamaica behind them.",
-      "published": "Sat, 5 Dec 2026 14:59:40 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "USL team Oakland Roots ceases operations, won't compete in 2027 season",
-      "summary": "USL Championship side Oakland Roots has ceased operations the league and team announced on Friday.",
-      "published": "Sat, 5 Dec 2026 14:59:40 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Ronaldo scores Al Nassr winner, moves closer to 1000-goal mark",
-      "summary": "Cristiano Ronaldo scored the only goal of the game as Al-Nassr earned a 1-0 win over Saudi Pro League title rivals Al Qadsiah.",
-      "published": "Sat, 5 Dec 2026 14:59:40 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Third-choice keeper Ulreich's heroics send depleted Bayern top of Bundesliga",
-      "summary": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
-      "published": "Sat, 5 Dec 2026 14:59:40 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "LAFC names Wilfried Nancy manager after MLS playoffs exit",
-      "summary": "Los Angeles FC has named Wilfried Nancy as its new manager the club announced on Friday.",
-      "published": "Sat, 5 Dec 2026 14:59:40 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
-      "summary": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
-      "published": "Sat, 5 Dec 2026 14:59:40 EST"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "Brentford v Manchester City: Premier League – live",
       "summary": "<p>⚽ Premier League updates from the 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top sco",
-      "published": "Sat, 05 Dec 2026 19:59:42 GMT"
+      "published": "Sat, 05 Dec 2026 20:29:23 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay",
-      "summary": "<p>“Not ideal” was Mauricio Pochettino’s pithy take on being stuck at Manchester United’s Carrington training base for “three and a half hours trying to get out” after protesters against the ownership <a href=\"https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-groun",
+      "summary": "<p>“Not ideal” was Mauricio Pochettino’s pithy take on being stuck at Manchester United’s Carrington training base for “three and a half hours trying to get out” after protesters against the ownership blockaded the team bus from departing.</p><p>The bottom line was the players finally arrived at Old Trafford for the de",
       "published": "Sat, 05 Dec 2026 18:45:25 GMT"
     },
     {
@@ -173,9 +125,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
-      "summary": "<p>A performance of real conviction and verve against a flagging Liverpool offers a turning point for a manager finally arriving at his most potent XI</p><p>It’s remarkable the difference three days can make. In the fourth minute of added time against Crystal Palace on Wednesday, Xabi Alonso was facing a fourth straigh",
-      "published": "Sat, 05 Dec 2026 17:59:26 GMT"
+      "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+      "summary": "<p>Xabi Alonso is remembered at Liverpool as a player who always made the right decision. The Spaniard’s start to life as a manager in England has been less sure-footed, but every career has its low points and Chelsea will feel better about having Alonso in the dugout after watching him produce his best coaching perfor",
+      "published": "Sat, 05 Dec 2026 14:39:32 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Wilcox’s fall proves denizens of directors’ box are just as expendable as managers | Jonathan Wilson",
+      "summary": "<p>Bulwark protecting club owners from blame now extends beyond the woebegone figure in the dugout</p><p>“I’ll tell you the easiest fackin’ job of the fackin’ lot,” a respected former player said to me a couple of weeks ago. He had done a lot of jobs: he’d been a scout, a coach, a manager, a director of football and a ",
+      "published": "Sat, 05 Dec 2026 20:00:34 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -186,7 +144,7 @@
     {
       "source": "Football | The Guardian",
       "title": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
-      "summary": "<ul><li><p>League Two Exeter beat League One side 3-1</p></li><li><p>Shrewsbury surprise Burton; Orient win shootout</p></li></ul><p><strong>Exeter’s</strong> manager, Matt Taylor, hailed his side for a superb performance in knocking League One <strong>Stevenage</strong> out of the FA Cup with a 3-1 win at St James Par",
+      "summary": "<ul><li><p>League Two Exeter beat League One side 3-1</p></li><li><p>Leicester cruise through with 5-0 win at Dover</p></li></ul><p><strong>Exeter’s</strong> manager, Matt Taylor, hailed his side for a superb performance in knocking League One <strong>Stevenage</strong> out of the FA Cup with a 3-1 win at St James Park",
       "published": "Sat, 05 Dec 2026 19:15:48 GMT"
     },
     {
@@ -194,26 +152,9 @@
       "title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
       "summary": "<p>Daniel Farke wants Leeds fans to dream of a European tour next season and Dominic Calvert-Lewin is the man aiming to make it a reality. The striker’s injury-time header on Saturday earned victory despite an underwhelming performance, but few here will be concerned by the artistic merit that went into the result.</p>",
       "published": "Sat, 05 Dec 2026 17:07:53 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Gourna-Douath and Belloumi strike as Hull end Bournemouth’s unbeaten run",
-      "summary": "<p>Lucas Gourna-Douath scored his first Hull goal as the visitors ended Bournemouth’s 12-match unbeaten run with a surprise victory. Mohamed Belloumi was also on target in the second half to help the visitors continue to defy the pundits who said they were certainties for relegation. They now have 21 points and this wa",
-      "published": "Sat, 05 Dec 2026 17:28:30 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:por.1:401885382",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-05T20:30Z",
-      "home": "Braga",
-      "away": "Arouca",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:usa.1:401937601",
       "league": "MLS",
