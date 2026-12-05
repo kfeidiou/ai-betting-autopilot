@@ -86,6 +86,44 @@ def recalculate_metrics(state):
     state["metrics"]["sprint_challenge"]["current_wins"] = sprint_wins
 
 
+def compute_market_telemetry(state):
+    """Calculates real historical hit-rates per market category from settled slips."""
+    stats = {}
+    for slip in state.get("slips", []):
+        if slip["status"] not in ("WON", "LOST"):
+            continue
+        for leg in slip.get("legs", []):
+            res = leg.get("result")
+            if res not in ("WON", "LOST"):
+                continue
+            m = leg.get("market", "").lower()
+            if "dnb" in m or "draw no bet" in m:
+                cat = "Draw No Bet (DNB)"
+            elif "over 2.5" in m:
+                cat = "Over 2.5 Goals"
+            elif "btts" in m:
+                cat = "BTTS Yes"
+            elif "(2)" in m or "away" in m:
+                cat = "Away Win (2)"
+            elif "(1)" in m or "home" in m:
+                cat = "Home Win (1)"
+            else:
+                cat = "Other Markets"
+
+            stats.setdefault(cat, {"won": 0, "lost": 0})
+            if res == "WON":
+                stats[cat]["won"] += 1
+            else:
+                stats[cat]["lost"] += 1
+
+    summary = {}
+    for cat, d in stats.items():
+        total = d["won"] + d["lost"]
+        pct = round((d["won"] / total) * 100, 1) if total > 0 else 0.0
+        summary[cat] = f"{pct}% ({d['won']}W-{d['lost']}L)"
+    return summary
+
+
 def fetch_espn_events(date_yyyymmdd):
     events_out = []
     for code, league_name in ESPN_LEAGUES.items():
@@ -110,7 +148,7 @@ def fetch_espn_events(date_yyyymmdd):
                     "kickoff_utc": ev.get("date", ""),
                     "home": home_name,
                     "away": away_name,
-                    "state": status_obj.get("state", "pre"),  # pre, in, post
+                    "state": status_obj.get("state", "pre"),
                     "detail": status_obj.get("shortDetail", "NS"),
                     "home_score": home_score,
                     "away_score": away_score
@@ -118,6 +156,122 @@ def fetch_espn_events(date_yyyymmdd):
         except Exception as exc:
             print(f"[Warn] ESPN fetch failed for {code} ({date_yyyymmdd}): {exc}")
     return events_out
+
+
+# ---------------------------------------------------------
+# SELF-EVOLVING ENGINE: POST-MATCH AUTOPSY & AUTO-RULE CREATOR
+# ---------------------------------------------------------
+def run_post_match_autopsy(state, slip):
+    """
+    Analyzes any newly LOST slip using Gemini + Google Search, records root-cause
+    lessons, and autonomously generates a new RULE-XX if a repeatable pattern is found.
+    """
+    if slip.get("autopsy_done"):
+        return
+    if not GEMINI_API_KEY or not HAS_GENAI:
+        print(f"[Autopsy] Skipping AI autopsy for {slip['id']} (GEMINI_API_KEY not configured).")
+        return
+
+    now_utc = datetime.datetime.now(datetime.timezone.utc)
+    print(f"[{now_utc.isoformat()}] Running Self-Learning Post-Match Autopsy for {slip['id']}...")
+
+    existing_rules = state.get("rules", [])
+    next_rule_num = len(existing_rules) + 1
+    for r in existing_rules:
+        if r.get("id", "").startswith("RULE-"):
+            try:
+                num = int(r["id"].split("-")[1])
+                if num >= next_rule_num:
+                    next_rule_num = num + 1
+            except ValueError:
+                pass
+    next_rule_id = f"RULE-{next_rule_num:02d}"
+
+    telemetry = compute_market_telemetry(state)
+    client = genai.Client(api_key=GEMINI_API_KEY)
+
+    prompt = f"""
+    You are the Self-Improving Quantitative Risk Officer for our AI Sports Betting system.
+    Slip {slip['id']} ({slip['type']}, Odds {slip['total_odds']}) just settled as LOST.
+
+    Slip Details & Leg Results:
+    {json.dumps(slip, ensure_ascii=False)}
+
+    Current Historical Market Hit-Rates:
+    {json.dumps(telemetry, ensure_ascii=False)}
+
+    Existing Rules (RULE-01 to RULE-{next_rule_num - 1:02d}):
+    {json.dumps(existing_rules, ensure_ascii=False)}
+
+    TASK:
+    1. Use Google Search to check what actually happened in the losing match(es) of {slip['id']} (e.g. lineup rotation, early red card, tactical mismatch, xG dominance vs finishing variance, fixture congestion).
+    2. Write a sharp, concrete root-cause post-mortem diagnosis (2-3 sentences).
+    3. Decide whether this loss reveals a REPEATABLE tactical/market vulnerability not yet covered by existing rules:
+       - If YES (a systemic pattern, e.g. backing heavy away favorites after midweek European travel without DNB, or high-line teams missing starting CBs), create ONE new actionable rule `{next_rule_id}` that prevents this exact mistake in future bets without overly restricting valid fixtures.
+       - If NO (e.g. pure 1-in-20 variance like a missed penalty + 95th-minute deflection, or already covered by an existing rule), set `"create_new_rule": false` and cite which existing rule needs stricter enforcement.
+
+    Return ONLY valid JSON (no markdown fences):
+    {{
+      "root_cause": "Clear post-match explanation of why the slip lost.",
+      "lesson_learned": "Actionable adjustment for future model selections.",
+      "create_new_rule": true,
+      "new_rule": {{
+        "id": "{next_rule_id}",
+        "title": "Short Rule Title",
+        "desc": "Concrete, enforceable rule for future 3-fold and 4-fold selections."
+      }}
+    }}
+    """
+
+    try:
+        response = client.models.generate_content(
+            model="gemini-2.5-pro",
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                tools=[{"google_search": {}}],
+                temperature=0.2
+            )
+        )
+        raw_text = response.text.strip()
+        if raw_text.startswith("```"):
+            raw_text = raw_text.split("\n", 1)[1].rsplit("```", 1)[0].strip()
+
+        result = json.loads(raw_text)
+        slip["autopsy_done"] = True
+        slip["post_match_autopsy"] = {
+            "analyzed_at": now_utc.isoformat(),
+            "root_cause": result.get("root_cause", ""),
+            "lesson_learned": result.get("lesson_learned", "")
+        }
+
+        state.setdefault("evolution_log", [])
+        log_entry = {
+            "timestamp": now_utc.isoformat(),
+            "trigger_slip": slip["id"],
+            "root_cause": result.get("root_cause", ""),
+            "lesson_learned": result.get("lesson_learned", ""),
+            "rule_added": None
+        }
+
+        if result.get("create_new_rule") and isinstance(result.get("new_rule"), dict):
+            nr = result["new_rule"]
+            new_rule_obj = {
+                "id": next_rule_id,
+                "title": nr.get("title", "AI Auto-Learned Filter"),
+                "desc": nr.get("desc", ""),
+                "origin": "AUTO-LEARNED",
+                "trigger_slip": slip["id"],
+                "created_at": now_utc.isoformat()
+            }
+            state["rules"].append(new_rule_obj)
+            log_entry["rule_added"] = next_rule_id
+            print(f"[Self-Improve] Added new rule {next_rule_id}: {new_rule_obj['title']}")
+        else:
+            print(f"[Self-Improve] Logged post-match lesson for {slip['id']} (no duplicate rule needed).")
+
+        state["evolution_log"].insert(0, log_entry)
+    except Exception as exc:
+        print(f"[Warn] Post-match autopsy failed for {slip['id']}: {exc}")
 
 
 # ---------------------------------------------------------
@@ -160,7 +314,7 @@ def run_intel_scraper():
 
 
 # ---------------------------------------------------------
-# MODE 2: EVERY 1 HOUR — LIVE SCORES & AUTO-SETTLEMENT
+# MODE 2: EVERY 1 HOUR — LIVE SCORES, SETTLEMENT & AUTOPSY
 # ---------------------------------------------------------
 def evaluate_leg_result(market, hg, ag):
     m = market.lower()
@@ -192,7 +346,6 @@ def run_live_refresh():
     print(f"[{now_utc.isoformat()}] Running Hourly Live Score Refresh & Auto-Settlement...")
     state = load_json(STATE_FILE, {})
 
-    # Fetch yesterday, today, and tomorrow from public zero-key ESPN scoreboard
     live_events = []
     for offset in (-1, 0, 1):
         day_str = (now_utc.date() + datetime.timedelta(days=offset)).strftime("%Y%m%d")
@@ -200,6 +353,8 @@ def run_live_refresh():
 
     by_id = {ev["fixture_id"]: ev for ev in live_events}
     by_teams = {(normalize_team(ev["home"]), normalize_team(ev["away"])): ev for ev in live_events}
+
+    newly_lost_slips = []
 
     for slip in state.get("slips", []):
         if slip["status"] != "LIVE":
@@ -240,6 +395,7 @@ def run_live_refresh():
         if slip_lost:
             slip["status"] = "LOST"
             slip["pnl"] = -slip["stake"]
+            newly_lost_slips.append(slip)
         elif all_ft:
             slip["status"] = "WON"
             payout = round(slip["stake"] * effective_odds, 2)
@@ -252,17 +408,22 @@ def run_live_refresh():
             })
 
     recalculate_metrics(state)
+
+    # Trigger Self-Improving Autopsy on any newly lost slip
+    for lost_slip in newly_lost_slips:
+        run_post_match_autopsy(state, lost_slip)
+
     state["meta"]["last_refresh"] = now_utc.isoformat()
     save_json(STATE_FILE, state)
     print("Hourly Live Refresh completed.")
 
 
 # ---------------------------------------------------------
-# MODE 3: DAILY AT 10:00 EET (08:00 UTC) — AUTO BET PLACEMENT
+# MODE 3: DAILY AT 10:00 EET (08:00 UTC) — SELF-EVOLVING BET ENGINE
 # ---------------------------------------------------------
 def run_daily_bet_placement():
     now_utc = datetime.datetime.now(datetime.timezone.utc)
-    print(f"[{now_utc.isoformat()}] Running Daily 10:00 EET Auto-Bet Engine...")
+    print(f"[{now_utc.isoformat()}] Running Daily 10:00 EET Self-Evolving Auto-Bet Engine...")
     state = load_json(STATE_FILE, {})
     intel = load_json(INTEL_FILE, {"verified_fixtures": [], "news_headlines": []})
 
@@ -286,7 +447,7 @@ def run_daily_bet_placement():
             return
 
     if not GEMINI_API_KEY or not HAS_GENAI:
-        print("GEMINI_API_KEY not set. Set GEMINI_API_KEY (free from Google AI Studio) to enable AI slip generation.")
+        print("GEMINI_API_KEY not set. Set GEMINI_API_KEY to enable AI slip generation.")
         return
 
     valid_ids = {f["fixture_id"]: f for f in fixtures}
@@ -294,24 +455,38 @@ def run_daily_bet_placement():
     existing_nums = [int(s["id"].split("-")[1]) for s in state["slips"] if "-" in s["id"]]
     next_num = max(existing_nums, default=17) + 1
 
+    # Dynamically load ALL rules (including newly auto-learned RULE-18+), recent lessons, and market telemetry
+    all_rules = state.get("rules", [])
+    recent_lessons = state.get("evolution_log", [])[:6]
+    telemetry = compute_market_telemetry(state)
+
     client = genai.Client(api_key=GEMINI_API_KEY)
     prompt = f"""
-    You are the AI Sports Betting Paper Trader operating under strict rules RULE-01 through RULE-17.
-    Use Google Search to check real current European market odds (Novibet / major bookmakers) and confirmed team news/injuries for the verified fixtures below.
+    You are the Self-Improving AI Sports Betting Paper Trader.
+    You MUST strictly obey EVERY SINGLE RULE in `active_governance_rules` below—especially all AUTO-LEARNED rules generated from past post-match autopsies!
+
+    ACTIVE GOVERNANCE RULES (MANDATORY):
+    {json.dumps(all_rules, ensure_ascii=False)}
+
+    RECENT SELF-IMPROVEMENT LESSONS FROM PAST LOSSES:
+    {json.dumps(recent_lessons, ensure_ascii=False)}
+
+    HISTORICAL MARKET HIT-RATE TELEMETRY (Favor higher hit-rate structures):
+    {json.dumps(telemetry, ensure_ascii=False)}
 
     CRITICAL CONSTRAINTS:
     1. RULE-14 (ZERO FABRICATION): You MUST ONLY select matches from `verified_fixtures` below using their exact string `fixture_id`. Do NOT invent any match or ID.
-    2. RULE-13 & RULE-16: Generate exactly 2 slips using 7 DISTINCT fixtures (no overlapping matches between slips):
+    2. Use Google Search to verify real current European market odds (Novibet / major bookmakers) and confirmed team news/injuries for each selected match.
+    3. RULE-13 & RULE-16: Generate exactly 2 slips using 7 DISTINCT fixtures (no overlapping matches between slips):
        - Slip 1 (id: "SLIP-{next_num}", type: "3-Fold Core", stake: 5.00): 3 legs, combined odds between 4.20 and 5.10.
        - Slip 2 (id: "SLIP-{next_num + 1}", type: "4-Fold Value", stake: 5.00): 4 legs, combined odds between 7.50 and 9.20.
-    3. RULE-16 & RULE-17 MARKET FORMATS: Use ONLY these exact market strings:
+    4. MARKET FORMATS: Use ONLY these exact market strings:
        - "<Home Team> Win (1)"
        - "<Away Team> Win (2)"
        - "<Home Team> Draw No Bet (1 DNB)"
        - "<Away Team> Draw No Bet (2 DNB)"
        - "Over 2.5 Goals"
        - "BTTS Yes"
-       NEVER use 'Win & Over 1.5', NEVER use 'Team Over 1.5', and NEVER pick midweek Cyprus derbies.
 
     Verified Fixtures:
     {json.dumps(fixtures, ensure_ascii=False)}
@@ -326,7 +501,7 @@ def run_daily_bet_placement():
           "id": "SLIP-{next_num}",
           "type": "3-Fold Core",
           "stake": 5.0,
-          "rationale": "Concise tactical & injury rationale",
+          "rationale": "Tactical, injury & auto-learned rule compliance rationale",
           "legs": [
             {{
               "fixture_id": "espn:eng.1:123456",
@@ -398,7 +573,7 @@ def run_daily_bet_placement():
                 "locked": True,
                 "pnl": 0.00,
                 "created_at": now_utc.isoformat(),
-                "rationale": raw_slip.get("rationale", "Autopilot 10:00 EET verified selection."),
+                "rationale": raw_slip.get("rationale", "Self-evolving 10:00 EET verified selection."),
                 "legs": built_legs
             })
 
@@ -425,9 +600,6 @@ def run_local_daemon():
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
     print(f"============================================================")
     print(f" AI BETTING AUTOPILOT 24/7 RUNNING AT http://localhost:{PORT}")
-    print(f" - Every 1h (:00): Live Score Refresh & Auto-Settlement")
-    print(f" - Every 4h: Multi-Source Web Intel & Fixtures Scan")
-    print(f" - Daily 10:00 EET (08:00 UTC): Auto 3-Fold & 4-Fold Bets")
     print(f"============================================================")
 
     run_intel_scraper()
