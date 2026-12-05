@@ -54,6 +54,64 @@ ESPN_LEAGUES = {
     "usa.1": "MLS"
 }
 
+TEAM_ALIASES = {
+    "intermilan": "internazionale",
+    "inter": "internazionale",
+    "acmilan": "milan",
+    "athleticclub": "athleticbilbao",
+    "atleticomadrid": "atleticomadrid",
+    "atletico": "atleticomadrid",
+    "1fsvmainz05": "mainz",
+    "fsvmainz05": "mainz",
+    "mainz05": "mainz",
+    "bayer04leverkusen": "bayerleverkusen",
+    "borussiamonchengladbach": "borussiamonchengladbach",
+    "monchengladbach": "borussiamonchengladbach",
+    "gladbach": "borussiamonchengladbach",
+    "fcbayernmunchen": "bayernmunich",
+    "bayernmunchen": "bayernmunich",
+    "1fckoln": "fckoln",
+    "cologne": "fckoln",
+    "arsenalfc": "arsenal",
+    "tottenhamhotspur": "tottenham",
+    "spurs": "tottenham",
+    "manchesterunited": "manchesterunited",
+    "manutd": "manchesterunited",
+    "manchestercity": "manchestercity",
+    "mancity": "manchestercity",
+    "newcastleunited": "newcastle",
+    "wolverhamptonwanderers": "wolves",
+    "westhamunited": "westham",
+    "brightonhovealbion": "brighton",
+    "nottinghamforest": "nottinghamforest",
+    "parissaintgermain": "psg",
+    "psg": "psg",
+    "olympiquedemarseille": "marseille",
+    "olympiquelyonnais": "lyon",
+    "sportingcp": "sportinglisbon",
+    "sportinglisbon": "sportinglisbon",
+    "fcporto": "porto",
+    "slbenfica": "benfica",
+    "psveindhoven": "psv",
+    "ajaxamsterdam": "ajax",
+    "feyenoordrotterdam": "feyenoord",
+    "apoelnicosia": "apoel",
+    "omonianicosia": "omonia",
+    "aellimassol": "ael",
+    "apollonlimassol": "apollon",
+    "arislimassol": "aris",
+    "pafosfc": "pafos",
+    "aeklarnaca": "aeklarnaca",
+    "anorthosisfamagusta": "anorthosis",
+    "neasalaminafamagusta": "neasalamina"
+}
+
+STRIP_TOKENS = {
+    "fc", "cf", "afc", "sc", "ac", "as", "ss", "ssc", "us", "rc", "rcd", "cd",
+    "ud", "sd", "ca", "sv", "vfb", "vfl", "tsg", "fsv", "rb", "bsc",
+    "1", "04", "05", "1899", "1904", "1909"
+}
+
 
 def load_json(path, default):
     if os.path.exists(path):
@@ -352,7 +410,27 @@ def evaluate_leg_result(market, hg, ag):
 
 
 def normalize_team(name):
-    return "".join(ch for ch in name.lower() if ch.isalnum())
+    raw_alnum = "".join(ch for ch in name.lower() if ch.isalnum())
+    if raw_alnum in TEAM_ALIASES:
+        return TEAM_ALIASES[raw_alnum]
+    tokens = [
+        "".join(ch for ch in tok.lower() if ch.isalnum())
+        for tok in name.replace("-", " ").replace(".", " ").split()
+    ]
+    cleaned = "".join(t for t in tokens if t and t not in STRIP_TOKENS)
+    key = cleaned or raw_alnum
+    return TEAM_ALIASES.get(key, key)
+
+
+def teams_match(a, b):
+    na, nb = normalize_team(a), normalize_team(b)
+    if not na or not nb:
+        return False
+    if na == nb:
+        return True
+    if len(na) >= 5 and len(nb) >= 5 and (na in nb or nb in na):
+        return True
+    return False
 
 
 def run_live_refresh():
@@ -361,7 +439,7 @@ def run_live_refresh():
     state = load_json(STATE_FILE, {})
 
     live_events = []
-    for offset in (-1, 0, 1):
+    for offset in (-2, -1, 0, 1):
         day_str = (now_utc.date() + datetime.timedelta(days=offset)).strftime("%Y%m%d")
         live_events.extend(fetch_espn_events(day_str))
 
@@ -384,6 +462,14 @@ def run_live_refresh():
             if not ev and " vs " in leg.get("match", ""):
                 h_raw, a_raw = leg["match"].split(" vs ", 1)
                 ev = by_teams.get((normalize_team(h_raw), normalize_team(a_raw)))
+                if not ev:
+                    ev = next(
+                        (
+                            cand for cand in live_events
+                            if teams_match(h_raw, cand["home"]) and teams_match(a_raw, cand["away"])
+                        ),
+                        None
+                    )
 
             if not ev:
                 all_ft = False
