@@ -32,12 +32,27 @@ RSS_SOURCES = [
 # Public Zero-Key ESPN Scoreboard Leagues
 ESPN_LEAGUES = {
     "eng.1": "Premier League",
+    "eng.2": "EFL Championship",
     "esp.1": "La Liga",
+    "esp.2": "La Liga 2",
     "ger.1": "Bundesliga",
+    "ger.2": "2. Bundesliga",
     "ita.1": "Serie A",
+    "ita.2": "Serie B",
     "fra.1": "Ligue 1",
+    "ned.1": "Eredivisie",
+    "por.1": "Primeira Liga",
+    "bel.1": "Belgian Pro League",
+    "sco.1": "Scottish Premiership",
+    "tur.1": "Turkish Süper Lig",
+    "gre.1": "Greek Super League",
+    "cyp.1": "Cyprus 1. Division",
     "uefa.champions": "UEFA Champions League",
-    "uefa.europa": "UEFA Europa League"
+    "uefa.europa": "UEFA Europa League",
+    "uefa.europa.conf": "UEFA Conference League",
+    "bra.1": "Brasileirão Série A",
+    "usa.1": "MLS"
+}
 }
 
 
