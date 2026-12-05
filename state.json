@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-05T15:30:46.992717+00:00",
+    "last_refresh": "2026-12-05T20:08:33.883972+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 150.23,
+    "total_equity": 145.23,
     "available_cash": 140.23,
-    "active_stakes": 10.0,
-    "net_pnl": 50.23,
-    "settled_roi_pct": 82.6,
-    "goal_progress_pct": 30.0,
+    "active_stakes": 5.0,
+    "net_pnl": 45.23,
+    "settled_roi_pct": 56.5,
+    "goal_progress_pct": 29.0,
     "settled_wins": 2,
-    "settled_losses": 4,
+    "settled_losses": 5,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -86,9 +86,9 @@
       "stake": 5.0,
       "total_odds": 4.49,
       "potential_return": 22.45,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-05T11:58:00Z",
       "rationale": "Core home favorites in strong tactical matchups; avoiding fragile Win & Over 1.5 combos (RULE-16).",
       "legs": [
@@ -99,9 +99,9 @@
           "match": "Bayer Leverkusen vs Borussia Mönchengladbach",
           "market": "Bayer Leverkusen Win (1)",
           "odds": 1.48,
-          "live_status": "HT",
-          "score": "0-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-1",
+          "result": "WON"
         },
         {
           "fixture_id": "BUNDLE-0512-02",
@@ -110,9 +110,9 @@
           "match": "Aston Villa vs Crystal Palace",
           "market": "Aston Villa Win (1)",
           "odds": 1.67,
-          "live_status": "31'",
-          "score": "0-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-3",
+          "result": "LOST"
         },
         {
           "fixture_id": "BUNDLE-0612-01",

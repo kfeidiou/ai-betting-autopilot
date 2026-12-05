@@ -1,20 +1,720 @@
 {
-  "updated_at": "2026-12-05T15:00:00Z",
+  "updated_at": "2026-12-05T20:08:27.421531+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
-    "BBC Sport Football RSS",
-    "Sky Sports Football RSS",
-    "ESPN Soccer News RSS",
-    "The Guardian Football RSS",
-    "ESPN Public Soccer Scoreboard API (Zero-Key Real Fixtures & Live Scores)"
+    "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "https://www.skysports.com/rss/12040",
+    "https://www.espn.com/espn/rss/soccer/news",
+    "https://www.theguardian.com/football/rss",
+    "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
     {
-      "source": "Zero-Config Autopilot",
-      "title": "Public Live Scoreboard & RSS Feeds Ready (No Sports API Key Needed)",
-      "summary": "Connected to public ESPN Soccer Scoreboard endpoints and 4 major football RSS feeds.",
-      "published": "2026-12-05T15:00:00Z"
+      "source": "BBC Sport",
+      "title": "Wiegman building England 2.0 as World Cup beckons",
+      "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+      "published": "Sat, 05 Dec 2026 19:31:15 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+      "published": "Sat, 05 Dec 2026 19:27:35 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "York put six past Carlisle to reach third round",
+      "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+      "published": "Sat, 05 Dec 2026 18:31:23 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Grimsby score stoppage-time winner to beat Oldham",
+      "summary": "Andy Cook scores a stoppage-time winner for Grimsby as they beat Oldham 3-2 in the second round of the FA Cup.",
+      "published": "Sat, 05 Dec 2026 18:34:42 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Pochettino credits players after 'tough' day",
+      "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
+      "published": "Sat, 05 Dec 2026 19:40:41 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Exeter upset League One Stevenage to reach FA Cup third round",
+      "summary": "League Two Exeter reach the FA Cup third round with a 3-1 victory over League One Stevenage .",
+      "published": "Sat, 05 Dec 2026 17:21:00 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Former Stockport County player Stokes  hits double to send Reading through",
+      "summary": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+      "published": "Sat, 05 Dec 2026 17:30:38 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+      "summary": "Xabi Alonso says Chelsea produced their \"most complete performance of the year\" in a dominant 3-0 win against Liverpool at Stamford Bridge.",
+      "published": "Sat, 05 Dec 2026 16:36:06 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hearts stretch winning run with rampant win at St Mirren",
+      "summary": "Hearts continued their superb scoring form to stay in the Scottish Premiership title hunt with a 5-0 thrashing of St Mirren.",
+      "published": "Sat, 05 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Brighton held at Forest and now four PL games without a win",
+      "summary": "Nottingham Forest and Brighton had to settle for a point apiece after an entertaining goalless draw at the City Ground.",
+      "published": "Sat, 05 Dec 2026 19:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
+      "summary": "Manchester United ended their 11-game winless run with a 3-1 victory over Coventry at Old Trafford despite fan protests delaying the kick-off time.",
+      "published": "Sat, 05 Dec 2026 18:35:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls",
+      "summary": "",
+      "published": "Sat, 05 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Brentford vs Man City LIVE!",
+      "summary": "",
+      "published": "Sat, 05 Dec 2026 18:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Forrest scores in 18th consecutive season as Celtic return top",
+      "summary": "James Forrest scored for an 18th consecutive season as Celtic stormed back to the top of the Scottish Premiership with a dominant 5-1 win against St Johnstone.",
+      "published": "Sat, 05 Dec 2026 17:09:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Palace crumble again to surrender three-goal lead at Villa",
+      "summary": "Crystal Palace suffered a second late collapse in four days as they conspired to blow a three-goal lead in the final 16 minutes and draw 3-3 at Aston Villa to remain rooted to the bottom of the Premier League.",
+      "published": "Sat, 05 Dec 2026 17:25:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Gallagher Prem leaders Leicester edge Harlequins for fifth straight victory",
+      "summary": "Gallagher Prem table toppers Leicester racked up a fifth win in a row after fighting back from 14-0 down to pip Harlequins 32-28 at Twickenham Stoop.",
+      "published": "Sat, 05 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Brentford v Manchester City: Premier League – live",
+      "summary": "<p>⚽ Premier League updates from the 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top sco",
+      "published": "Sat, 05 Dec 2026 19:59:42 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay",
+      "summary": "<p>“Not ideal” was Mauricio Pochettino’s pithy take on being stuck at Manchester United’s Carrington training base for “three and a half hours trying to get out” after protesters against the ownership <a href=\"https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-groun",
+      "published": "Sat, 05 Dec 2026 18:45:25 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "England qualify for 2027 Women’s World Cup with cruise past Ukraine",
+      "summary": "<ul><li><p>Playoff final second leg: England 3-0 Ukraine (7-0 on agg)</p></li><li><p>Russo, Mead and Stanway score as Bronze gets 150th cap</p></li></ul><p>Tick the checkbox. England have qualified for 2027’s Women’s World Cup and will head to Brazil to join in with next summer’s hotly-anticipated football party after ",
+      "published": "Sat, 05 Dec 2026 19:44:36 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
+      "summary": "<p>A performance of real conviction and verve against a flagging Liverpool offers a turning point for a manager finally arriving at his most potent XI</p><p>It’s remarkable the difference three days can make. In the fourth minute of added time against Crystal Palace on Wednesday, Xabi Alonso was facing a fourth straigh",
+      "published": "Sat, 05 Dec 2026 17:59:26 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
+      "summary": "<p>For the second time in four days, Crystal Palace were left utterly crestfallen at the death. After <a href=\"https://www.theguardian.com/football/2026/dec/02/chelsea-crystal-palace-premier-league-match-report\">squandering three points in stoppage time</a> at Chelsea on Wednesday, here they threw away a 3-0 half-time ",
+      "published": "Sat, 05 Dec 2026 17:38:28 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
+      "summary": "<ul><li><p>League Two Exeter beat League One side 3-1</p></li><li><p>Shrewsbury surprise Burton; Orient win shootout</p></li></ul><p><strong>Exeter’s</strong> manager, Matt Taylor, hailed his side for a superb performance in knocking League One <strong>Stevenage</strong> out of the FA Cup with a 3-1 win at St James Par",
+      "published": "Sat, 05 Dec 2026 19:15:48 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
+      "summary": "<p>Daniel Farke wants Leeds fans to dream of a European tour next season and Dominic Calvert-Lewin is the man aiming to make it a reality. The striker’s injury-time header on Saturday earned victory despite an underwhelming performance, but few here will be concerned by the artistic merit that went into the result.</p>",
+      "published": "Sat, 05 Dec 2026 17:07:53 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Gourna-Douath and Belloumi strike as Hull end Bournemouth’s unbeaten run",
+      "summary": "<p>Lucas Gourna-Douath scored his first Hull goal as the visitors ended Bournemouth’s 12-match unbeaten run with a surprise victory. Mohamed Belloumi was also on target in the second half to help the visitors continue to defy the pundits who said they were certainties for relegation. They now have 21 points and this wa",
+      "published": "Sat, 05 Dec 2026 17:28:30 GMT"
     }
   ],
-  "verified_fixtures": []
+  "verified_fixtures": [
+    {
+      "fixture_id": "espn:por.1:401885382",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-05T20:30Z",
+      "home": "Braga",
+      "away": "Arouca",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:usa.1:401937601",
+      "league": "MLS",
+      "kickoff_utc": "2026-12-06T00:30Z",
+      "home": "New England Revolution",
+      "away": "Columbus Crew",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879212",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-06T14:00Z",
+      "home": "Everton",
+      "away": "Fulham",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401878748",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-06T14:00Z",
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879209",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-06T16:30Z",
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880122",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-06T12:00Z",
+      "home": "Burnley",
+      "away": "Preston North End",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882781",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-06T13:00Z",
+      "home": "Osasuna",
+      "away": "Elche",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882785",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-06T15:15Z",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882782",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-06T17:30Z",
+      "home": "Getafe",
+      "away": "Valencia",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882784",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-06T20:00Z",
+      "home": "Atlético Madrid",
+      "away": "Real Betis",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883302",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-06T13:00Z",
+      "home": "RC Celta Fortuna",
+      "away": "Mallorca",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883099",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-06T15:15Z",
+      "home": "Castellón",
+      "away": "Almería",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401882292",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-06T17:30Z",
+      "home": "Ceuta",
+      "away": "Albacete",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401882290",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-06T17:30Z",
+      "home": "Sporting Gijón",
+      "away": "Granada",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883097",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-06T20:00Z",
+      "home": "Girona",
+      "away": "Real Valladolid",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ger.1:401884711",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-06T14:30Z",
+      "home": "Schalke 04",
+      "away": "Borussia Dortmund",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ger.1:401884710",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-06T16:30Z",
+      "home": "SV Elversberg",
+      "away": "VfB Stuttgart",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ger.2:401885037",
+      "league": "2. Bundesliga",
+      "kickoff_utc": "2026-12-06T12:30Z",
+      "home": "St. Pauli",
+      "away": "1. FC Heidenheim 1846",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ger.2:401885035",
+      "league": "2. Bundesliga",
+      "kickoff_utc": "2026-12-06T12:30Z",
+      "home": "SV Darmstadt 98",
+      "away": "TSV Eintracht Braunschweig",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ger.2:401885038",
+      "league": "2. Bundesliga",
+      "kickoff_utc": "2026-12-06T12:30Z",
+      "home": "VfL Wolfsburg",
+      "away": "1. FC Magdeburg",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875017",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-06T11:30Z",
+      "home": "Genoa",
+      "away": "Torino",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875029",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-06T14:00Z",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875006",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-06T17:00Z",
+      "home": "Juventus",
+      "away": "Udinese",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401874995",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-06T19:45Z",
+      "home": "AC Milan",
+      "away": "Parma",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899517",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-06T14:00Z",
+      "home": "Cremonese",
+      "away": "Catanzaro",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899519",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-06T14:00Z",
+      "home": "US Avellino",
+      "away": "Sudtirol",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899516",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-06T16:15Z",
+      "home": "Hellas Verona",
+      "away": "Palermo",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899510",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-06T18:30Z",
+      "home": "Virtus Entella",
+      "away": "Empoli",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876377",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-06T14:00Z",
+      "home": "Troyes",
+      "away": "Lyon",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876380",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-06T16:15Z",
+      "home": "Stade Rennais",
+      "away": "Brest",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876383",
+      "league": "Ligue 1",
+      "kickoff_utc": "2026-12-06T19:45Z",
+      "home": "Marseille",
+      "away": "Nice",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ned.1:401875524",
+      "league": "Eredivisie",
+      "kickoff_utc": "2026-12-06T11:15Z",
+      "home": "Heerenveen",
+      "away": "SC Cambuur",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ned.1:401875528",
+      "league": "Eredivisie",
+      "kickoff_utc": "2026-12-06T13:30Z",
+      "home": "Ajax Amsterdam",
+      "away": "FC Utrecht",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ned.1:401875525",
+      "league": "Eredivisie",
+      "kickoff_utc": "2026-12-06T13:30Z",
+      "home": "Go Ahead Eagles",
+      "away": "FC Twente",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ned.1:401875529",
+      "league": "Eredivisie",
+      "kickoff_utc": "2026-12-06T15:45Z",
+      "home": "ADO Den Haag",
+      "away": "Excelsior",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885383",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-06T15:30Z",
+      "home": "Estrela",
+      "away": "Gil Vicente",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885378",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-06T15:30Z",
+      "home": "Rio Ave",
+      "away": "Casa Pia",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885381",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-06T18:00Z",
+      "home": "Estoril",
+      "away": "Vitória de Guimaraes",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885380",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-06T20:30Z",
+      "home": "FC Famalicao",
+      "away": "Académico de Viseu",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888229",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-06T10:30Z",
+      "home": "Erzurum BB",
+      "away": "Kocaelispor",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888230",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-06T13:00Z",
+      "home": "Besiktas",
+      "away": "Samsunspor",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888233",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-06T13:00Z",
+      "home": "Genclerbirligi",
+      "away": "Eyupspor",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888366",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-06T16:00Z",
+      "home": "Trabzonspor",
+      "away": "Çorum FK",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:gre.1:401896806",
+      "league": "Greek Super League",
+      "kickoff_utc": "2026-12-06T13:00Z",
+      "home": "Kalamata",
+      "away": "Levadiakos",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:gre.1:401896718",
+      "league": "Greek Super League",
+      "kickoff_utc": "2026-12-06T14:00Z",
+      "home": "Asteras Tripoli",
+      "away": "Kifisia",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:gre.1:401896716",
+      "league": "Greek Super League",
+      "kickoff_utc": "2026-12-06T15:30Z",
+      "home": "Panathinaikos",
+      "away": "Aris",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:gre.1:401896805",
+      "league": "Greek Super League",
+      "kickoff_utc": "2026-12-06T16:00Z",
+      "home": "OFI Crete",
+      "away": "Iraklis",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:gre.1:401896714",
+      "league": "Greek Super League",
+      "kickoff_utc": "2026-12-06T17:30Z",
+      "home": "PAOK",
+      "away": "Volos NFC",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:usa.1:401937455",
+      "league": "MLS",
+      "kickoff_utc": "2026-12-06T17:00Z",
+      "home": "Charlotte FC",
+      "away": "FC Cincinnati",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:usa.1:401937600",
+      "league": "MLS",
+      "kickoff_utc": "2026-12-06T20:30Z",
+      "home": "FC Dallas",
+      "away": "St. Louis CITY SC",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:usa.1:401937447",
+      "league": "MLS",
+      "kickoff_utc": "2026-12-06T23:30Z",
+      "home": "Vancouver Whitecaps",
+      "away": "San Jose Earthquakes",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    }
+  ]
 }
