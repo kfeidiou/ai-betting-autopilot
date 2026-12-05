@@ -53,7 +53,6 @@ ESPN_LEAGUES = {
     "bra.1": "Brasileirão Série A",
     "usa.1": "MLS"
 }
-}
 
 
 def load_json(path, default):
@@ -219,11 +218,11 @@ def run_post_match_autopsy(state, slip):
     {json.dumps(existing_rules, ensure_ascii=False)}
 
     TASK:
-    1. Use Google Search to check what actually happened in the losing match(es) of {slip['id']} (e.g. lineup rotation, early red card, tactical mismatch, xG dominance vs finishing variance, fixture congestion).
-    2. Write a sharp, concrete root-cause post-mortem diagnosis (2-3 sentences).
-    3. Decide whether this loss reveals a REPEATABLE tactical/market vulnerability not yet covered by existing rules:
-       - If YES (a systemic pattern, e.g. backing heavy away favorites after midweek European travel without DNB, or high-line teams missing starting CBs), create ONE new actionable rule `{next_rule_id}` that prevents this exact mistake in future bets without overly restricting valid fixtures.
-       - If NO (e.g. pure 1-in-20 variance like a missed penalty + 95th-minute deflection, or already covered by an existing rule), set `"create_new_rule": false` and cite which existing rule needs stricter enforcement.
+1. Use Google Search to check what actually happened in the losing match(es) of {slip['id']} (e.g. lineup rotation, early red card, tactical mismatch, xG dominance vs finishing variance, fixture congestion).
+2. Write a sharp, concrete root-cause post-mortem diagnosis (2-3 sentences).
+3. Decide whether this loss reveals a REPEATABLE tactical/market vulnerability not yet covered by existing rules:
+  - If YES (a systemic pattern, e.g. backing heavy away favorites after midweek European travel without DNB, or high-line teams missing starting CBs), create ONE new actionable rule `{next_rule_id}` that prevents this exact mistake in future bets without overly restricting valid fixtures.
+  - If NO (e.g. pure 1-in-20 variance like a missed penalty + 95th-minute deflection, or already covered by an existing rule), set `"create_new_rule": false` and cite which existing rule needs stricter enforcement.
 
     Return ONLY valid JSON (no markdown fences):
     {{
@@ -490,18 +489,18 @@ def run_daily_bet_placement():
     {json.dumps(telemetry, ensure_ascii=False)}
 
     CRITICAL CONSTRAINTS:
-    1. RULE-14 (ZERO FABRICATION): You MUST ONLY select matches from `verified_fixtures` below using their exact string `fixture_id`. Do NOT invent any match or ID.
-    2. Use Google Search to verify real current European market odds (Novibet / major bookmakers) and confirmed team news/injuries for each selected match.
-    3. RULE-13 & RULE-16: Generate exactly 2 slips using 7 DISTINCT fixtures (no overlapping matches between slips):
-       - Slip 1 (id: "SLIP-{next_num}", type: "3-Fold Core", stake: 5.00): 3 legs, combined odds between 4.20 and 5.10.
-       - Slip 2 (id: "SLIP-{next_num + 1}", type: "4-Fold Value", stake: 5.00): 4 legs, combined odds between 7.50 and 9.20.
-    4. MARKET FORMATS: Use ONLY these exact market strings:
-       - "<Home Team> Win (1)"
-       - "<Away Team> Win (2)"
-       - "<Home Team> Draw No Bet (1 DNB)"
-       - "<Away Team> Draw No Bet (2 DNB)"
-       - "Over 2.5 Goals"
-       - "BTTS Yes"
+1. RULE-14 (ZERO FABRICATION): You MUST ONLY select matches from `verified_fixtures` below using their exact string `fixture_id`. Do NOT invent any match or ID.
+2. Use Google Search to verify real current European market odds (Novibet / major bookmakers) and confirmed team news/injuries for each selected match.
+3. RULE-13 & RULE-16: Generate exactly 2 slips using 7 DISTINCT fixtures (no overlapping matches between slips):
+  - Slip 1 (id: "SLIP-{next_num}", type: "3-Fold Core", stake: 5.00): 3 legs, combined odds between 4.20 and 5.10.
+  - Slip 2 (id: "SLIP-{next_num + 1}", type: "4-Fold Value", stake: 5.00): 4 legs, combined odds between 7.50 and 9.20.
+4. MARKET FORMATS: Use ONLY these exact market strings:
+  - "<Home Team> Win (1)"
+  - "<Away Team> Win (2)"
+  - "<Home Team> Draw No Bet (1 DNB)"
+  - "<Away Team> Draw No Bet (2 DNB)"
+  - "Over 2.5 Goals"
+  - "BTTS Yes"
 
     Verified Fixtures:
     {json.dumps(fixtures, ensure_ascii=False)}
