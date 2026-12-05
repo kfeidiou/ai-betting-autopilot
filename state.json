@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-05T14:54:00Z",
+    "last_refresh": "2026-12-05T15:30:46.992717+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -17,10 +17,10 @@
     "available_cash": 140.23,
     "active_stakes": 10.0,
     "net_pnl": 50.23,
-    "settled_roi_pct": 67.0,
+    "settled_roi_pct": 82.6,
     "goal_progress_pct": 30.0,
-    "settled_wins": 4,
-    "settled_losses": 11,
+    "settled_wins": 2,
+    "settled_losses": 4,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -99,8 +99,8 @@
           "match": "Bayer Leverkusen vs Borussia Mönchengladbach",
           "market": "Bayer Leverkusen Win (1)",
           "odds": 1.48,
-          "live_status": "IN-PLAY (Kickoff 16:30 EET — Awaiting Live API Sync)",
-          "score": "LIVE",
+          "live_status": "HT",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
@@ -110,8 +110,8 @@
           "match": "Aston Villa vs Crystal Palace",
           "market": "Aston Villa Win (1)",
           "odds": 1.67,
-          "live_status": "KICKOFF 17:00 EET",
-          "score": "NS",
+          "live_status": "31'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
@@ -170,7 +170,7 @@
           "match": "Athletic Club vs Real Madrid",
           "market": "Real Madrid Draw No Bet (DNB)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
