@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-12-05T15:00:00Z",
+  "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
+  "sources_monitored": [
+    "BBC Sport Football RSS",
+    "Sky Sports Football RSS",
+    "ESPN Soccer News RSS",
+    "The Guardian Football RSS",
+    "ESPN Public Soccer Scoreboard API (Zero-Key Real Fixtures & Live Scores)"
+  ],
+  "news_headlines": [
+    {
+      "source": "Zero-Config Autopilot",
+      "title": "Public Live Scoreboard & RSS Feeds Ready (No Sports API Key Needed)",
+      "summary": "Connected to public ESPN Soccer Scoreboard endpoints and 4 major football RSS feeds.",
+      "published": "2026-12-05T15:00:00Z"
+    }
+  ],
+  "verified_fixtures": []
+}

@@ -1,0 +1,534 @@
+{
+  "meta": {
+    "last_refresh": "2026-12-05T14:54:00Z",
+    "timezone": "Europe/Nicosia (EET)",
+    "starting_bankroll": 100.0,
+    "target_bankroll": 500.0,
+    "target_deadline": "2026-12-31",
+    "current_cycle": 9,
+    "autopilot_schedules": {
+      "live_refresh_cron": "0 * * * *",
+      "web_intel_cron": "0 */4 * * *",
+      "daily_bet_cron": "0 8 * * *"
+    }
+  },
+  "metrics": {
+    "total_equity": 150.23,
+    "available_cash": 140.23,
+    "active_stakes": 10.0,
+    "net_pnl": 50.23,
+    "settled_roi_pct": 67.0,
+    "goal_progress_pct": 30.0,
+    "settled_wins": 4,
+    "settled_losses": 11,
+    "sprint_challenge": {
+      "target_wins": 3,
+      "window_size": 6,
+      "current_wins": 2,
+      "slip_ids": [
+        "SLIP-12",
+        "SLIP-13",
+        "SLIP-14",
+        "SLIP-15",
+        "SLIP-16",
+        "SLIP-17"
+      ]
+    }
+  },
+  "equity_history": [
+    {
+      "cycle": "Start",
+      "equity": 100.0
+    },
+    {
+      "cycle": "C1",
+      "equity": 114.2
+    },
+    {
+      "cycle": "C2",
+      "equity": 104.2
+    },
+    {
+      "cycle": "C3",
+      "equity": 135.45
+    },
+    {
+      "cycle": "C4",
+      "equity": 130.45
+    },
+    {
+      "cycle": "C5",
+      "equity": 120.45
+    },
+    {
+      "cycle": "C6",
+      "equity": 115.45
+    },
+    {
+      "cycle": "C7",
+      "equity": 105.45
+    },
+    {
+      "cycle": "C8",
+      "equity": 150.23
+    },
+    {
+      "cycle": "C9 (Live)",
+      "equity": 150.23
+    }
+  ],
+  "slips": [
+    {
+      "id": "SLIP-16",
+      "code": "#S16-0512A",
+      "cycle": 9,
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.49,
+      "potential_return": 22.45,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-05T11:58:00Z",
+      "rationale": "Core home favorites in strong tactical matchups; avoiding fragile Win & Over 1.5 combos (RULE-16).",
+      "legs": [
+        {
+          "fixture_id": "BUNDLE-0512-01",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-05 16:30 EET",
+          "match": "Bayer Leverkusen vs Borussia Mönchengladbach",
+          "market": "Bayer Leverkusen Win (1)",
+          "odds": 1.48,
+          "live_status": "IN-PLAY (Kickoff 16:30 EET — Awaiting Live API Sync)",
+          "score": "LIVE",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0512-02",
+          "league": "Premier League",
+          "kickoff": "2026-12-05 17:00 EET",
+          "match": "Aston Villa vs Crystal Palace",
+          "market": "Aston Villa Win (1)",
+          "odds": 1.67,
+          "live_status": "KICKOFF 17:00 EET",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0612-01",
+          "league": "Premier League",
+          "kickoff": "2026-12-06 16:00 EET",
+          "match": "Newcastle United vs Sunderland AFC",
+          "market": "Newcastle United Win (1)",
+          "odds": 1.82,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-17",
+      "code": "#S17-0512B",
+      "cycle": 9,
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.53,
+      "potential_return": 42.65,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-05T11:58:00Z",
+      "rationale": "High-value 4-fold pairing Bundesliga goals & Serie A powerhouse with DNB protection on Real Madrid and Arsenal (RULE-16 & RULE-17).",
+      "legs": [
+        {
+          "fixture_id": "BUNDLE-0512-03",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-05 16:30 EET",
+          "match": "RB Leipzig vs 1. FSV Mainz 05",
+          "market": "Over 2.5 Goals",
+          "odds": 1.5,
+          "live_status": "IN-PLAY (Kickoff 16:30 EET — Awaiting Live API Sync)",
+          "score": "LIVE",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0512-04",
+          "league": "Serie A",
+          "kickoff": "2026-12-05 19:00 EET",
+          "match": "Frosinone vs Inter Milan",
+          "market": "Inter Milan Win (2)",
+          "odds": 1.44,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0612-02",
+          "league": "La Liga",
+          "kickoff": "2026-12-06 17:15 EET",
+          "match": "Athletic Club vs Real Madrid",
+          "market": "Real Madrid Draw No Bet (DNB)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0612-03",
+          "league": "Premier League",
+          "kickoff": "2026-12-06 18:30 EET",
+          "match": "Tottenham Hotspur vs Arsenal FC",
+          "market": "Arsenal Draw No Bet (DNB)",
+          "odds": 1.54,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-15",
+      "code": "#S15-0212B",
+      "cycle": 8,
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.46,
+      "potential_return": 42.3,
+      "status": "WON",
+      "locked": true,
+      "pnl": 37.3,
+      "created_at": "2026-12-02T10:42:00Z",
+      "rationale": "Clean 4/4 sweep across La Liga and Premier League under RULE-17 discipline.",
+      "legs": [
+        {
+          "league": "La Liga",
+          "match": "Real Sociedad vs Real Madrid",
+          "market": "Real Madrid Win (2)",
+          "odds": 1.85,
+          "score": "0-4",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Liverpool FC vs Sunderland AFC",
+          "market": "Liverpool Win (1)",
+          "odds": 1.29,
+          "score": "2-1",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Aston Villa vs Everton FC",
+          "market": "Aston Villa DNB",
+          "odds": 1.5,
+          "score": "2-1",
+          "result": "WON"
+        },
+        {
+          "league": "La Liga",
+          "match": "FC Barcelona vs Atlético Madrid",
+          "market": "Over 2.5 Goals",
+          "odds": 1.55,
+          "score": "2-1",
+          "result": "WON"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-14",
+      "code": "#S14-0212A",
+      "cycle": 8,
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.53,
+      "potential_return": 12.48,
+      "status": "WON",
+      "locked": true,
+      "pnl": 7.48,
+      "created_at": "2026-12-02T10:42:00Z",
+      "rationale": "DNB safety net converted Tottenham 1-1 Fulham into a push (@ 1.00), locking 2.50 effective odds.",
+      "legs": [
+        {
+          "league": "Premier League",
+          "match": "Manchester City FC vs Leeds United",
+          "market": "Manchester City Win (1)",
+          "odds": 1.58,
+          "score": "2-0",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Chelsea FC vs Crystal Palace FC",
+          "market": "Chelsea Win (1)",
+          "odds": 1.58,
+          "score": "2-1",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Tottenham Hotspur vs Fulham FC",
+          "market": "Tottenham DNB",
+          "odds": 1.81,
+          "score": "1-1",
+          "result": "PUSH"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-13",
+      "code": "#S13-3011B",
+      "cycle": 7,
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.59,
+      "potential_return": 0.0,
+      "status": "LOST",
+      "locked": true,
+      "pnl": -5.0,
+      "created_at": "2026-11-30T16:37:00Z",
+      "rationale": "Triggered RULE-17 banning Away Team Over 1.5 goals after AC Milan won 0-1.",
+      "legs": [
+        {
+          "league": "Serie A",
+          "match": "US Lecce vs Atalanta BC",
+          "market": "Atalanta Win (2)",
+          "odds": 1.76,
+          "score": "1-2",
+          "result": "WON"
+        },
+        {
+          "league": "Serie A",
+          "match": "Cagliari Calcio vs AC Milan",
+          "market": "AC Milan Over 1.5 Team Goals",
+          "odds": 2.0,
+          "score": "0-1",
+          "result": "LOST"
+        },
+        {
+          "league": "La Liga",
+          "match": "RCD Espanyol vs Getafe CF",
+          "market": "Espanyol DNB",
+          "odds": 1.45,
+          "score": "0-0",
+          "result": "PUSH"
+        },
+        {
+          "league": "Championship",
+          "match": "Coventry City vs Ipswich Town",
+          "market": "Over 2.5 Goals",
+          "odds": 1.68,
+          "score": "2-0",
+          "result": "LOST"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-12",
+      "code": "#S12-3011A",
+      "cycle": 7,
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.78,
+      "potential_return": 0.0,
+      "status": "LOST",
+      "locked": true,
+      "pnl": -5.0,
+      "created_at": "2026-11-30T16:37:00Z",
+      "rationale": "Triggered RULE-17 avoiding midweek Cyprus derbies after AEK Larnaca 1-1 AEL Limassol.",
+      "legs": [
+        {
+          "league": "Serie A",
+          "match": "US Lecce vs Atalanta BC",
+          "market": "Over 2.5 Goals",
+          "odds": 1.6,
+          "score": "1-2",
+          "result": "WON"
+        },
+        {
+          "league": "Serie A",
+          "match": "Cagliari Calcio vs AC Milan",
+          "market": "AC Milan Win (2)",
+          "odds": 1.71,
+          "score": "0-1",
+          "result": "WON"
+        },
+        {
+          "league": "Cyprus 1. Div",
+          "match": "AEK Larnaca vs AEL Limassol",
+          "market": "AEK Larnaca Win (1)",
+          "odds": 1.75,
+          "score": "1-1",
+          "result": "LOST"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-11",
+      "code": "#S11-2911B",
+      "cycle": 6,
+      "type": "3-Fold",
+      "stake": 5.0,
+      "total_odds": 4.65,
+      "potential_return": 0.0,
+      "status": "LOST",
+      "locked": true,
+      "pnl": -5.0,
+      "created_at": "2026-11-29T10:00:00Z",
+      "rationale": "Real Sociedad heavy rotation resulted in 2-4 home loss to Sevilla.",
+      "legs": [
+        {
+          "league": "Serie A",
+          "match": "AS Roma vs AC Monza",
+          "market": "AS Roma Win & Over 1.5",
+          "odds": 1.45,
+          "score": "4-0",
+          "result": "WON"
+        },
+        {
+          "league": "La Liga",
+          "match": "Real Sociedad vs Sevilla FC",
+          "market": "Real Sociedad DNB",
+          "odds": 1.5,
+          "score": "2-4",
+          "result": "LOST"
+        },
+        {
+          "league": "Cyprus 1. Div",
+          "match": "Nea Salamina vs Omonia Nicosia",
+          "market": "Omonia Win & Over 1.5",
+          "odds": 2.14,
+          "score": "1-2",
+          "result": "WON"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-10",
+      "code": "#S10-2911A",
+      "cycle": 6,
+      "type": "3-Fold",
+      "stake": 5.0,
+      "total_odds": 4.82,
+      "potential_return": 0.0,
+      "status": "LOST",
+      "locked": true,
+      "pnl": -5.0,
+      "created_at": "2026-11-29T10:00:00Z",
+      "rationale": "Pafos failed to score in 0-1 loss vs Aris Limassol despite Arsenal 2-2 DNB push.",
+      "legs": [
+        {
+          "league": "La Liga",
+          "match": "Deportivo La Coruña vs FC Barcelona",
+          "market": "Barcelona Win & Over 1.5",
+          "odds": 1.48,
+          "score": "1-5",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Arsenal FC vs Manchester City",
+          "market": "Arsenal DNB",
+          "odds": 1.52,
+          "score": "2-2",
+          "result": "PUSH"
+        },
+        {
+          "league": "Cyprus 1. Div",
+          "match": "Pafos FC vs Aris Limassol",
+          "market": "BTTS Yes",
+          "odds": 2.14,
+          "score": "0-1",
+          "result": "LOST"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "RULE-01",
+      "title": "Fixed €5.00 Flat Staking",
+      "desc": "Every accumulator slip uses a strict €5.00 flat stake to protect bankroll longevity."
+    },
+    {
+      "id": "RULE-02",
+      "title": "100€ to 500€ Target Discipline",
+      "desc": "All sizing and odds selection calibrated to reach €500.00 by 31/12/2026."
+    },
+    {
+      "id": "RULE-03",
+      "title": "Pre-Match Team News Filter",
+      "desc": "Verify confirmed injuries, suspensions, and rotation risks before locking picks."
+    },
+    {
+      "id": "RULE-04",
+      "title": "Draw No Bet (DNB) Shield",
+      "desc": "Use DNB on high-variance away favorites or top-six clashes to convert draws into 1.00 pushes."
+    },
+    {
+      "id": "RULE-05",
+      "title": "League Tier Quality Gate",
+      "desc": "Prioritize top European leagues and high-liquidity Cyprus 1st Division fixtures."
+    },
+    {
+      "id": "RULE-06",
+      "title": "No Correlated Trap Legs",
+      "desc": "Never stack conflicting markets inside the same accumulator."
+    },
+    {
+      "id": "RULE-07",
+      "title": "Strict Full-Time Settlement Lock",
+      "desc": "Never settle a winning slip until every leg reaches official FT; settle LOST immediately only when mathematically dead."
+    },
+    {
+      "id": "RULE-08",
+      "title": "Odds Value Floor",
+      "desc": "Avoid sub-1.25 low-value traps that add variance without meaningful multiplier lift."
+    },
+    {
+      "id": "RULE-09",
+      "title": "Post-Match Self-Critique Mandatory",
+      "desc": "Every settled cycle requires documented root-cause analysis."
+    },
+    {
+      "id": "RULE-10",
+      "title": "No Overlapping Duplicate Cycles",
+      "desc": "Wait for active cycle settlement or open slots before launching a new cycle."
+    },
+    {
+      "id": "RULE-11",
+      "title": "Immutable Slip Integrity",
+      "desc": "Once placed and locked, slip selections, stakes, and odds can NEVER be altered or deleted."
+    },
+    {
+      "id": "RULE-12",
+      "title": "Real Market Odds Alignment",
+      "desc": "Odds must reflect realistic Novibet Cyprus / European market pricing."
+    },
+    {
+      "id": "RULE-13",
+      "title": "Max 2 Slips Per Cycle",
+      "desc": "Cap exposure at €10.00 per cycle across 1x 3-Fold Core and 1x 4-Fold Value."
+    },
+    {
+      "id": "RULE-14",
+      "title": "ZERO FABRICATION & LIVE SEARCH PROOF",
+      "desc": "CRITICAL: Never invent matches, scores, minutes, or odds. Every fixture_id and live score must come from verified live API/Search data."
+    },
+    {
+      "id": "RULE-15",
+      "title": "Lineup Confirmation Check",
+      "desc": "Account for heavy squad rotation in congested fixture windows."
+    },
+    {
+      "id": "RULE-16",
+      "title": "3/6 Sprint Discipline & Combo-Breaker",
+      "desc": "Eliminate fragile 'Win & Over 1.5' combos; pair 1x 3-Fold (~4.50) + 1x 4-Fold (~8.50)."
+    },
+    {
+      "id": "RULE-17",
+      "title": "Team Totals & Midweek Cyprus Derby Avoidance",
+      "desc": "Ban 'Away Team Over 1.5' markets and midweek Cyprus derby 1X2 picks."
+    }
+  ]
+}

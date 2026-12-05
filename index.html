@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Sports Betting Analytics & Autopilot 24/7</title>
+  <style>
+    :root {
+      --bg-main: #090d16;
+      --bg-sidebar: #0d1320;
+      --bg-card: #111827;
+      --bg-card-hover: #161f33;
+      --bg-input: #0a0f1c;
+      --border: #1e293b;
+      --border-light: #2a3952;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent-blue: #3b82f6;
+      --accent-cyan: #06b6d4;
+      --accent-green: #10b981;
+      --accent-amber: #f59e0b;
+      --accent-red: #ef4444;
+      --accent-purple: #8b5cf6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      display: flex;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    /* Sidebar */
+    .sidebar {
+      width: 256px;
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 16px;
+      position: fixed;
+      top: 0; left: 0; bottom: 0;
+      z-index: 40;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 4px 8px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-logo {
+      width: 38px; height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #2563eb, #06b6d4);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 16px; color: #fff;
+      box-shadow: 0 4px 16px rgba(37,99,235,0.35);
+    }
+    .brand-title { font-size: 14px; font-weight: 700; letter-spacing: 0.2px; }
+    .brand-sub { font-size: 11px; color: var(--accent-cyan); font-weight: 600; }
+    .nav-list { list-style: none; margin-top: 18px; display: flex; flex-direction: column; gap: 6px; }
+    .nav-item {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 12px; border-radius: 10px;
+      color: var(--text-secondary); font-size: 13px; font-weight: 500;
+      cursor: pointer; transition: all 0.18s ease;
+    }
+    .nav-item:hover { background: rgba(59,130,246,0.08); color: var(--text-primary); }
+    .nav-item.active {
+      background: linear-gradient(90deg, rgba(59,130,246,0.18), rgba(6,182,212,0.06));
+      color: #fff; border: 1px solid rgba(59,130,246,0.35);
+    }
+    .nav-badge {
+      font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+      background: #1e293b; color: #cbd5e1;
+    }
+    .nav-item.active .nav-badge { background: var(--accent-blue); color: #fff; }
+    .sidebar-goal {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .goal-header { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-secondary); margin-bottom: 6px; }
+    .goal-amount { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .progress-track { width: 100%; height: 7px; background: #1e293b; border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, #3b82f6, #10b981); border-radius: 999px; transition: width 0.4s ease; }
+    .goal-foot { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-top: 7px; }
+
+    /* Main Content */
+    .main {
+      margin-left: 256px;
+      flex: 1;
+      padding: 20px 26px 40px;
+      max-width: calc(100vw - 256px);
+    }
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 22px;
+    }
+    .search-wrap { position: relative; flex: 1; min-width: 240px; max-width: 400px; }
+    .search-input {
+      width: 100%; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 9px 14px; color: var(--text-primary); font-size: 13px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent-blue); }
+    .topbar-right { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.3);
+      color: #34d399; font-size: 12px; font-weight: 600; padding: 7px 12px; border-radius: 10px;
+    }
+    .pulse-dot {
+      width: 8px; height: 8px; border-radius: 50%; background: #10b981;
+      box-shadow: 0 0 8px #10b981; animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .btn {
+      border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text-primary);
+      padding: 8px 14px; border-radius: 10px; font-size: 12px; font-weight: 600;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: 0.15s;
+    }
+    .btn:hover { background: var(--bg-card-hover); border-color: var(--accent-blue); }
+    .btn-primary { background: linear-gradient(135deg, #2563eb, #1d4ed8); border-color: #3b82f6; color: #fff; }
+    .btn-primary:hover { filter: brightness(1.1); }
+
+    /* Autopilot Countdown Strip */
+    .autopilot-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px;
+    }
+    .cron-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px 16px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .cron-label { font-size: 11px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px; }
+    .cron-title { font-size: 13px; font-weight: 600; margin-top: 2px; }
+    .cron-timer {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 14px; font-weight: 700; color: var(--accent-cyan);
+      background: rgba(6,182,212,0.1); border: 1px solid rgba(6,182,212,0.25);
+      padding: 5px 10px; border-radius: 8px;
+    }
+
+    /* Top 3 KPI Sparkline Cards */
+    .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 20px; }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+    }
+    .kpi-top { display: flex; justify-content: space-between; align-items: flex-start; }
+    .kpi-label { font-size: 12px; color: var(--text-secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
+    .kpi-val { font-size: 28px; font-weight: 800; margin-top: 6px; letter-spacing: -0.5px; }
+    .kpi-delta { font-size: 12px; font-weight: 600; margin-top: 4px; color: var(--accent-green); }
+    .sparkline { width: 100%; height: 54px; margin-top: 10px; }
+
+    /* Middle 2 Bar Chart Cards */
+    .charts-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; margin-bottom: 20px; }
+    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .card-title { font-size: 14px; font-weight: 700; }
+    .card-sub { font-size: 12px; color: var(--text-secondary); }
+    .bar-chart {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      height: 165px; gap: 10px; padding-top: 20px; border-bottom: 1px solid var(--border);
+    }
+    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; }
+    .bar-val { font-size: 10px; color: var(--text-secondary); margin-bottom: 4px; font-weight: 600; }
+    .bar-rect {
+      width: 100%; max-width: 34px; border-radius: 6px 6px 2px 2px;
+      background: linear-gradient(180deg, #3b82f6, #1d4ed8);
+      transition: height 0.4s ease;
+    }
+    .bar-rect.peak { background: linear-gradient(180deg, #10b981, #059669); }
+    .bar-lbl { font-size: 10px; color: var(--text-muted); margin-top: 7px; text-align: center; }
+
+    /* Bottom 2 Executive Status Cards */
+    .status-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 24px; }
+    .metric-row { margin-bottom: 14px; }
+    .metric-row:last-child { margin-bottom: 0; }
+    .metric-head { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; }
+    .badge {
+      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+      text-transform: uppercase; letter-spacing: 0.3px;
+    }
+    .badge-live { background: rgba(59,130,246,0.16); color: #60a5fa; border: 1px solid rgba(59,130,246,0.35); }
+    .badge-won { background: rgba(16,185,129,0.16); color: #34d399; border: 1px solid rgba(16,185,129,0.35); }
+    .badge-lost { background: rgba(239,68,68,0.16); color: #f87171; border: 1px solid rgba(239,68,68,0.35); }
+    .badge-push { background: rgba(245,158,11,0.16); color: #fbbf24; border: 1px solid rgba(245,158,11,0.35); }
+    .badge-lock { background: rgba(139,92,246,0.16); color: #c4b5fd; border: 1px solid rgba(139,92,246,0.35); }
+
+    /* Slips Cards */
+    .section-title { font-size: 16px; font-weight: 700; margin: 24px 0 14px; display: flex; align-items: center; justify-content: space-between; }
+    .slips-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 18px; }
+    .slip-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+      transition: border-color 0.2s;
+    }
+    .slip-card:hover { border-color: var(--border-light); }
+    .slip-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .leg-item {
+      background: var(--bg-input); border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 12px; margin-bottom: 8px;
+    }
+    .leg-top { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+    .leg-match { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+    .leg-bot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; }
+    .slip-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 12px;
+    }
+
+    /* Rules & Intel Lists */
+    .rule-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px; margin-bottom: 10px;
+    }
+    .rule-card.critical { border-color: rgba(239,68,68,0.5); background: rgba(239,68,68,0.05); }
+    .toast {
+      position: fixed; bottom: 20px; right: 20px; background: #1e293b; color: #fff;
+      border: 1px solid var(--accent-blue); padding: 12px 18px; border-radius: 10px;
+      font-size: 13px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      display: none; z-index: 99;
+    }
+    .hidden { display: none !important; }
+    @media (max-width: 980px) {
+      .sidebar { display: none; }
+      .main { margin-left: 0; max-width: 100vw; }
+      .kpi-grid, .charts-grid, .status-grid, .autopilot-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div>
+      <div class="brand">
+        <div class="brand-logo">AI</div>
+        <div>
+          <div class="brand-title">BETTING QUANT</div>
+          <div class="brand-sub">AUTOPILOT 24/7</div>
+        </div>
+      </div>
+      <ul class="nav-list">
+        <li class="nav-item active" data-tab="overview" onclick="switchTab('overview', this)">
+          <span>📊 Overview</span>
+          <span class="nav-badge">v8</span>
+        </li>
+        <li class="nav-item" data-tab="active" onclick="switchTab('active', this)">
+          <span>⚡ Active Slips</span>
+          <span class="nav-badge" id="nav-active-count">2</span>
+        </li>
+        <li class="nav-item" data-tab="autopilot" onclick="switchTab('autopilot', this)">
+          <span>🤖 Autopilot & Intel</span>
+          <span class="nav-badge">24/7</span>
+        </li>
+        <li class="nav-item" data-tab="history" onclick="switchTab('history', this)">
+          <span>📜 Slip History</span>
+          <span class="nav-badge" id="nav-history-count">6</span>
+        </li>
+        <li class="nav-item" data-tab="rules" onclick="switchTab('rules', this)">
+          <span>🛡️ AI Rules</span>
+          <span class="nav-badge" id="nav-rules-count">17</span>
+        </li>
+      </ul>
+    </div>
+    <div class="sidebar-goal">
+      <div class="goal-header">
+        <span>GOAL PROGRESS</span>
+        <span id="sb-goal-pct">30.0%</span>
+      </div>
+      <div class="goal-amount" id="sb-goal-amt">€150.23 / €500.00</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="sb-goal-bar" style="width: 30%;"></div>
+      </div>
+      <div class="goal-foot">
+        <span>Start: €100</span>
+        <span>Target: 31/12</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="search-wrap">
+        <input id="searchInput" class="search-input" type="text" placeholder="Αναζήτηση ομάδας, δελτίου ή κανόνα (π.χ. Arsenal, RULE-14)..." oninput="renderAll()" />
+      </div>
+      <div class="topbar-right">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span id="sync-status">AUTOPILOT READY • 05/12/2026</span>
+        </div>
+        <button class="btn" onclick="syncFromJson(true)">🔄 Sync JSON</button>
+        <button class="btn" onclick="copyCommand('Ψάξε στο Google τα live scores για τα ενεργά SLIP-16 και SLIP-17 και ανανέωσε το HTML')">⚡ Live Refresh</button>
+        <button class="btn btn-primary" onclick="copyCommand('Ψάξε στο Google τα τελικά αποτελέσματα (FT) για τα SLIP-16 και SLIP-17, ενημέρωσε το Sprint Challenge, κάνε post-match ανάλυση και βρες πραγματικούς αγώνες για νέο κύκλο τηρώντας τους κανόνες RULE-10 έως RULE-17.')">🚀 Run Next Cycle</button>
+      </div>
+    </div>
+
+    <!-- 24/7 Cron Countdown Strip -->
+    <div class="autopilot-strip">
+      <div class="cron-card">
+        <div>
+          <div class="cron-label">Cron 1 • Every 1 Hour</div>
+          <div class="cron-title">Live Scores & Auto-Settlement</div>
+        </div>
+        <div class="cron-timer" id="timer-1h">--:--</div>
+      </div>
+      <div class="cron-card">
+        <div>
+          <div class="cron-label">Cron 2 • Every 4 Hours</div>
+          <div class="cron-title">Websites & Fixtures Intel Scan</div>
+        </div>
+        <div class="cron-timer" id="timer-4h">--:--:--</div>
+      </div>
+      <div class="cron-card">
+        <div>
+          <div class="cron-label">Cron 3 • Daily 10:00 EET</div>
+          <div class="cron-title">Auto 3-Fold & 4-Fold Placement</div>
+        </div>
+        <div class="cron-timer" id="timer-10am">--:--:--</div>
+      </div>
+    </div>
+
+    <!-- OVERVIEW SECTION -->
+    <div id="tab-overview">
+      <!-- Top 3 KPI Sparkline Cards -->
+      <div class="kpi-grid">
+        <div class="card">
+          <div class="kpi-top">
+            <div>
+              <div class="kpi-label">Total Equity</div>
+              <div class="kpi-val" id="kpi-equity">€150.23</div>
+              <div class="kpi-delta" id="kpi-pnl">+€50.23 Net P/L (+50.2%)</div>
+            </div>
+            <span class="badge badge-won">ATH</span>
+          </div>
+          <svg class="sparkline" viewBox="0 0 220 54" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M0,46 L25,38 L50,42 L75,26 L100,29 L125,34 L150,37 L175,41 L200,10 L220,10 L220,54 L0,54 Z" fill="url(#g1)"/>
+            <polyline fill="none" stroke="#3b82f6" stroke-width="2.5" points="0,46 25,38 50,42 75,26 100,29 125,34 150,37 175,41 200,10 220,10"/>
+          </svg>
+        </div>
+
+        <div class="card">
+          <div class="kpi-top">
+            <div>
+              <div class="kpi-label">Available Cash</div>
+              <div class="kpi-val" id="kpi-cash">€140.23</div>
+              <div class="kpi-delta" style="color:#60a5fa;" id="kpi-locked">€10.00 Locked in 2 Active Slips</div>
+            </div>
+            <span class="badge badge-live">LIQUID</span>
+          </div>
+          <svg class="sparkline" viewBox="0 0 220 54" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M0,45 L30,36 L60,40 L90,25 L120,32 L150,38 L180,14 L220,18 L220,54 L0,54 Z" fill="url(#g2)"/>
+            <polyline fill="none" stroke="#06b6d4" stroke-width="2.5" points="0,45 30,36 60,40 90,25 120,32 150,38 180,14 220,18"/>
+          </svg>
+        </div>
+
+        <div class="card">
+          <div class="kpi-top">
+            <div>
+              <div class="kpi-label">Settled ROI</div>
+              <div class="kpi-val" id="kpi-roi">+67.0%</div>
+              <div class="kpi-delta" id="kpi-record">4W - 11L • Sprint: 2/3 Wins</div>
+            </div>
+            <span class="badge badge-lock">RULE-16</span>
+          </div>
+          <svg class="sparkline" viewBox="0 0 220 54" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#10b981" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M0,48 L40,35 L80,28 L120,39 L160,42 L200,8 L220,8 L220,54 L0,54 Z" fill="url(#g3)"/>
+            <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="0,48 40,35 80,28 120,39 160,42 200,8 220,8"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Middle 2 Bar Chart Cards -->
+      <div class="charts-grid">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Bankroll Progression by Cycle</div>
+              <div class="card-sub">Equity curve from €100.00 starting capital</div>
+            </div>
+            <span class="badge badge-won">Peak €150.23</span>
+          </div>
+          <div class="bar-chart" id="equity-bar-chart"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Market Accuracy Breakdown</div>
+              <div class="card-sub">Leg hit-rate by selection category</div>
+            </div>
+            <span class="badge badge-live">Telemetry</span>
+          </div>
+          <div class="bar-chart">
+            <div class="bar-col">
+              <div class="bar-val">88%</div>
+              <div class="bar-rect peak" style="height: 88%;"></div>
+              <div class="bar-lbl">DNB Shield</div>
+            </div>
+            <div class="bar-col">
+              <div class="bar-val">68%</div>
+              <div class="bar-rect" style="height: 68%;"></div>
+              <div class="bar-lbl">1X2 Home</div>
+            </div>
+            <div class="bar-col">
+              <div class="bar-val">64%</div>
+              <div class="bar-rect" style="height: 64%;"></div>
+              <div class="bar-lbl">Over 2.5</div>
+            </div>
+            <div class="bar-col">
+              <div class="bar-val">60%</div>
+              <div class="bar-rect" style="height: 60%;"></div>
+              <div class="bar-lbl">1X2 Away</div>
+            </div>
+            <div class="bar-col">
+              <div class="bar-val">42%</div>
+              <div class="bar-rect" style="height: 42%; background:#ef4444;"></div>
+              <div class="bar-lbl">Banned Combos</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom 2 Executive Status Cards -->
+      <div class="status-grid">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Sprint Challenge & Target Milestones</div>
+            <span class="badge badge-won" id="sprint-badge">2 / 3 WINS</span>
+          </div>
+          <div class="metric-row">
+            <div class="metric-head">
+              <span>Sprint Window (SLIP-12 to SLIP-17)</span>
+              <strong id="sprint-pct-lbl">66.7% (1 Win Needed)</strong>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="sprint-bar" style="width: 66.7%;"></div>
+            </div>
+          </div>
+          <div class="metric-row">
+            <div class="metric-head">
+              <span>Road to €500.00 Year-End Target</span>
+              <strong id="target-pct-lbl">30.0% (€150.23 / €500.00)</strong>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="target-bar" style="width: 30%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Active Cycle 9 Exposure Summary</div>
+            <span class="badge badge-lock">🔒 IMMUTABLE LOCKED</span>
+          </div>
+          <div class="metric-row" style="display:flex; justify-content:space-between; align-items:center;">
+            <span><strong>SLIP-16</strong> (#S16-0512A • 3-Fold Core @ 4.49)</span>
+            <span class="badge badge-live">€5.00 → €22.45</span>
+          </div>
+          <div class="metric-row" style="display:flex; justify-content:space-between; align-items:center;">
+            <span><strong>SLIP-17</strong> (#S17-0512B • 4-Fold Value @ 8.53)</span>
+            <span class="badge badge-live">€5.00 → €42.65</span>
+          </div>
+          <div class="metric-row" style="display:flex; justify-content:space-between; align-items:center; color:var(--text-secondary); font-size:12px;">
+            <span>Max Combined Cycle 9 Payout</span>
+            <strong style="color:#34d399;">€65.10 (+€55.10 Net)</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACTIVE SLIPS SECTION -->
+    <div id="section-active">
+      <div class="section-title">
+        <span>⚡ Active Locked Slips (Cycle 9)</span>
+        <span class="badge badge-lock">RULE-11 IMMUTABLE</span>
+      </div>
+      <div class="slips-grid" id="active-slips-container"></div>
+    </div>
+
+    <!-- AUTOPILOT & INTEL SECTION -->
+    <div id="section-autopilot" class="hidden">
+      <div class="section-title">
+        <span>🤖 24/7 Cloud Autopilot & 4-Hour Web Intel Feed</span>
+        <span class="badge badge-won" id="intel-updated-badge">Synced</span>
+      </div>
+      <div id="intel-container"></div>
+    </div>
+
+    <!-- HISTORY SECTION -->
+    <div id="section-history">
+      <div class="section-title">
+        <span>📜 Settled Slip History</span>
+        <div style="display:flex; gap:6px;">
+          <button class="btn" onclick="setHistoryFilter('ALL')">All</button>
+          <button class="btn" onclick="setHistoryFilter('WON')">Won</button>
+          <button class="btn" onclick="setHistoryFilter('LOST')">Lost</button>
+        </div>
+      </div>
+      <div class="slips-grid" id="history-slips-container"></div>
+    </div>
+
+    <!-- RULES SECTION -->
+    <div id="section-rules">
+      <div class="section-title">
+        <span>🛡️ Governance & Zero-Fabrication Rules (RULE-01 to RULE-17)</span>
+        <span class="badge badge-lost">STRICT ENFORCEMENT</span>
+      </div>
+      <div id="rules-container"></div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const DEFAULT_STATE = {
+  "meta": {
+    "last_refresh": "2026-12-05T14:54:00Z",
+    "timezone": "Europe/Nicosia (EET)",
+    "starting_bankroll": 100.0,
+    "target_bankroll": 500.0,
+    "target_deadline": "2026-12-31",
+    "current_cycle": 9,
+    "autopilot_schedules": {
+      "live_refresh_cron": "0 * * * *",
+      "web_intel_cron": "0 */4 * * *",
+      "daily_bet_cron": "0 8 * * *"
+    }
+  },
+  "metrics": {
+    "total_equity": 150.23,
+    "available_cash": 140.23,
+    "active_stakes": 10.0,
+    "net_pnl": 50.23,
+    "settled_roi_pct": 67.0,
+    "goal_progress_pct": 30.0,
+    "settled_wins": 4,
+    "settled_losses": 11,
+    "sprint_challenge": {
+      "target_wins": 3,
+      "window_size": 6,
+      "current_wins": 2,
+      "slip_ids": [
+        "SLIP-12",
+        "SLIP-13",
+        "SLIP-14",
+        "SLIP-15",
+        "SLIP-16",
+        "SLIP-17"
+      ]
+    }
+  },
+  "equity_history": [
+    {
+      "cycle": "Start",
+      "equity": 100.0
+    },
+    {
+      "cycle": "C1",
+      "equity": 114.2
+    },
+    {
+      "cycle": "C2",
+      "equity": 104.2
+    },
+    {
+      "cycle": "C3",
+      "equity": 135.45
+    },
+    {
+      "cycle": "C4",
+      "equity": 130.45
+    },
+    {
+      "cycle": "C5",
+      "equity": 120.45
+    },
+    {
+      "cycle": "C6",
+      "equity": 115.45
+    },
+    {
+      "cycle": "C7",
+      "equity": 105.45
+    },
+    {
+      "cycle": "C8",
+      "equity": 150.23
+    },
+    {
+      "cycle": "C9 (Live)",
+      "equity": 150.23
+    }
+  ],
+  "slips": [
+    {
+      "id": "SLIP-16",
+      "code": "#S16-0512A",
+      "cycle": 9,
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.49,
+      "potential_return": 22.45,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-05T11:58:00Z",
+      "rationale": "Core home favorites in strong tactical matchups; avoiding fragile Win & Over 1.5 combos (RULE-16).",
+      "legs": [
+        {
+          "fixture_id": "BUNDLE-0512-01",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-05 16:30 EET",
+          "match": "Bayer Leverkusen vs Borussia Mönchengladbach",
+          "market": "Bayer Leverkusen Win (1)",
+          "odds": 1.48,
+          "live_status": "IN-PLAY (Kickoff 16:30 EET — Awaiting Live API Sync)",
+          "score": "LIVE",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0512-02",
+          "league": "Premier League",
+          "kickoff": "2026-12-05 17:00 EET",
+          "match": "Aston Villa vs Crystal Palace",
+          "market": "Aston Villa Win (1)",
+          "odds": 1.67,
+          "live_status": "KICKOFF 17:00 EET",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0612-01",
+          "league": "Premier League",
+          "kickoff": "2026-12-06 16:00 EET",
+          "match": "Newcastle United vs Sunderland AFC",
+          "market": "Newcastle United Win (1)",
+          "odds": 1.82,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-17",
+      "code": "#S17-0512B",
+      "cycle": 9,
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.53,
+      "potential_return": 42.65,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-05T11:58:00Z",
+      "rationale": "High-value 4-fold pairing Bundesliga goals & Serie A powerhouse with DNB protection on Real Madrid and Arsenal (RULE-16 & RULE-17).",
+      "legs": [
+        {
+          "fixture_id": "BUNDLE-0512-03",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-05 16:30 EET",
+          "match": "RB Leipzig vs 1. FSV Mainz 05",
+          "market": "Over 2.5 Goals",
+          "odds": 1.5,
+          "live_status": "IN-PLAY (Kickoff 16:30 EET — Awaiting Live API Sync)",
+          "score": "LIVE",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0512-04",
+          "league": "Serie A",
+          "kickoff": "2026-12-05 19:00 EET",
+          "match": "Frosinone vs Inter Milan",
+          "market": "Inter Milan Win (2)",
+          "odds": 1.44,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0612-02",
+          "league": "La Liga",
+          "kickoff": "2026-12-06 17:15 EET",
+          "match": "Athletic Club vs Real Madrid",
+          "market": "Real Madrid Draw No Bet (DNB)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "BUNDLE-0612-03",
+          "league": "Premier League",
+          "kickoff": "2026-12-06 18:30 EET",
+          "match": "Tottenham Hotspur vs Arsenal FC",
+          "market": "Arsenal Draw No Bet (DNB)",
+          "odds": 1.54,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-15",
+      "code": "#S15-0212B",
+      "cycle": 8,
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.46,
+      "potential_return": 42.3,
+      "status": "WON",
+      "locked": true,
+      "pnl": 37.3,
+      "created_at": "2026-12-02T10:42:00Z",
+      "rationale": "Clean 4/4 sweep across La Liga and Premier League under RULE-17 discipline.",
+      "legs": [
+        {
+          "league": "La Liga",
+          "match": "Real Sociedad vs Real Madrid",
+          "market": "Real Madrid Win (2)",
+          "odds": 1.85,
+          "score": "0-4",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Liverpool FC vs Sunderland AFC",
+          "market": "Liverpool Win (1)",
+          "odds": 1.29,
+          "score": "2-1",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Aston Villa vs Everton FC",
+          "market": "Aston Villa DNB",
+          "odds": 1.5,
+          "score": "2-1",
+          "result": "WON"
+        },
+        {
+          "league": "La Liga",
+          "match": "FC Barcelona vs Atlético Madrid",
+          "market": "Over 2.5 Goals",
+          "odds": 1.55,
+          "score": "2-1",
+          "result": "WON"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-14",
+      "code": "#S14-0212A",
+      "cycle": 8,
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.53,
+      "potential_return": 12.48,
+      "status": "WON",
+      "locked": true,
+      "pnl": 7.48,
+      "created_at": "2026-12-02T10:42:00Z",
+      "rationale": "DNB safety net converted Tottenham 1-1 Fulham into a push (@ 1.00), locking 2.50 effective odds.",
+      "legs": [
+        {
+          "league": "Premier League",
+          "match": "Manchester City FC vs Leeds United",
+          "market": "Manchester City Win (1)",
+          "odds": 1.58,
+          "score": "2-0",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Chelsea FC vs Crystal Palace FC",
+          "market": "Chelsea Win (1)",
+          "odds": 1.58,
+          "score": "2-1",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Tottenham Hotspur vs Fulham FC",
+          "market": "Tottenham DNB",
+          "odds": 1.81,
+          "score": "1-1",
+          "result": "PUSH"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-13",
+      "code": "#S13-3011B",
+      "cycle": 7,
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.59,
+      "potential_return": 0.0,
+      "status": "LOST",
+      "locked": true,
+      "pnl": -5.0,
+      "created_at": "2026-11-30T16:37:00Z",
+      "rationale": "Triggered RULE-17 banning Away Team Over 1.5 goals after AC Milan won 0-1.",
+      "legs": [
+        {
+          "league": "Serie A",
+          "match": "US Lecce vs Atalanta BC",
+          "market": "Atalanta Win (2)",
+          "odds": 1.76,
+          "score": "1-2",
+          "result": "WON"
+        },
+        {
+          "league": "Serie A",
+          "match": "Cagliari Calcio vs AC Milan",
+          "market": "AC Milan Over 1.5 Team Goals",
+          "odds": 2.0,
+          "score": "0-1",
+          "result": "LOST"
+        },
+        {
+          "league": "La Liga",
+          "match": "RCD Espanyol vs Getafe CF",
+          "market": "Espanyol DNB",
+          "odds": 1.45,
+          "score": "0-0",
+          "result": "PUSH"
+        },
+        {
+          "league": "Championship",
+          "match": "Coventry City vs Ipswich Town",
+          "market": "Over 2.5 Goals",
+          "odds": 1.68,
+          "score": "2-0",
+          "result": "LOST"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-12",
+      "code": "#S12-3011A",
+      "cycle": 7,
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.78,
+      "potential_return": 0.0,
+      "status": "LOST",
+      "locked": true,
+      "pnl": -5.0,
+      "created_at": "2026-11-30T16:37:00Z",
+      "rationale": "Triggered RULE-17 avoiding midweek Cyprus derbies after AEK Larnaca 1-1 AEL Limassol.",
+      "legs": [
+        {
+          "league": "Serie A",
+          "match": "US Lecce vs Atalanta BC",
+          "market": "Over 2.5 Goals",
+          "odds": 1.6,
+          "score": "1-2",
+          "result": "WON"
+        },
+        {
+          "league": "Serie A",
+          "match": "Cagliari Calcio vs AC Milan",
+          "market": "AC Milan Win (2)",
+          "odds": 1.71,
+          "score": "0-1",
+          "result": "WON"
+        },
+        {
+          "league": "Cyprus 1. Div",
+          "match": "AEK Larnaca vs AEL Limassol",
+          "market": "AEK Larnaca Win (1)",
+          "odds": 1.75,
+          "score": "1-1",
+          "result": "LOST"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-11",
+      "code": "#S11-2911B",
+      "cycle": 6,
+      "type": "3-Fold",
+      "stake": 5.0,
+      "total_odds": 4.65,
+      "potential_return": 0.0,
+      "status": "LOST",
+      "locked": true,
+      "pnl": -5.0,
+      "created_at": "2026-11-29T10:00:00Z",
+      "rationale": "Real Sociedad heavy rotation resulted in 2-4 home loss to Sevilla.",
+      "legs": [
+        {
+          "league": "Serie A",
+          "match": "AS Roma vs AC Monza",
+          "market": "AS Roma Win & Over 1.5",
+          "odds": 1.45,
+          "score": "4-0",
+          "result": "WON"
+        },
+        {
+          "league": "La Liga",
+          "match": "Real Sociedad vs Sevilla FC",
+          "market": "Real Sociedad DNB",
+          "odds": 1.5,
+          "score": "2-4",
+          "result": "LOST"
+        },
+        {
+          "league": "Cyprus 1. Div",
+          "match": "Nea Salamina vs Omonia Nicosia",
+          "market": "Omonia Win & Over 1.5",
+          "odds": 2.14,
+          "score": "1-2",
+          "result": "WON"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-10",
+      "code": "#S10-2911A",
+      "cycle": 6,
+      "type": "3-Fold",
+      "stake": 5.0,
+      "total_odds": 4.82,
+      "potential_return": 0.0,
+      "status": "LOST",
+      "locked": true,
+      "pnl": -5.0,
+      "created_at": "2026-11-29T10:00:00Z",
+      "rationale": "Pafos failed to score in 0-1 loss vs Aris Limassol despite Arsenal 2-2 DNB push.",
+      "legs": [
+        {
+          "league": "La Liga",
+          "match": "Deportivo La Coruña vs FC Barcelona",
+          "market": "Barcelona Win & Over 1.5",
+          "odds": 1.48,
+          "score": "1-5",
+          "result": "WON"
+        },
+        {
+          "league": "Premier League",
+          "match": "Arsenal FC vs Manchester City",
+          "market": "Arsenal DNB",
+          "odds": 1.52,
+          "score": "2-2",
+          "result": "PUSH"
+        },
+        {
+          "league": "Cyprus 1. Div",
+          "match": "Pafos FC vs Aris Limassol",
+          "market": "BTTS Yes",
+          "odds": 2.14,
+          "score": "0-1",
+          "result": "LOST"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "RULE-01",
+      "title": "Fixed €5.00 Flat Staking",
+      "desc": "Every accumulator slip uses a strict €5.00 flat stake to protect bankroll longevity."
+    },
+    {
+      "id": "RULE-02",
+      "title": "100€ to 500€ Target Discipline",
+      "desc": "All sizing and odds selection calibrated to reach €500.00 by 31/12/2026."
+    },
+    {
+      "id": "RULE-03",
+      "title": "Pre-Match Team News Filter",
+      "desc": "Verify confirmed injuries, suspensions, and rotation risks before locking picks."
+    },
+    {
+      "id": "RULE-04",
+      "title": "Draw No Bet (DNB) Shield",
+      "desc": "Use DNB on high-variance away favorites or top-six clashes to convert draws into 1.00 pushes."
+    },
+    {
+      "id": "RULE-05",
+      "title": "League Tier Quality Gate",
+      "desc": "Prioritize top European leagues and high-liquidity Cyprus 1st Division fixtures."
+    },
+    {
+      "id": "RULE-06",
+      "title": "No Correlated Trap Legs",
+      "desc": "Never stack conflicting markets inside the same accumulator."
+    },
+    {
+      "id": "RULE-07",
+      "title": "Strict Full-Time Settlement Lock",
+      "desc": "Never settle a winning slip until every leg reaches official FT; settle LOST immediately only when mathematically dead."
+    },
+    {
+      "id": "RULE-08",
+      "title": "Odds Value Floor",
+      "desc": "Avoid sub-1.25 low-value traps that add variance without meaningful multiplier lift."
+    },
+    {
+      "id": "RULE-09",
+      "title": "Post-Match Self-Critique Mandatory",
+      "desc": "Every settled cycle requires documented root-cause analysis."
+    },
+    {
+      "id": "RULE-10",
+      "title": "No Overlapping Duplicate Cycles",
+      "desc": "Wait for active cycle settlement or open slots before launching a new cycle."
+    },
+    {
+      "id": "RULE-11",
+      "title": "Immutable Slip Integrity",
+      "desc": "Once placed and locked, slip selections, stakes, and odds can NEVER be altered or deleted."
+    },
+    {
+      "id": "RULE-12",
+      "title": "Real Market Odds Alignment",
+      "desc": "Odds must reflect realistic Novibet Cyprus / European market pricing."
+    },
+    {
+      "id": "RULE-13",
+      "title": "Max 2 Slips Per Cycle",
+      "desc": "Cap exposure at €10.00 per cycle across 1x 3-Fold Core and 1x 4-Fold Value."
+    },
+    {
+      "id": "RULE-14",
+      "title": "ZERO FABRICATION & LIVE SEARCH PROOF",
+      "desc": "CRITICAL: Never invent matches, scores, minutes, or odds. Every fixture_id and live score must come from verified live API/Search data."
+    },
+    {
+      "id": "RULE-15",
+      "title": "Lineup Confirmation Check",
+      "desc": "Account for heavy squad rotation in congested fixture windows."
+    },
+    {
+      "id": "RULE-16",
+      "title": "3/6 Sprint Discipline & Combo-Breaker",
+      "desc": "Eliminate fragile 'Win & Over 1.5' combos; pair 1x 3-Fold (~4.50) + 1x 4-Fold (~8.50)."
+    },
+    {
+      "id": "RULE-17",
+      "title": "Team Totals & Midweek Cyprus Derby Avoidance",
+      "desc": "Ban 'Away Team Over 1.5' markets and midweek Cyprus derby 1X2 picks."
+    }
+  ]
+};
+    const DEFAULT_INTEL = {
+  "updated_at": "2026-12-05T14:54:00Z",
+  "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
+  "sources_monitored": [
+    "BBC Sport Football RSS",
+    "Sky Sports Football RSS",
+    "ESPN Soccer News RSS",
+    "The Guardian Football RSS",
+    "API-Football Verified Fixtures & Odds"
+  ],
+  "news_headlines": [
+    {
+      "source": "System Init",
+      "title": "Autopilot 4-Hour Web Intel Scraper Ready",
+      "summary": "Waiting for first GitHub Actions scheduled run to ingest live RSS match previews, injury updates, and verified fixture IDs.",
+      "published": "2026-12-05T14:54:00Z"
+    }
+  ],
+  "verified_fixtures": []
+};
+
+    let appState = structuredClone(DEFAULT_STATE);
+    let intelState = structuredClone(DEFAULT_INTEL);
+    let historyFilter = 'ALL';
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.style.display = 'block';
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => { el.style.display = 'none'; }, 3500);
+    }
+
+    function copyCommand(text) {
+      navigator.clipboard?.writeText(text);
+      showToast('📋 Αντιγράφηκε η εντολή! Επικόλλησέ την στο chat.');
+    }
+
+    async function syncFromJson(manual = false) {
+      try {
+        const [sRes, iRes] = await Promise.all([
+          fetch('./state.json?t=' + Date.now()),
+          fetch('./intel_report.json?t=' + Date.now())
+        ]);
+        if (sRes.ok) appState = await sRes.json();
+        if (iRes.ok) intelState = await iRes.json();
+        renderAll();
+        if (manual) showToast('✅ Συγχρονίστηκε επιτυχώς με state.json & intel_report.json!');
+      } catch (e) {
+        renderAll();
+        if (manual) showToast('ℹ️ Τοπική προβολή ενεργή (ανέβασε στο GitHub Pages για αυτόματο cloud sync).');
+      }
+    }
+
+    function switchTab(tab, el) {
+      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+      if (el) el.classList.add('active');
+
+      const overview = document.getElementById('tab-overview');
+      const active = document.getElementById('section-active');
+      const autopilot = document.getElementById('section-autopilot');
+      const history = document.getElementById('section-history');
+      const rules = document.getElementById('section-rules');
+
+      if (tab === 'overview') {
+        overview.classList.remove('hidden');
+        active.classList.remove('hidden');
+        autopilot.classList.add('hidden');
+        history.classList.remove('hidden');
+        rules.classList.remove('hidden');
+      } else {
+        overview.classList.add('hidden');
+        active.classList.toggle('hidden', tab !== 'active');
+        autopilot.classList.toggle('hidden', tab !== 'autopilot');
+        history.classList.toggle('hidden', tab !== 'history');
+        rules.classList.toggle('hidden', tab !== 'rules');
+      }
+    }
+
+    function setHistoryFilter(f) {
+      historyFilter = f;
+      renderAll();
+    }
+
+    function renderSlipCard(slip) {
+      const statusBadge = slip.status === 'LIVE'
+        ? '<span class="badge badge-live">🔴 LIVE IN-PLAY</span>'
+        : slip.status === 'WON'
+          ? `<span class="badge badge-won">✅ WON (+€${slip.pnl.toFixed(2)})</span>`
+          : `<span class="badge badge-lost">❌ LOST (-€${Math.abs(slip.pnl).toFixed(2)})</span>`;
+
+      const legsHtml = slip.legs.map(leg => {
+        const resClass = leg.result === 'WON' ? 'badge-won'
+          : leg.result === 'LOST' ? 'badge-lost'
+          : leg.result === 'PUSH' ? 'badge-push' : 'badge-live';
+        return `
+          <div class="leg-item">
+            <div class="leg-top">
+              <span>${leg.league} • ${leg.kickoff || ''}</span>
+              <span>${leg.live_status || leg.score || ''}</span>
+            </div>
+            <div class="leg-match">${leg.match}</div>
+            <div class="leg-bot">
+              <span style="color:#60a5fa; font-weight:600;">${leg.market} @ ${leg.odds.toFixed(2)}</span>
+              <span class="badge ${resClass}">${leg.score || 'NS'} • ${leg.result}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <div class="slip-card">
+          <div class="slip-header">
+            <div>
+              <strong>${slip.id}</strong> <span style="color:var(--text-muted); font-size:12px;">${slip.code} • ${slip.type}</span>
+            </div>
+            ${statusBadge}
+          </div>
+          ${legsHtml}
+          <div style="font-size:12px; color:var(--text-secondary); margin-top:8px;">${slip.rationale || ''}</div>
+          <div class="slip-footer">
+            <span>Stake: <strong>€${slip.stake.toFixed(2)}</strong> • Total Odds: <strong>${slip.total_odds.toFixed(2)}</strong></span>
+            <span style="color:#34d399; font-weight:700;">Return: €${slip.potential_return.toFixed(2)}</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAll() {
+      const q = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+      const m = appState.metrics;
+
+      document.getElementById('kpi-equity').textContent = `€${m.total_equity.toFixed(2)}`;
+      document.getElementById('kpi-pnl').textContent = `${m.net_pnl >= 0 ? '+' : ''}€${m.net_pnl.toFixed(2)} Net P/L (${m.net_pnl >= 0 ? '+' : ''}${((m.total_equity - 100)).toFixed(1)}%)`;
+      document.getElementById('kpi-cash').textContent = `€${m.available_cash.toFixed(2)}`;
+      document.getElementById('kpi-locked').textContent = `€${m.active_stakes.toFixed(2)} Locked in Active Slips`;
+      document.getElementById('kpi-roi').textContent = `${m.settled_roi_pct >= 0 ? '+' : ''}${m.settled_roi_pct.toFixed(1)}%`;
+      document.getElementById('kpi-record').textContent = `${m.settled_wins}W - ${m.settled_losses}L • Sprint: ${m.sprint_challenge.current_wins}/${m.sprint_challenge.target_wins} Wins`;
+
+      document.getElementById('sb-goal-pct').textContent = `${m.goal_progress_pct.toFixed(1)}%`;
+      document.getElementById('sb-goal-amt').textContent = `€${m.total_equity.toFixed(2)} / €500.00`;
+      document.getElementById('sb-goal-bar').style.width = `${m.goal_progress_pct}%`;
+      document.getElementById('target-pct-lbl').textContent = `${m.goal_progress_pct.toFixed(1)}% (€${m.total_equity.toFixed(2)} / €500.00)`;
+      document.getElementById('target-bar').style.width = `${m.goal_progress_pct}%`;
+
+      const sprintPct = Math.min(100, (m.sprint_challenge.current_wins / m.sprint_challenge.target_wins) * 100);
+      document.getElementById('sprint-badge').textContent = `${m.sprint_challenge.current_wins} / ${m.sprint_challenge.target_wins} WINS`;
+      document.getElementById('sprint-pct-lbl').textContent = `${sprintPct.toFixed(1)}% (${Math.max(0, m.sprint_challenge.target_wins - m.sprint_challenge.current_wins)} Win Needed)`;
+      document.getElementById('sprint-bar').style.width = `${sprintPct}%`;
+
+      // Equity Bar Chart
+      const maxEq = Math.max(...appState.equity_history.map(x => x.equity), 160);
+      document.getElementById('equity-bar-chart').innerHTML = appState.equity_history.map(pt => {
+        const h = Math.max(15, Math.round((pt.equity / maxEq) * 100));
+        const isPeak = pt.equity >= 150;
+        return `
+          <div class="bar-col">
+            <div class="bar-val">€${pt.equity.toFixed(0)}</div>
+            <div class="bar-rect ${isPeak ? 'peak' : ''}" style="height:${h}%;"></div>
+            <div class="bar-lbl">${pt.cycle}</div>
+          </div>
+        `;
+      }).join('');
+
+      // Filter slips
+      const matchesQuery = (slip) => {
+        if (!q) return true;
+        const blob = JSON.stringify(slip).toLowerCase();
+        return blob.includes(q);
+      };
+
+      const activeSlips = appState.slips.filter(s => s.status === 'LIVE' && matchesQuery(s));
+      const historySlips = appState.slips.filter(s => s.status !== 'LIVE' && (historyFilter === 'ALL' || s.status === historyFilter) && matchesQuery(s));
+
+      document.getElementById('nav-active-count').textContent = activeSlips.length;
+      document.getElementById('nav-history-count').textContent = historySlips.length;
+      document.getElementById('active-slips-container').innerHTML = activeSlips.map(renderSlipCard).join('') || '<div class="card">No matching active slips.</div>';
+      document.getElementById('history-slips-container').innerHTML = historySlips.map(renderSlipCard).join('') || '<div class="card">No matching settled slips.</div>';
+
+      // Intel Feed
+      document.getElementById('intel-updated-badge').textContent = 'Updated: ' + (intelState.updated_at || '');
+      document.getElementById('intel-container').innerHTML = (intelState.news_headlines || []).map(item => `
+        <div class="rule-card">
+          <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--accent-cyan); margin-bottom:4px;">
+            <strong>${item.source}</strong>
+            <span>${item.published || ''}</span>
+          </div>
+          <div style="font-size:14px; font-weight:700; margin-bottom:4px;">${item.title}</div>
+          <div style="font-size:12px; color:var(--text-secondary);">${item.summary}</div>
+        </div>
+      `).join('');
+
+      // Rules
+      const filteredRules = appState.rules.filter(r => !q || JSON.stringify(r).toLowerCase().includes(q));
+      document.getElementById('nav-rules-count').textContent = filteredRules.length;
+      document.getElementById('rules-container').innerHTML = filteredRules.map(r => `
+        <div class="rule-card ${r.id === 'RULE-14' ? 'critical' : ''}">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+            <strong style="color:${r.id === 'RULE-14' ? '#f87171' : '#60a5fa'};">${r.id} — ${r.title}</strong>
+            <span class="badge ${r.id === 'RULE-14' ? 'badge-lost' : 'badge-lock'}">ACTIVE</span>
+          </div>
+          <div style="font-size:13px; color:var(--text-secondary);">${r.desc}</div>
+        </div>
+      `).join('');
+    }
+
+    // Live 1-second Countdown Timers for 1h Live Refresh, 4h Web Intel, and 10:00 EET (08:00 UTC) Daily Bet
+    let lastAutoHour = new Date().getUTCHours();
+    function updateCountdowns() {
+      const now = new Date();
+
+      // Next 1h mark (:00)
+      const next1h = new Date(now);
+      next1h.setUTCMinutes(60, 0, 0);
+      const diff1h = Math.max(0, Math.floor((next1h - now) / 1000));
+      const m1 = String(Math.floor(diff1h / 60)).padStart(2, '0');
+      const s1 = String(diff1h % 60).padStart(2, '0');
+      document.getElementById('timer-1h').textContent = `${m1}:${s1}`;
+
+      // Auto-sync browser JSON when top of hour passes
+      if (now.getUTCHours() !== lastAutoHour) {
+        lastAutoHour = now.getUTCHours();
+        syncFromJson(false);
+      }
+
+      // Next 4h mark (00, 04, 08, 12, 16, 20 UTC)
+      const next4hHour = (Math.floor(now.getUTCHours() / 4) + 1) * 4;
+      const next4h = new Date(now);
+      next4h.setUTCHours(next4hHour, 0, 0, 0);
+      const diff4h = Math.max(0, Math.floor((next4h - now) / 1000));
+      const h4 = String(Math.floor(diff4h / 3600)).padStart(2, '0');
+      const m4 = String(Math.floor((diff4h % 3600) / 60)).padStart(2, '0');
+      const s4 = String(diff4h % 60).padStart(2, '0');
+      document.getElementById('timer-4h').textContent = `${h4}:${m4}:${s4}`;
+
+      // Next 10:00 EET = 08:00 UTC
+      const next10am = new Date(now);
+      next10am.setUTCHours(8, 0, 0, 0);
+      if (next10am <= now) next10am.setUTCDate(next10am.getUTCDate() + 1);
+      const diff10 = Math.max(0, Math.floor((next10am - now) / 1000));
+      const h10 = String(Math.floor(diff10 / 3600)).padStart(2, '0');
+      const m10 = String(Math.floor((diff10 % 3600) / 60)).padStart(2, '0');
+      const s10 = String(diff10 % 60).padStart(2, '0');
+      document.getElementById('timer-10am').textContent = `${h10}:${m10}:${s10}`;
+    }
+
+    syncFromJson(false);
+    updateCountdowns();
+    setInterval(updateCountdowns, 1000);
+  </script>
+</body>
+</html>
