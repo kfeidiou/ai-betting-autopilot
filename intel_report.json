@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:11:33.680003+00:00",
+  "updated_at": "2026-12-06T12:53:07.505611+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,21 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Chaos, confusion and a game that nearly didn't happen",
-      "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-      "published": "Sat, 05 Dec 2026 22:58:35 GMT"
+      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+      "published": "Sun, 06 Dec 2026 11:59:19 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Wiegman building England 2.0 as World Cup beckons",
-      "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-      "published": "Sat, 05 Dec 2026 19:31:15 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Wales feel the pain at someone else's party",
-      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
-      "published": "Sun, 06 Dec 2026 08:22:02 GMT"
+      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+      "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+      "published": "Sun, 06 Dec 2026 06:23:39 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,9 +29,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
-      "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to one of the most complicated there has ever been.",
-      "published": "Sun, 06 Dec 2026 06:23:39 GMT"
+      "title": "Who has qualified for 2027 Women's World Cup?",
+      "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+      "published": "Sun, 06 Dec 2026 09:32:50 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "What does missing World Cup mean for women's football in Scotland?",
+      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
+      "published": "Sun, 06 Dec 2026 11:31:32 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Wales feel the pain at someone else's party",
+      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+      "published": "Sun, 06 Dec 2026 08:22:02 GMT"
     },
     {
       "source": "BBC Sport",
@@ -47,19 +53,49 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Foden might leave Man City - Sunday's gossip",
-      "summary": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-      "published": "Sat, 05 Dec 2026 21:55:54 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Sun, 06 Dec 2026 06:57:35 GMT"
+      "title": "Wiegman building England 2.0 as World Cup beckons",
+      "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+      "published": "Sat, 05 Dec 2026 19:31:15 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Hearn: Fury has been \"dropped twice\" in sparring ahead of AJ fight in Cardiff",
+      "title": "Everton vs Fulham team news as Dibling returns LIVE!",
+      "summary": "",
+      "published": "Thu, 03 Dec 2026 11:21:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Newcastle vs Sunderland team news LIVE!",
+      "summary": "",
+      "published": "Sun, 06 Dec 2026 12:20:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Burnley leading - and on course for first home win in 414 days LIVE!",
+      "summary": "",
+      "published": "Sun, 06 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Abu Dhabi GP: Hadjar on pole from Antonelli as he targets maiden F1 win LIVE!",
+      "summary": "",
+      "published": "Sun, 06 Dec 2026 11:25:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Tongue ruled out of England's tour of South Africa",
+      "summary": "Josh Tongue has been ruled out of England's forthcoming tour of South Africa due to a toe injury.",
+      "published": "Sun, 06 Dec 2026 10:03:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Ireland's Dunne wins F2 title as Tsolov crashes out at start",
+      "summary": "Ireland's Alex Dunne was crowned Formula 2 champion after title rival Nikola Tsolov crashed out on the opening lap of the season-ending race in Abu Dhabi.",
+      "published": "Sun, 06 Dec 2026 10:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hearn: Fury has been 'dropped twice' in sparring ahead of AJ fight",
       "summary": "",
       "published": "Sun, 06 Dec 2026 07:29:00 GMT"
     },
@@ -70,57 +106,21 @@
       "published": "Sun, 06 Dec 2026 07:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Trump to face world champion and new No 1 Wu in Sunday's UK final",
-      "summary": "Judd Trump is into his third straight UK Championship final and a sixth in total with the two-time winner to meet reigning world champion and new world No 1 Wu Yize in Sunday's showpiece.",
-      "published": "Sun, 06 Dec 2026 00:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Papers: Foden could leave Man City in January",
-      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
-      "published": "Sun, 06 Dec 2026 09:35:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Euro latest: Gordon scores and Raphinha brings up 100th Barcelona goal in win",
-      "summary": "",
-      "published": "Sat, 05 Dec 2026 22:35:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Lawrie's superb comeback in vain as teenager knocked out in Lakeside semis",
-      "summary": "Teenage top seed Mitchell Lawrie's stunning comeback was in vain as he suffered a semi-final defeat at the WDF World Darts Championship.",
-      "published": "Sat, 05 Dec 2026 22:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Brighton latest: Hurzeler: No panic over goal drought",
-      "summary": "",
-      "published": "Sat, 05 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Thiago taps in LATE equaliser against Man City",
-      "summary": "FREE TO WATCH: Highlights from Brentford&#8217;s match against Manchester City in the Premier League.",
-      "published": "Sat, 05 Dec 2026 22:13:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "North London derby awaits and Newcastle v Sunderland buildup – matchday live",
       "summary": "<p>⚽️ News and updates going into Sunday’s major games<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Latest tables</a> | Get in touch <a href=\"mailto:matchday.live@guardian.co.uk\">by email</a></p><p>With that my watch has ended f",
-      "published": "Sun, 06 Dec 2026 10:02:27 GMT"
+      "published": "Sun, 06 Dec 2026 12:40:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Breaking point: fans were pushed to limit by Manchester United hierarchy’s contempt | Dominic Booth",
-      "summary": "<p>Protest failed to achieve ultimate goal of scuppering Coventry game but did send a powerful message to the club’s owners</p><p>It may have appeared from the outside that the 150 or so Manchester United supporters packed into the narrow lane outside the club’s Carrington training ground did not get their wish. United",
-      "published": "Sat, 05 Dec 2026 19:56:12 GMT"
+      "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
+      "summary": "<ul><li><p>Coventry match kick-off was delayed by 95 minutes</p></li><li><p>Co-owner refuses to comment on if family will leave club</p></li></ul><p>Avram Glazer has said he does not blame Manchester United fans for trying to stop Saturday’s fixture against Coventry, though the co-owner was “disappointed” at the action",
+      "published": "Sun, 06 Dec 2026 10:51:43 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-      "summary": "<p>England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel in Brazil</p><p>The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the European champions for",
+      "summary": "<p>England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel</p><p>The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the European champions forced to pla",
       "published": "Sun, 06 Dec 2026 08:00:50 GMT"
     },
     {
@@ -183,17 +183,6 @@
       "kickoff_utc": "2026-12-06T16:30Z",
       "home": "Tottenham Hotspur",
       "away": "Arsenal",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880122",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-06T12:00Z",
-      "home": "Burnley",
-      "away": "Preston North End",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
@@ -321,50 +310,6 @@
       "away_score": 0
     },
     {
-      "fixture_id": "espn:ger.2:401885037",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-06T12:30Z",
-      "home": "St. Pauli",
-      "away": "1. FC Heidenheim 1846",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885035",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-06T12:30Z",
-      "home": "SV Darmstadt 98",
-      "away": "TSV Eintracht Braunschweig",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885038",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-06T12:30Z",
-      "home": "VfL Wolfsburg",
-      "away": "1. FC Magdeburg",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.1:401875017",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-06T11:30Z",
-      "home": "Genoa",
-      "away": "Torino",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:ita.1:401875029",
       "league": "Serie A",
       "kickoff_utc": "2026-12-06T14:00Z",
@@ -475,17 +420,6 @@
       "away_score": 0
     },
     {
-      "fixture_id": "espn:ned.1:401875524",
-      "league": "Eredivisie",
-      "kickoff_utc": "2026-12-06T11:15Z",
-      "home": "Heerenveen",
-      "away": "SC Cambuur",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:ned.1:401875528",
       "league": "Eredivisie",
       "kickoff_utc": "2026-12-06T13:30Z",
@@ -557,17 +491,6 @@
       "kickoff_utc": "2026-12-06T20:30Z",
       "home": "FC Famalicao",
       "away": "Académico de Viseu",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:tur.1:401888229",
-      "league": "Turkish Süper Lig",
-      "kickoff_utc": "2026-12-06T10:30Z",
-      "home": "Erzurum BB",
-      "away": "Kocaelispor",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
