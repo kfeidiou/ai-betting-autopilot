@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-06T20:46:17.437143+00:00",
+    "last_refresh": "2026-12-06T21:43:46.705108+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,13 +13,13 @@
     }
   },
   "metrics": {
-    "total_equity": 135.23,
-    "available_cash": 130.23,
-    "active_stakes": 5.0,
-    "net_pnl": 35.23,
-    "settled_roi_pct": 21.7,
-    "goal_progress_pct": 27.0,
-    "settled_wins": 2,
+    "total_equity": 153.25,
+    "available_cash": 153.25,
+    "active_stakes": 0,
+    "net_pnl": 53.25,
+    "settled_roi_pct": 55.6,
+    "goal_progress_pct": 30.6,
+    "settled_wins": 3,
     "settled_losses": 7,
     "sprint_challenge": {
       "target_wins": 3,
@@ -75,6 +75,10 @@
     {
       "cycle": "C9 (Live)",
       "equity": 150.23
+    },
+    {
+      "cycle": "C10-SLIP-18",
+      "equity": 153.25
     }
   ],
   "slips": [
@@ -86,10 +90,10 @@
       "type": "3-Fold Core",
       "stake": 5.0,
       "total_odds": 4.6,
-      "potential_return": 23.0,
-      "status": "LIVE",
+      "potential_return": 23.02,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 18.02,
       "created_at": "2026-12-06T10:11:33.679801+00:00",
       "rationale": "Strict compliance with Rule-01 (€5 flat stake), Rule-05 (top European leagues quality gate), Rule-08/12 (realistic Novibet odds floor above 1.25), and Rule-13/16 (3-Fold Core targeting combined odds between 4.20 and 5.10 using distinct fixtures). All selections backed by pre-match team news filters avoiding rotation risks.",
       "legs": [
@@ -122,9 +126,9 @@
           "match": "Marseille vs Nice",
           "market": "Marseille Win (1)",
           "odds": 1.8,
-          "live_status": "HT",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-0",
+          "result": "WON"
         }
       ]
     },
