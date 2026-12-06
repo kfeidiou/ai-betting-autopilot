@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-06T18:45:11.630788+00:00",
+    "last_refresh": "2026-12-06T19:50:45.109630+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -100,9 +100,9 @@
           "match": "Juventus vs Udinese",
           "market": "Juventus Win (1)",
           "odds": 1.65,
-          "live_status": "88'",
+          "live_status": "FT",
           "score": "4-0",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:ned.1:401875528",
@@ -122,8 +122,8 @@
           "match": "Marseille vs Nice",
           "market": "Marseille Win (1)",
           "odds": 1.8,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "6'",
+          "score": "0-0",
           "result": "PENDING"
         }
       ]
