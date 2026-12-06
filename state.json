@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-06T19:50:45.109630+00:00",
+    "last_refresh": "2026-12-06T20:46:17.437143+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -122,7 +122,7 @@
           "match": "Marseille vs Nice",
           "market": "Marseille Win (1)",
           "odds": 1.8,
-          "live_status": "6'",
+          "live_status": "HT",
           "score": "0-0",
           "result": "PENDING"
         }
