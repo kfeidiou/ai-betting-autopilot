@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-06T14:51:04.454767+00:00",
+    "last_refresh": "2026-12-06T15:42:19.848944+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -111,9 +111,9 @@
           "match": "Ajax Amsterdam vs FC Utrecht",
           "market": "Ajax Amsterdam Win (1)",
           "odds": 1.55,
-          "live_status": "62'",
-          "score": "2-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "4-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:fra.1:401876383",
@@ -150,8 +150,8 @@
           "match": "Everton vs Fulham",
           "market": "Everton Draw No Bet (1 DNB)",
           "odds": 1.5,
-          "live_status": "HT",
-          "score": "1-1",
+          "live_status": "83'",
+          "score": "2-2",
           "result": "PENDING"
         },
         {
@@ -161,8 +161,8 @@
           "match": "Athletic Club vs Real Madrid",
           "market": "Over 2.5 Goals",
           "odds": 1.85,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "25'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -172,8 +172,8 @@
           "match": "Lazio vs Atalanta",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "HT",
-          "score": "1-2",
+          "live_status": "84'",
+          "score": "2-2",
           "result": "PENDING"
         },
         {
@@ -183,7 +183,7 @@
           "match": "Schalke 04 vs Borussia Dortmund",
           "market": "Borussia Dortmund Win (2)",
           "odds": 1.7,
-          "live_status": "21'",
+          "live_status": "53'",
           "score": "0-1",
           "result": "PENDING"
         }
