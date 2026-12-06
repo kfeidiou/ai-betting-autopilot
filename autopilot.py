@@ -18,6 +18,7 @@ except ImportError:
     HAS_GENAI = False
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODELS = ["gemini-3.8-flash", "gemini-2.5-flash"]
 
 STATE_FILE = "state.json"
 INTEL_FILE = "intel_report.json"
@@ -123,6 +124,25 @@ def load_json(path, default):
 def save_json(path, data):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
+
+
+def call_gemini_search(client, prompt):
+    last_err = None
+    for model_name in GEMINI_MODELS:
+        try:
+            print(f"[Gemini] Calling {model_name} with Google Search grounding...")
+            return client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    tools=[{"google_search": {}}],
+                    temperature=0.2
+                )
+            )
+        except Exception as exc:
+            print(f"[Warn] Model {model_name} failed: {exc}")
+            last_err = exc
+    raise last_err
 
 
 def recalculate_metrics(state):
@@ -296,14 +316,7 @@ def run_post_match_autopsy(state, slip):
     """
 
     try:
-        response = client.models.generate_content(
-            model="gemini-2.5-pro",
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                tools=[{"google_search": {}}],
-                temperature=0.2
-            )
-        )
+        response = call_gemini_search(client, prompt)
         raw_text = response.text.strip()
         if raw_text.startswith("```"):
             raw_text = raw_text.split("\n", 1)[1].rsplit("```", 1)[0].strip()
@@ -660,14 +673,7 @@ def run_daily_bet_placement():
     }}
     """
 
-    response = client.models.generate_content(
-        model="gemini-2.5-pro",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            tools=[{"google_search": {}}],
-            temperature=0.2
-        )
-    )
+    response = call_gemini_search(client, prompt)
 
     raw_text = response.text.strip()
     if raw_text.startswith("```"):
@@ -684,6 +690,7 @@ def run_daily_bet_placement():
         for leg in raw_slip.get("legs", []):
             fid = leg.get("fixture_id")
             if fid not in valid_ids or fid in used_fids:
+                print(f"[Warn] Rejected fixture_id '{fid}' (not in verified list or duplicate).")
                 valid_slip = False
                 break
             used_fids.add(fid)
@@ -734,7 +741,7 @@ def run_daily_bet_placement():
         save_json(STATE_FILE, state)
         print(f"Locked Cycle {next_cycle} slips successfully!")
     else:
-        print("Validation failed (fixture ID mismatch or incomplete legs). No slips placed per RULE-14.")
+        print(f"Validation failed (accepted {len(accepted_slips)}/2 slips). No slips placed per RULE-14.")
 
 
 # ---------------------------------------------------------
