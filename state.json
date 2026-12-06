@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-06T10:11:33.679801+00:00",
+    "last_refresh": "2026-12-06T10:49:55.506718+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -100,7 +100,7 @@
           "match": "Juventus vs Udinese",
           "market": "Juventus Win (1)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -111,7 +111,7 @@
           "match": "Ajax Amsterdam vs FC Utrecht",
           "market": "Ajax Amsterdam Win (1)",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -122,7 +122,7 @@
           "match": "Marseille vs Nice",
           "market": "Marseille Win (1)",
           "odds": 1.8,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -150,7 +150,7 @@
           "match": "Everton vs Fulham",
           "market": "Everton Draw No Bet (1 DNB)",
           "odds": 1.5,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -161,7 +161,7 @@
           "match": "Athletic Club vs Real Madrid",
           "market": "Over 2.5 Goals",
           "odds": 1.85,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -172,7 +172,7 @@
           "match": "Lazio vs Atalanta",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -183,7 +183,7 @@
           "match": "Schalke 04 vs Borussia Dortmund",
           "market": "Borussia Dortmund Win (2)",
           "odds": 1.7,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
