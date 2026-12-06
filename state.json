@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-06T12:53:12.068716+00:00",
+    "last_refresh": "2026-12-06T13:58:33.969114+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -111,8 +111,8 @@
           "match": "Ajax Amsterdam vs FC Utrecht",
           "market": "Ajax Amsterdam Win (1)",
           "odds": 1.55,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "27'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
