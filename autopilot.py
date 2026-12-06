@@ -734,4 +734,78 @@ def run_daily_bet_placement():
             })
 
         if valid_slip and len(built_legs) in (3, 4):
-            total_
+            total_odds = round(total_odds, 2)
+            slip_id = f"SLIP-{next_num + idx}"
+            date_tag = now_utc.strftime("%d%m")
+            suffix = "A" if idx == 0 else "B"
+            accepted_slips.append({
+                "id": slip_id,
+                "code": f"#S{next_num + idx}-{date_tag}{suffix}",
+                "cycle": next_cycle,
+                "eet_date": today_eet,
+                "type": raw_slip.get("type", f"{len(built_legs)}-Fold"),
+                "stake": 5.00,
+                "total_odds": total_odds,
+                "potential_return": round(5.00 * total_odds, 2),
+                "status": "LIVE",
+                "locked": True,
+                "pnl": 0.00,
+                "created_at": now_utc.isoformat(),
+                "rationale": raw_slip.get("rationale", "Self-evolving 10:00 EET verified selection."),
+                "legs": built_legs
+            })
+
+    if len(accepted_slips) == 2:
+        for s in reversed(accepted_slips):
+            state["slips"].insert(0, s)
+            state["metrics"]["available_cash"] = round(state["metrics"]["available_cash"] - s["stake"], 2)
+        state["meta"]["current_cycle"] = next_cycle
+        recalculate_metrics(state)
+        state["meta"]["last_refresh"] = now_utc.isoformat()
+        save_json(STATE_FILE, state)
+        print(f"Locked Cycle {next_cycle} slips successfully!")
+    else:
+        print(f"Validation failed (accepted {len(accepted_slips)}/2 slips). No slips placed per RULE-14.")
+
+
+# ---------------------------------------------------------
+# MODE 4: LOCAL 1-CLICK 24/7 DAEMON + WEB DASHBOARD SERVER
+# ---------------------------------------------------------
+def run_local_daemon():
+    PORT = 8080
+    handler = http.server.SimpleHTTPRequestHandler
+    httpd = socketserver.TCPServer(("", PORT), handler)
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    print(f"============================================================")
+    print(f" AI BETTING AUTOPILOT 24/7 RUNNING AT http://localhost:{PORT}")
+    print(f"============================================================")
+
+    run_intel_scraper()
+    run_live_refresh()
+
+    last_hour = -1
+    while True:
+        now_utc = datetime.datetime.now(datetime.timezone.utc)
+        if now_utc.minute == 0 and now_utc.hour != last_hour:
+            last_hour = now_utc.hour
+            if now_utc.hour % 4 == 0:
+                run_intel_scraper()
+            run_live_refresh()
+            if now_utc.hour == 8:  # 10:00 AM Cyprus (EET)
+                run_daily_bet_placement()
+        time.sleep(20)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--mode", choices=["live", "intel", "bet", "daemon"], default="daemon")
+    args = parser.parse_args()
+
+    if args.mode == "live":
+        run_live_refresh()
+    elif args.mode == "intel":
+        run_intel_scraper()
+    elif args.mode == "bet":
+        run_daily_bet_placement()
+    else:
+        run_local_daemon()
