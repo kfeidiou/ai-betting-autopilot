@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-06T17:42:16.812039+00:00",
+    "last_refresh": "2026-12-06T18:45:11.630788+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -100,8 +100,8 @@
           "match": "Juventus vs Udinese",
           "market": "Juventus Win (1)",
           "odds": 1.65,
-          "live_status": "41'",
-          "score": "1-0",
+          "live_status": "88'",
+          "score": "4-0",
           "result": "PENDING"
         },
         {
