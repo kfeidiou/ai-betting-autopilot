@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:46:11.068630+00:00",
+  "updated_at": "2026-12-06T00:59:09.543010+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,33 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Chaos, confusion and a game that nearly didn't happen",
+      "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+      "published": "Sat, 05 Dec 2026 22:58:35 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The lowest-quality title race in years? Man City and Co stumble again",
+      "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+      "published": "Sat, 05 Dec 2026 23:50:16 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
+      "summary": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
+      "published": "Sat, 05 Dec 2026 21:58:18 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Wiegman building England 2.0 as World Cup beckons",
       "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
       "published": "Sat, 05 Dec 2026 19:31:15 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-      "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
-      "published": "Sat, 05 Dec 2026 19:27:35 GMT"
+      "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
+      "published": "Sat, 05 Dec 2026 20:45:30 GMT"
     },
     {
       "source": "BBC Sport",
@@ -29,99 +47,81 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Leicester put five past non-league Dover to reach third round",
-      "summary": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
-      "published": "Sat, 05 Dec 2026 20:10:12 GMT"
+      "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+      "summary": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+      "published": "Sat, 05 Dec 2026 20:17:11 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "York put six past Carlisle to reach third round",
-      "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
-      "published": "Sat, 05 Dec 2026 18:31:23 GMT"
+      "title": "Man Utd claim first win under Pochettino against Coventry",
+      "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
+      "published": "Sat, 05 Dec 2026 22:31:04 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Grimsby score stoppage-time winner to beat Oldham",
-      "summary": "Andy Cook scores a stoppage-time winner for Grimsby as they beat Oldham 3-2 in the second round of the FA Cup.",
-      "published": "Sat, 05 Dec 2026 18:34:42 GMT"
+      "source": "SkySports | News",
+      "title": "Trump to face world champion and new No 1 Wu in Sunday's UK final",
+      "summary": "Judd Trump is into his third straight UK Championship final and a sixth in total with the two-time winner to meet reigning world champion and new world No 1 Wu Yize in Sunday's showpiece.",
+      "published": "Sun, 06 Dec 2026 00:30:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Pochettino credits players after 'tough' day",
-      "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
-      "published": "Sat, 05 Dec 2026 19:40:41 GMT"
+      "source": "SkySports | News",
+      "title": "Euro latest: Gordon scores and Raphinha brings up 100th Barcelona goal in win",
+      "summary": "",
+      "published": "Sat, 05 Dec 2026 22:35:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Exeter upset League One Stevenage to reach FA Cup third round",
-      "summary": "League Two Exeter reach the FA Cup third round with a 3-1 victory over League One Stevenage .",
-      "published": "Sat, 05 Dec 2026 17:21:00 GMT"
+      "source": "SkySports | News",
+      "title": "Lawrie's superb comeback in vain as teenager knocked out in Lakeside semis",
+      "summary": "Teenage top seed Mitchell Lawrie's stunning comeback was in vain as he suffered a semi-final defeat at the WDF World Darts Championship.",
+      "published": "Sat, 05 Dec 2026 22:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Brighton latest: Hurzeler: No panic over goal drought",
+      "summary": "",
+      "published": "Sat, 05 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Thiago taps in LATE equaliser against Man City",
+      "summary": "FREE TO WATCH: Highlights from Brentford&#8217;s match against Manchester City in the Premier League.",
+      "published": "Sat, 05 Dec 2026 22:13:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'More intuitive' Woods shoots his best round of week at Hero World Challenge",
+      "summary": "Tiger Woods rallied from a poor start to his third round at the Hero World Challenge with an encouraging finish as he shot a one-over 73 in The Bahamas to remain at the foot of the field in his first event in over two years.",
+      "published": "Sat, 05 Dec 2026 20:45:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "LATE DRAMA! Thiago gifted 88th-minute tap-in after Guehi-Dias blunder to equalise!",
+      "summary": "Thiago gifted an 88th-minute tap-in after Guehi-Dias blunder to equalise!",
+      "published": "Sat, 05 Dec 2026 21:58:00 GMT"
     },
     {
       "source": "SkySports | News",
       "title": "200 days until Women's World Cup 2027: What shape are England in?",
-      "summary": "England have secured their place at World Cup 2027. With just over 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go deep in the competition?",
+      "summary": "England have secured their place at World Cup 2027. With 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go deep in the competition?",
       "published": "Sat, 05 Dec 2026 20:10:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Ireland seal 2027 Women's World Cup spot",
-      "summary": "The Republic of Ireland are through to their second consecutive Women's World Cup as a record crowd in Dublin enjoyed a 2-0 win over Poland that wrapped up a 3-0 aggregate win.",
-      "published": "Sat, 05 Dec 2026 20:04:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Hearts stretch winning run with rampant win at St Mirren",
-      "summary": "Hearts continued their superb scoring form to stay in the Scottish Premiership title hunt with a 5-0 thrashing of St Mirren.",
-      "published": "Sat, 05 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Brighton held at Forest and now four PL games without a win",
-      "summary": "Nottingham Forest and Brighton had to settle for a point apiece after an entertaining goalless draw at the City Ground.",
-      "published": "Sat, 05 Dec 2026 19:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
-      "summary": "Manchester United ended their 11-game winless run with a 3-1 victory over Coventry at Old Trafford despite fan protests delaying the kick-off time.",
-      "published": "Sat, 05 Dec 2026 18:35:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls",
-      "summary": "",
-      "published": "Sat, 05 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Brentford and Man City pushing for opener LIVE!",
-      "summary": "",
-      "published": "Sat, 05 Dec 2026 18:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Forrest scores in 18th consecutive season as Celtic return top",
-      "summary": "James Forrest scored for an 18th consecutive season as Celtic stormed back to the top of the Scottish Premiership with a dominant 5-1 win against St Johnstone.",
-      "published": "Sat, 05 Dec 2026 17:09:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
-      "title": "Brentford v Manchester City: Premier League – live",
-      "summary": "<p>⚽ Premier League updates from the 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top sco",
-      "published": "Sat, 05 Dec 2026 20:29:23 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay",
-      "summary": "<p>“Not ideal” was Mauricio Pochettino’s pithy take on being stuck at Manchester United’s Carrington training base for “three and a half hours trying to get out” after protesters against the ownership blockaded the team bus from departing.</p><p>The bottom line was the players finally arrived at Old Trafford for the de",
-      "published": "Sat, 05 Dec 2026 18:45:25 GMT"
+      "title": "Breaking point: fans were pushed to limit by Manchester United hierarchy’s contempt | Dominic Booth",
+      "summary": "<p>Protest failed to achieve ultimate goal of scuppering Coventry game but did send a powerful message to the club’s owners</p><p>It may have appeared from the outside that the 150 or so Manchester United supporters packed into the narrow lane outside the club’s Carrington training ground did not get their wish. United",
+      "published": "Sat, 05 Dec 2026 19:56:12 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "England qualify for 2027 Women’s World Cup with cruise past Ukraine",
-      "summary": "<ul><li><p>Playoff final second leg: England 3-0 Ukraine (7-0 on agg)</p></li><li><p>Russo, Mead and Stanway score as Bronze gets 150th cap</p></li></ul><p>Tick the checkbox. England have qualified for 2027’s Women’s World Cup and will head to Brazil to join in with next summer’s hotly-anticipated football party after ",
+      "summary": "<ul><li><p>Playoff final second leg: England 3-0 Ukraine (7-0 on agg)</p></li><li><p>Russo, Mead and Stanway score as Bronze gets 150th cap</p></li></ul><p>Tick the checkbox. England have qualified for the 2027’s Women’s World Cup and will head to Brazil to join in with next summer’s hotly anticipated football party af",
       "published": "Sat, 05 Dec 2026 19:44:36 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Igor Thiago strikes to earn late point for Brentford and frustrate Manchester City",
+      "summary": "<p>At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, suffered their own problems with lateness. If it even matters that they failed to close the gap on Arsenal, Brentford snatched a dying moments equaliser for a second game in succession. Igor Thiago capit",
+      "published": "Sat, 05 Dec 2026 22:23:55 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,35 +137,24 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "European football: Inter salvage point; Schick fires Leverkusen up to second",
+      "summary": "<ul><li><p>Inter rally from 4-1 down to draw 4-4 against Frosinone</p></li><li><p>Bayer Leverkusen win 3-1 against Mönchengladbach</p></li></ul><p><strong>Inter</strong> were on the brink ⁠of a humbling defeat at promoted <strong>Frosinone</strong> until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, wit",
+      "published": "Sat, 05 Dec 2026 23:10:57 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
       "summary": "<p>For the second time in four days, Crystal Palace were left utterly crestfallen at the death. After <a href=\"https://www.theguardian.com/football/2026/dec/02/chelsea-crystal-palace-premier-league-match-report\">squandering three points in stoppage time</a> at Chelsea on Wednesday, here they threw away a 3-0 half-time ",
       "published": "Sat, 05 Dec 2026 17:38:28 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
-      "summary": "<ul><li><p>League Two Exeter beat League One side 3-1</p></li><li><p>Leicester cruise through with 5-0 win at Dover</p></li></ul><p><strong>Exeter’s</strong> manager, Matt Taylor, hailed his side for a superb performance in knocking League One <strong>Stevenage</strong> out of the FA Cup with a 3-1 win at St James Park",
-      "published": "Sat, 05 Dec 2026 19:15:48 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
-      "summary": "<p>Daniel Farke wants Leeds fans to dream of a European tour next season and Dominic Calvert-Lewin is the man aiming to make it a reality. The striker’s injury-time header on Saturday earned victory despite an underwhelming performance, but few here will be concerned by the artistic merit that went into the result.</p>",
-      "published": "Sat, 05 Dec 2026 17:07:53 GMT"
+      "title": "Brighton’s dip goes on as De Cuyper fails to break Nottingham Forest deadlock",
+      "summary": "<p>Brighton’s Premier League dip continued with a stalemate at Nottingham Forest. After an electric – and freescoring – start to the season, the points and goals have dried up for Fabian Hürzeler’s side.</p><p>The City Ground draw was their fourth match without a goal and any optimistic hopes of a title challenge took ",
+      "published": "Sat, 05 Dec 2026 19:51:50 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:usa.1:401937601",
-      "league": "MLS",
-      "kickoff_utc": "2026-12-06T00:30Z",
-      "home": "New England Revolution",
-      "away": "Columbus Crew",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401879212",
       "league": "Premier League",
@@ -700,6 +689,105 @@
       "kickoff_utc": "2026-12-06T23:30Z",
       "home": "Vancouver Whitecaps",
       "away": "San Jose Earthquakes",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882778",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-07T20:00Z",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401882293",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-07T15:15Z",
+      "home": "Burgos",
+      "away": "Cádiz",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883098",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-07T17:30Z",
+      "home": "Córdoba",
+      "away": "Las Palmas",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875011",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-07T17:30Z",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875107",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-07T19:45Z",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885384",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-07T20:15Z",
+      "home": "Alverca",
+      "away": "Moreirense",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878317",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2026-12-07T20:00Z",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888235",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-07T17:00Z",
+      "home": "Kasimpasa",
+      "away": "Goztepe",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:gre.1:401896715",
+      "league": "Greek Super League",
+      "kickoff_utc": "2026-12-07T17:00Z",
+      "home": "Panetolikos",
+      "away": "Atromitos",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
