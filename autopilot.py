@@ -433,6 +433,18 @@ def teams_match(a, b):
     return False
 
 
+def parse_utc(iso_str):
+    if not iso_str:
+        return None
+    try:
+        dt = datetime.datetime.fromisoformat(iso_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return dt
+    except ValueError:
+        return None
+
+
 def run_live_refresh():
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     print(f"[{now_utc.isoformat()}] Running Hourly Live Score Refresh & Auto-Settlement...")
@@ -455,8 +467,16 @@ def run_live_refresh():
         all_ft = True
         slip_lost = False
         effective_odds = 1.0
+        slip_created = parse_utc(slip.get("created_at", ""))
 
         for leg in slip["legs"]:
+            if leg.get("result") in ("WON", "LOST", "PUSH", "VOID"):
+                if leg["result"] == "WON":
+                    effective_odds *= leg["odds"]
+                elif leg["result"] == "LOST":
+                    slip_lost = True
+                continue
+
             fid = leg.get("fixture_id", "")
             ev = by_id.get(fid)
             if not ev and " vs " in leg.get("match", ""):
@@ -472,7 +492,22 @@ def run_live_refresh():
                     )
 
             if not ev:
-                all_ft = False
+                ref_dt = parse_utc(leg.get("kickoff", "")) or slip_created
+                if ref_dt and (now_utc - ref_dt) > datetime.timedelta(hours=36):
+                    leg["live_status"] = "VOID (Unverified)"
+                    leg["score"] = "VOID"
+                    leg["result"] = "VOID"
+                    effective_odds *= 1.0
+                else:
+                    all_ft = False
+                continue
+
+            detail_low = ev.get("detail", "").lower()
+            if any(w in detail_low for w in ("postponed", "canceled", "cancelled", "abandoned", "suspended")):
+                leg["live_status"] = ev["detail"]
+                leg["score"] = "VOID"
+                leg["result"] = "VOID"
+                effective_odds *= 1.0
                 continue
 
             hg, ag = ev["home_score"], ev["away_score"]
@@ -502,7 +537,7 @@ def run_live_refresh():
             slip["potential_return"] = payout
             slip["pnl"] = round(payout - slip["stake"], 2)
             state["metrics"]["available_cash"] = round(state["metrics"]["available_cash"] + payout, 2)
-            state["equity_history"].append({
+            state.setdefault("equity_history", []).append({
                 "cycle": f"C{slip['cycle']}-{slip['id']}",
                 "equity": round(state["metrics"]["available_cash"], 2)
             })
@@ -523,34 +558,44 @@ def run_live_refresh():
 # ---------------------------------------------------------
 def run_daily_bet_placement():
     now_utc = datetime.datetime.now(datetime.timezone.utc)
-    print(f"[{now_utc.isoformat()}] Running Daily 10:00 EET Self-Evolving Auto-Bet Engine...")
+    today_eet = (now_utc + datetime.timedelta(hours=2)).date().isoformat()
+    print(f"[{now_utc.isoformat()}] Running Daily 10:00 EET ({today_eet}) Self-Evolving Auto-Bet Engine...")
     state = load_json(STATE_FILE, {})
-    intel = load_json(INTEL_FILE, {"verified_fixtures": [], "news_headlines": []})
 
-    active_slips = [s for s in state.get("slips", []) if s["status"] == "LIVE"]
-    if active_slips:
-        print(f"Active slips still in play ({len(active_slips)}). Skipping new cycle per RULE-10.")
+    # Prevent duplicate slip generation on the same day, while allowing new daily cycles even if yesterday's slip is still LIVE
+    already_placed_today = any(
+        s.get("eet_date") == today_eet or s.get("created_at", "").startswith(now_utc.date().isoformat())
+        for s in state.get("slips", [])
+    )
+    if already_placed_today:
+        print(f"Daily slips for {today_eet} have already been generated. Skipping duplicate placement.")
         return
 
     if state["metrics"]["available_cash"] < 10.00:
         print("Insufficient available cash (< €10.00). Skipping.")
         return
 
+    # Always refresh fixtures right before placing daily bets so today's slate is up to date
+    run_intel_scraper()
+    intel = load_json(INTEL_FILE, {"verified_fixtures": [], "news_headlines": []})
     fixtures = intel.get("verified_fixtures", [])
     if len(fixtures) < 7:
-        print("Refreshing fixture list via zero-key ESPN API...")
-        run_intel_scraper()
-        intel = load_json(INTEL_FILE, {"verified_fixtures": [], "news_headlines": []})
-        fixtures = intel.get("verified_fixtures", [])
-        if len(fixtures) < 7:
-            print("Fewer than 7 verified fixtures available. Aborting per RULE-14 (Zero Fabrication).")
-            return
+        print("Fewer than 7 verified fixtures available. Aborting per RULE-14 (Zero Fabrication).")
+        return
 
     if not GEMINI_API_KEY or not HAS_GENAI:
         print("GEMINI_API_KEY not set. Set GEMINI_API_KEY to enable AI slip generation.")
         return
 
     valid_ids = {f["fixture_id"]: f for f in fixtures}
+    live_fids = {
+        leg.get("fixture_id")
+        for s in state.get("slips", [])
+        if s["status"] == "LIVE"
+        for leg in s.get("legs", [])
+        if leg.get("fixture_id")
+    }
+
     next_cycle = state["meta"]["current_cycle"] + 1
     existing_nums = [int(s["id"].split("-")[1]) for s in state["slips"] if "-" in s["id"]]
     next_num = max(existing_nums, default=17) + 1
@@ -564,6 +609,7 @@ def run_daily_bet_placement():
     prompt = f"""
     You are the Self-Improving AI Sports Betting Paper Trader.
     You MUST strictly obey EVERY SINGLE RULE in `active_governance_rules` below—especially all AUTO-LEARNED rules generated from past post-match autopsies!
+    NOTE: Daily 10:00 EET new slip generation is authorized even if a previous day's slip is still settling, as long as no matches overlap with currently LIVE slips.
 
     ACTIVE GOVERNANCE RULES (MANDATORY):
     {json.dumps(all_rules, ensure_ascii=False)}
@@ -577,7 +623,7 @@ def run_daily_bet_placement():
     CRITICAL CONSTRAINTS:
 1. RULE-14 (ZERO FABRICATION): You MUST ONLY select matches from `verified_fixtures` below using their exact string `fixture_id`. Do NOT invent any match or ID.
 2. Use Google Search to verify real current European market odds (Novibet / major bookmakers) and confirmed team news/injuries for each selected match.
-3. RULE-13 & RULE-16: Generate exactly 2 slips using 7 DISTINCT fixtures (no overlapping matches between slips):
+3. RULE-13 & RULE-16: Generate exactly 2 slips using 7 DISTINCT fixtures (no overlapping matches between slips or with currently LIVE slips):
   - Slip 1 (id: "SLIP-{next_num}", type: "3-Fold Core", stake: 5.00): 3 legs, combined odds between 4.20 and 5.10.
   - Slip 2 (id: "SLIP-{next_num + 1}", type: "4-Fold Value", stake: 5.00): 4 legs, combined odds between 7.50 and 9.20.
 4. MARKET FORMATS: Use ONLY these exact market strings:
@@ -628,7 +674,7 @@ def run_daily_bet_placement():
         raw_text = raw_text.split("\n", 1)[1].rsplit("```", 1)[0].strip()
 
     parsed = json.loads(raw_text)
-    used_fids = set()
+    used_fids = set(live_fids)
     accepted_slips = []
 
     for idx, raw_slip in enumerate(parsed.get("slips", [])[:2]):
@@ -665,6 +711,7 @@ def run_daily_bet_placement():
                 "id": slip_id,
                 "code": f"#S{next_num + idx}-{date_tag}{suffix}",
                 "cycle": next_cycle,
+                "eet_date": today_eet,
                 "type": raw_slip.get("type", f"{len(built_legs)}-Fold"),
                 "stake": 5.00,
                 "total_odds": total_odds,
