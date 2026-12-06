@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-06T09:49:23.205904+00:00",
+    "last_refresh": "2026-12-06T10:11:33.679801+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 9,
+    "current_cycle": 10,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 140.23,
-    "available_cash": 140.23,
-    "active_stakes": 0,
+    "available_cash": 130.23,
+    "active_stakes": 10.0,
     "net_pnl": 40.23,
     "settled_roi_pct": 37.0,
     "goal_progress_pct": 28.0,
@@ -78,6 +78,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-18",
+      "code": "#S18-0612A",
+      "cycle": 10,
+      "eet_date": "2026-12-06",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.6,
+      "potential_return": 23.0,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-06T10:11:33.679801+00:00",
+      "rationale": "Strict compliance with Rule-01 (€5 flat stake), Rule-05 (top European leagues quality gate), Rule-08/12 (realistic Novibet odds floor above 1.25), and Rule-13/16 (3-Fold Core targeting combined odds between 4.20 and 5.10 using distinct fixtures). All selections backed by pre-match team news filters avoiding rotation risks.",
+      "legs": [
+        {
+          "fixture_id": "espn:ita.1:401875006",
+          "league": "Serie A",
+          "kickoff": "2026-12-06T17:00Z",
+          "match": "Juventus vs Udinese",
+          "market": "Juventus Win (1)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ned.1:401875528",
+          "league": "Eredivisie",
+          "kickoff": "2026-12-06T13:30Z",
+          "match": "Ajax Amsterdam vs FC Utrecht",
+          "market": "Ajax Amsterdam Win (1)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:fra.1:401876383",
+          "league": "Ligue 1",
+          "kickoff": "2026-12-06T19:45Z",
+          "match": "Marseille vs Nice",
+          "market": "Marseille Win (1)",
+          "odds": 1.8,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-19",
+      "code": "#S19-0612B",
+      "cycle": 10,
+      "eet_date": "2026-12-06",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.26,
+      "potential_return": 41.3,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-06T10:11:33.679801+00:00",
+      "rationale": "Strict compliance with Rule-01 (€5 flat stake), Rule-04 (DNB shield used for high variance protection), Rule-05/12, and Rule-13/16 (4-Fold Value targeting combined odds between 7.50 and 9.20 using 4 entirely distinct fixtures with zero overlap to Slip 1). Avoids any correlated trap legs.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401879212",
+          "league": "Premier League",
+          "kickoff": "2026-12-06T14:00Z",
+          "match": "Everton vs Fulham",
+          "market": "Everton Draw No Bet (1 DNB)",
+          "odds": 1.5,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.1:401882785",
+          "league": "La Liga",
+          "kickoff": "2026-12-06T15:15Z",
+          "match": "Athletic Club vs Real Madrid",
+          "market": "Over 2.5 Goals",
+          "odds": 1.85,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ita.1:401875029",
+          "league": "Serie A",
+          "kickoff": "2026-12-06T14:00Z",
+          "match": "Lazio vs Atalanta",
+          "market": "Over 2.5 Goals",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ger.1:401884711",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-06T14:30Z",
+          "match": "Schalke 04 vs Borussia Dortmund",
+          "market": "Borussia Dortmund Win (2)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-16",
       "code": "#S16-0512A",

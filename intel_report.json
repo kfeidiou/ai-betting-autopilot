@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:59:12.122601+00:00",
+  "updated_at": "2026-12-06T10:11:33.680003+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -17,51 +17,69 @@
     },
     {
       "source": "BBC Sport",
-      "title": "The lowest-quality title race in years? Man City and Co stumble again",
-      "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-      "published": "Sat, 05 Dec 2026 23:50:16 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-      "summary": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-      "published": "Sat, 05 Dec 2026 21:58:18 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Wiegman building England 2.0 as World Cup beckons",
       "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
       "published": "Sat, 05 Dec 2026 19:31:15 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-      "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
-      "published": "Sat, 05 Dec 2026 20:45:30 GMT"
+      "title": "Wales feel the pain at someone else's party",
+      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+      "published": "Sun, 06 Dec 2026 08:22:02 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-      "summary": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
-      "published": "Sat, 05 Dec 2026 20:32:02 GMT"
+      "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+      "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
+      "published": "Sun, 06 Dec 2026 08:16:02 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
-      "summary": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
-      "published": "Sat, 05 Dec 2026 20:17:11 GMT"
+      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+      "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to one of the most complicated there has ever been.",
+      "published": "Sun, 06 Dec 2026 06:23:39 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Man Utd claim first win under Pochettino against Coventry",
-      "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
-      "published": "Sat, 05 Dec 2026 22:31:04 GMT"
+      "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
+      "summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
+      "published": "Sun, 06 Dec 2026 07:45:34 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Foden might leave Man City - Sunday's gossip",
+      "summary": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
+      "published": "Sat, 05 Dec 2026 21:55:54 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Sun, 06 Dec 2026 06:57:35 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hearn: Fury has been \"dropped twice\" in sparring ahead of AJ fight in Cardiff",
+      "summary": "",
+      "published": "Sun, 06 Dec 2026 07:29:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Dubois: Fury-Joshua winner will come looking for me",
+      "summary": "Daniel Dubois expects the winner of Friday's blockbuster clash between Tyson Fury and Anthony Joshua in Cardiff to be \"gunning for him\".",
+      "published": "Sun, 06 Dec 2026 07:00:00 GMT"
     },
     {
       "source": "SkySports | News",
       "title": "Trump to face world champion and new No 1 Wu in Sunday's UK final",
       "summary": "Judd Trump is into his third straight UK Championship final and a sixth in total with the two-time winner to meet reigning world champion and new world No 1 Wu Yize in Sunday's showpiece.",
       "published": "Sun, 06 Dec 2026 00:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Papers: Foden could leave Man City in January",
+      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+      "published": "Sun, 06 Dec 2026 09:35:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -88,22 +106,10 @@
       "published": "Sat, 05 Dec 2026 22:13:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "'More intuitive' Woods shoots his best round of week at Hero World Challenge",
-      "summary": "Tiger Woods rallied from a poor start to his third round at the Hero World Challenge with an encouraging finish as he shot a one-over 73 in The Bahamas to remain at the foot of the field in his first event in over two years.",
-      "published": "Sat, 05 Dec 2026 20:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "LATE DRAMA! Thiago gifted 88th-minute tap-in after Guehi-Dias blunder to equalise!",
-      "summary": "Thiago gifted an 88th-minute tap-in after Guehi-Dias blunder to equalise!",
-      "published": "Sat, 05 Dec 2026 21:58:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "200 days until Women's World Cup 2027: What shape are England in?",
-      "summary": "England have secured their place at World Cup 2027. With 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go deep in the competition?",
-      "published": "Sat, 05 Dec 2026 20:10:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "North London derby awaits and Newcastle v Sunderland buildup – matchday live",
+      "summary": "<p>⚽️ News and updates going into Sunday’s major games<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Latest tables</a> | Get in touch <a href=\"mailto:matchday.live@guardian.co.uk\">by email</a></p><p>With that my watch has ended f",
+      "published": "Sun, 06 Dec 2026 10:02:27 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,9 +119,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "England qualify for 2027 Women’s World Cup with cruise past Ukraine",
-      "summary": "<ul><li><p>Playoff final second leg: England 3-0 Ukraine (7-0 on agg)</p></li><li><p>Russo, Mead and Stanway score as Bronze gets 150th cap</p></li></ul><p>Tick the checkbox. England have qualified for the 2027’s Women’s World Cup and will head to Brazil to join in with next summer’s hotly anticipated football party af",
-      "published": "Sat, 05 Dec 2026 19:44:36 GMT"
+      "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+      "summary": "<p>England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel in Brazil</p><p>The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the European champions for",
+      "published": "Sun, 06 Dec 2026 08:00:50 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
+      "summary": "<p>He may have won it all but – as Manchester City come to town – Barcelona have gone 12 years without tasting Champions League glory</p><p>The footballer who started his senior career still a student was seduced by the idea of ending it as a teacher, a legacy left and a little of what was learned along the way given b",
+      "published": "Sun, 06 Dec 2026 08:00:51 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Wilcox’s fall proves denizens of directors’ box are just as expendable as managers | Jonathan Wilson",
+      "summary": "<p>Bulwark protecting club owners from blame now extends beyond the woebegone figure in the dugout</p><p>“I’ll tell you the easiest fackin’ job of the fackin’ lot,” a respected former player said to me a couple of weeks ago. He had done a lot of jobs: he’d been a scout, a coach, a manager, a director of football and a ",
+      "published": "Sat, 05 Dec 2026 20:00:34 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,27 +149,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Wilcox’s fall proves denizens of directors’ box are just as expendable as managers | Jonathan Wilson",
-      "summary": "<p>Bulwark protecting club owners from blame now extends beyond the woebegone figure in the dugout</p><p>“I’ll tell you the easiest fackin’ job of the fackin’ lot,” a respected former player said to me a couple of weeks ago. He had done a lot of jobs: he’d been a scout, a coach, a manager, a director of football and a ",
-      "published": "Sat, 05 Dec 2026 20:00:34 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "European football: Inter salvage point; Schick fires Leverkusen up to second",
-      "summary": "<ul><li><p>Inter rally from 4-1 down to draw 4-4 against Frosinone</p></li><li><p>Bayer Leverkusen win 3-1 against Mönchengladbach</p></li></ul><p><strong>Inter</strong> were on the brink ⁠of a humbling defeat at promoted <strong>Frosinone</strong> until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, wit",
-      "published": "Sat, 05 Dec 2026 23:10:57 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
       "summary": "<p>For the second time in four days, Crystal Palace were left utterly crestfallen at the death. After <a href=\"https://www.theguardian.com/football/2026/dec/02/chelsea-crystal-palace-premier-league-match-report\">squandering three points in stoppage time</a> at Chelsea on Wednesday, here they threw away a 3-0 half-time ",
       "published": "Sat, 05 Dec 2026 17:38:28 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Brighton’s dip goes on as De Cuyper fails to break Nottingham Forest deadlock",
-      "summary": "<p>Brighton’s Premier League dip continued with a stalemate at Nottingham Forest. After an electric – and freescoring – start to the season, the points and goals have dried up for Fabian Hürzeler’s side.</p><p>The City Ground draw was their fourth match without a goal and any optimistic hopes of a title challenge took ",
-      "published": "Sat, 05 Dec 2026 19:51:50 GMT"
     }
   ],
   "verified_fixtures": [
