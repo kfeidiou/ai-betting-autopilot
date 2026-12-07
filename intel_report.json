@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:46:09.644271+00:00",
+  "updated_at": "2026-12-07T04:04:26.902306+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -17,15 +17,27 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Man City spent £420m on players after learning of charges verdict",
-      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
-      "published": "Sun, 06 Dec 2026 19:23:54 GMT"
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "published": "Sun, 06 Dec 2026 23:27:20 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+      "published": "Sun, 06 Dec 2026 21:31:26 GMT"
     },
     {
       "source": "BBC Sport",
       "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
       "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
       "published": "Sun, 06 Dec 2026 18:56:29 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man City spent £420m on players after learning of charges verdict",
+      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+      "published": "Sun, 06 Dec 2026 19:23:54 GMT"
     },
     {
       "source": "BBC Sport",
@@ -41,21 +53,39 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
-      "summary": "Trai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby.",
-      "published": "Sun, 06 Dec 2026 20:00:18 GMT"
+      "title": "Can anyone catch Arsenal in Premier League title race?",
+      "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+      "published": "Sun, 06 Dec 2026 23:45:07 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Watch: Bundesliga highlights",
-      "summary": "Watch highlights from matchday 12 in the Bundesliga.",
-      "published": "Sun, 06 Dec 2026 20:12:52 GMT"
+      "source": "SkySports | News",
+      "title": "O'Sullivan to open 2027 Masters against reigning champion Wilson",
+      "summary": "Record eight-time Masters winner Ronnie O'Sullivan has been drawn against defending champion Kyren Wilson in the opening round of the 2027 tournament.",
+      "published": "Sun, 06 Dec 2026 23:45:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Hibs & Rangers ready for dry run before Hampden final",
-      "summary": "Hibernian and Rangers meet at Ibrox in the Scottish Premiership on Monday in a dress rehearsal for Sunday's Premier Sports Cup final.",
-      "published": "Sun, 06 Dec 2026 20:19:00 GMT"
+      "source": "SkySports | News",
+      "title": "Woods 'wants to climb again' but has lots to improve after golf return",
+      "summary": "Tiger Woods says he \"wants to climb again\" after returning to professional golf for the first time in over two years - but knows there are plenty of areas he needs to improve after finishing last at the Hero World Challenge.",
+      "published": "Sun, 06 Dec 2026 23:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Trump holds off Wu fightback to claim third UK Championship title",
+      "summary": "Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Championship title with a 10-6 win in the final at the Barbican Centre in York.",
+      "published": "Sun, 06 Dec 2026 22:53:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "NFL round-up: Allen's Bills beaten as Sanders' Browns shock Bengals",
+      "summary": "",
+      "published": "Sun, 06 Dec 2026 22:22:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Clinical Scheffler wins Hero World Challenge as Tiger flickers while coming last",
+      "summary": "Scottie Scheffler eased to a third Hero World Challenge title in four years as Tiger Woods finished last in his comeback event after closing with a three-over par 75 and an overall score of 12 over.",
+      "published": "Sun, 06 Dec 2026 22:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,57 +95,27 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Mayes hits 175 as England Lions clinch series win over South Africa A",
-      "summary": "Nineteen-year-old Ben Mayes struck a magnificent 175 for England Lions as they won a last-ball thriller in their final 50-over match against South Africa A, clinching a 2-1 series win.",
-      "published": "Sun, 06 Dec 2026 17:44:00 GMT"
+      "title": "The Brady scream is back! NFL legend LOVED this clever Giants trick play!",
+      "summary": "New York Giants with a 57-yard trick play to Darnell Mooney, much to the delight of commentator, NFL legend Tom Brady.",
+      "published": "Sun, 06 Dec 2026 21:01:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Redknapp: Spurs starting to behave like a big club",
-      "summary": "Jamie Redknapp says Tottenham are \"starting to behave like a big club\" after their 1-1 draw against Arsenal in the north London derby.",
-      "published": "Sun, 06 Dec 2026 19:50:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Gabriel header denies Spurs north London derby win",
-      "summary": "Arsenal denied Tottenham a first north London derby win in four years as Gabriel cancelled out a superb overhead kick from Mohammed Kudus in a 1-1 draw at the Tottenham Hotspur Stadium.",
-      "published": "Sun, 06 Dec 2026 18:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Sale stage second-half fightback to draw with Exeter",
-      "summary": "Sale staged a stirring second-half fightback from 21-7 down to draw with Exeter as the two early-season Gallagher Prem strugglers shared the spoils in an entertaining clash on Sunday.",
-      "published": "Sun, 06 Dec 2026 16:32:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Gabriel cancels out Kudus wonder strike in dramatic derby draw",
-      "summary": "FREE TO WATCH: Highlights from Spurs&#8217; match against Arsenal in the Premier League.",
-      "published": "Sun, 06 Dec 2026 18:37:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'A great insight for me' - Southgate explains visit to Seattle Seahawks",
-      "summary": "Former England manager Gareth Southgate reveals why he's travelled to watch defending Super Bowl champions Seattle Seahawks train.",
-      "published": "Sun, 06 Dec 2026 18:02:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Gabriel heads home Rice free-kick to equalise!",
-      "summary": "Spurs vs Arsenal: Gabriel heads home Rice free-kick to equalise!",
-      "published": "Sun, 06 Dec 2026 18:06:00 GMT"
+      "title": "Arteta defends Arsenal's winless run amid calls for January signings",
+      "summary": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
+      "published": "Sun, 06 Dec 2026 21:15:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Gabriel rescues derby point for Arsenal after Kudus’ spectacular Spurs strike",
+      "title": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
+      "summary": "<p>The 958-page document of the commission considering the charges brought against City has shed more light on its findings</p><p>On Sunday afternoon came the latest instalment in the case overshadowing this football season when the Premier League published a 958-page document containing the “full decision” of an indep",
+      "published": "Sun, 06 Dec 2026 22:00:07 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
       "summary": "<p>For the first time in a number of years, Tottenham brought hope into this bitter neighbour spat. They were in form, Roberto De Zerbi’s methods taking effect and the question that burned was whether they could free themselves from Arsenal’s vice-like grip. Mikel Arteta had overseen seven wins and a draw in the previo",
       "published": "Sun, 06 Dec 2026 18:36:05 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-      "summary": "<ul><li><p>Document says ‘highest level’ at club knew about scheme</p></li><li><p>City: ruling has ‘clear material errors, of law, principle and fact’</p></li></ul><p>The independent commission that found Manchester City guilty of more than 100 breaches of financial rules in September concluded that at least nine senio",
-      "published": "Sun, 06 Dec 2026 14:51:44 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,21 +125,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
-      "summary": "<p>David Moyes glared at the South Stand of Hill Dickinson Stadium with an icy stare. Everton had dominated Fulham but the home end was in no mood for backslapping after two cheap equalisers and a lack of conviction allowed victory to slip from their team’s grasp.</p><p>Boos greeted the final whistle plus Moyes’s decis",
-      "published": "Sun, 06 Dec 2026 16:15:59 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "England could face Sweden in Euro 2028 qualifiers after complex draw is made",
-      "summary": "<ul><li><p>Tuchel’s side would play Israel in alternative path</p></li><li><p>Draw depends on England’s Nations League quarter-final</p></li></ul><p>England could face Graham Potter’s Sweden in an intriguing pair of Euro 2028 qualifiers next year, with an alternative path bringing the prospect of a logistically taxing ",
+      "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
+      "summary": "<ul><li><p>Captain expected to return for Nations League tie with Norway</p></li><li><p>Three Lions could face Sweden in Euro 2028 qualifiers</p></li></ul><p>Thomas Tuchel expects Harry Kane to win his race against time to face Norway in March but the head coach admitted it was “painful” to see England’s in-form captai",
       "published": "Sun, 06 Dec 2026 18:57:30 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "European football: Real Madrid held at Athletic Club after Tchouaméni sees red",
-      "summary": "<ul><li><p>Madrid trail Barça by eight points after 1-1 Bilbao draw</p></li><li><p>Dortmund’s derby win at Schalke marred by fan clashes</p></li></ul><p><strong>Real Madrid</strong> stumbled to a 1-1 draw at <strong>Athletic </strong><strong>Club</strong> on Sunday, playing much of the game with 10 men after Aurelién T",
-      "published": "Sun, 06 Dec 2026 18:24:13 GMT"
+      "title": "European football: Betis strike late to seal incredible 6-5 win over Atlético",
+      "summary": "<ul><li><p>Atlético and Real Madrid drop points in pursuit of Barça</p></li><li><p>Fan clashes mar Dortmund win, Lazio draw with Atalanta</p></li></ul><p>Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history.</p><p>Marc Pubil",
+      "published": "Sun, 06 Dec 2026 23:27:30 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
+      "summary": "<p>David Moyes glared at the South Stand of Hill Dickinson Stadium with an icy stare. Everton had dominated Fulham but the home end was in no mood for backslapping after two cheap equalisers and a lack of conviction allowed victory to slip from their team’s grasp.</p><p>Boos greeted the final whistle plus Moyes’s decis",
+      "published": "Sun, 06 Dec 2026 16:15:59 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -149,34 +149,12 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-      "summary": "<p>England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel</p><p>The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the European champions forced to pla",
-      "published": "Sun, 06 Dec 2026 08:00:50 GMT"
+      "title": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
+      "summary": "<p>He may have won it all but – as Manchester City come to town – Barcelona have gone 12 years without tasting Champions League glory</p><p>The footballer who started his senior career still a student was seduced by the idea of ending it as a teacher, a legacy left and a little of what was learned along the way given b",
+      "published": "Sun, 06 Dec 2026 08:00:51 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:usa.1:401937600",
-      "league": "MLS",
-      "kickoff_utc": "2026-12-06T20:30Z",
-      "home": "FC Dallas",
-      "away": "St. Louis CITY SC",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:usa.1:401937447",
-      "league": "MLS",
-      "kickoff_utc": "2026-12-06T23:30Z",
-      "home": "Vancouver Whitecaps",
-      "away": "San Jose Earthquakes",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:esp.1:401882778",
       "league": "La Liga",
@@ -271,6 +249,248 @@
       "kickoff_utc": "2026-12-07T17:00Z",
       "home": "Panetolikos",
       "away": "Atromitos",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880111",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-08T19:45Z",
+      "home": "Blackburn Rovers",
+      "away": "Norwich City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880110",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-08T19:45Z",
+      "home": "Millwall",
+      "away": "Sheffield United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880109",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-08T19:45Z",
+      "home": "Queens Park Rangers",
+      "away": "Wolverhampton Wanderers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880108",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-08T19:45Z",
+      "home": "Swansea City",
+      "away": "Bolton Wanderers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880107",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-08T19:45Z",
+      "home": "West Bromwich Albion",
+      "away": "Cardiff City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880105",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-08T19:45Z",
+      "home": "Wrexham",
+      "away": "Charlton Athletic",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880112",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "Birmingham City",
+      "away": "Watford",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880106",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "West Ham United",
+      "away": "Middlesbrough",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899507",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-08T11:30Z",
+      "home": "Benevento",
+      "away": "Padova",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899506",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-08T14:00Z",
+      "home": "Carrarese",
+      "away": "Pisa",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899502",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-08T14:00Z",
+      "home": "Vicenza",
+      "away": "Mantova",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899508",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-08T16:15Z",
+      "home": "Ascoli",
+      "away": "Juve Stabia",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899500",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-08T18:30Z",
+      "home": "Sampdoria",
+      "away": "Modena",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915290",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T17:45Z",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915372",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T17:45Z",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915289",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915288",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915286",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915285",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915284",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915371",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.champions:401915287",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2026-12-08T20:00Z",
+      "home": "Napoli",
+      "away": "Club Brugge",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
