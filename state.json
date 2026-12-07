@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-07T20:52:32.867726+00:00",
+    "last_refresh": "2026-12-07T21:54:58.649574+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -104,9 +104,9 @@
           "match": "Fiorentina vs Cagliari",
           "market": "Fiorentina Win (1)",
           "odds": 1.65,
-          "live_status": "HT",
-          "score": "2-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-1",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.champions:401915287",
@@ -187,8 +187,8 @@
           "match": "Hibernian vs Rangers",
           "market": "Rangers Draw No Bet (2 DNB)",
           "odds": 1.6,
-          "live_status": "HT",
-          "score": "0-1",
+          "live_status": "90'+4'",
+          "score": "0-2",
           "result": "PENDING"
         }
       ]
