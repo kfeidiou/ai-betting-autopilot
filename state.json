@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-07T19:10:26.371558+00:00",
+    "last_refresh": "2026-12-07T20:52:32.867726+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -104,8 +104,8 @@
           "match": "Fiorentina vs Cagliari",
           "market": "Fiorentina Win (1)",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "2-1",
           "result": "PENDING"
         },
         {
@@ -187,8 +187,8 @@
           "match": "Hibernian vs Rangers",
           "market": "Rangers Draw No Bet (2 DNB)",
           "odds": 1.6,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "0-1",
           "result": "PENDING"
         }
       ]
