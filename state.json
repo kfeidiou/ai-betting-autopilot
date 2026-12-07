@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-07T21:54:58.649574+00:00",
+    "last_refresh": "2026-12-07T22:58:50.670282+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -187,9 +187,9 @@
           "match": "Hibernian vs Rangers",
           "market": "Rangers Draw No Bet (2 DNB)",
           "odds": 1.6,
-          "live_status": "90'+4'",
-          "score": "0-2",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-2",
+          "result": "WON"
         }
       ]
     },
