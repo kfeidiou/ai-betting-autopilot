@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:04:26.902306+00:00",
+  "updated_at": "2026-12-07T08:41:30.143765+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,12 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+      "published": "Sun, 06 Dec 2026 21:31:26 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "The powerful figures and detail behind Man City deception - over 958 pages",
@@ -23,27 +29,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
-      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
-      "published": "Sun, 06 Dec 2026 21:31:26 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
       "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
       "published": "Sun, 06 Dec 2026 18:56:29 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Man City spent £420m on players after learning of charges verdict",
-      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
-      "published": "Sun, 06 Dec 2026 19:23:54 GMT"
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Mon, 07 Dec 2026 06:55:24 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
-      "summary": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.",
-      "published": "Sun, 06 Dec 2026 19:26:15 GMT"
+      "title": "Man City spent £420m on players after learning of charges verdict",
+      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+      "published": "Sun, 06 Dec 2026 19:23:54 GMT"
     },
     {
       "source": "BBC Sport",
@@ -59,6 +59,12 @@
     },
     {
       "source": "SkySports | News",
+      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
+      "summary": "With the Formula One season having come to an end, we look back at how Mercedes driver Kimi Antonelli dominated to become the youngest ever world champion.",
+      "published": "Mon, 07 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "O'Sullivan to open 2027 Masters against reigning champion Wilson",
       "summary": "Record eight-time Masters winner Ronnie O'Sullivan has been drawn against defending champion Kyren Wilson in the opening round of the 2027 tournament.",
       "published": "Sun, 06 Dec 2026 23:45:00 GMT"
@@ -71,9 +77,27 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Fury vs AJ big fight predictions",
+      "summary": "Champions, fighters and boxing experts break down Tyson Fury vs Anthony Joshua and give <em>Sky Sports </em>their predictions ahead of the all-British heavyweight mega-fight on Friday.",
+      "published": "Mon, 07 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Papers: Man Utd warned to expect further fan protests",
+      "summary": "The top stories and transfer rumours from Monday's newspapers...",
+      "published": "Mon, 07 Dec 2026 08:22:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Trump holds off Wu fightback to claim third UK Championship title",
       "summary": "Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Championship title with a 10-6 win in the final at the Barbican Centre in York.",
       "published": "Sun, 06 Dec 2026 22:53:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Kyrgios denies Cash's claims of misogynistic abuse towards female tennis player",
+      "summary": "Nick Kyrgios has denied allegations by Pat Cash that he directed misogynistic abuse at a fellow female player during a charity tennis event in the Caribbean.",
+      "published": "Mon, 07 Dec 2026 07:07:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -82,28 +106,10 @@
       "published": "Sun, 06 Dec 2026 22:22:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Clinical Scheffler wins Hero World Challenge as Tiger flickers while coming last",
-      "summary": "Scottie Scheffler eased to a third Hero World Challenge title in four years as Tiger Woods finished last in his comeback event after closing with a three-over par 75 and an overall score of 12 over.",
-      "published": "Sun, 06 Dec 2026 22:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Lawrie retains Lakeside youth title as Giuliani wins WDF Darts final",
-      "summary": "Mitchell Lawrie retained his WDF World Darts youth title, while Franko Giuliani - who knocked the 16-year-old out in the semi-final of the men's championship - went on to win Sunday's Lakeside final.",
-      "published": "Sun, 06 Dec 2026 19:21:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "The Brady scream is back! NFL legend LOVED this clever Giants trick play!",
-      "summary": "New York Giants with a 57-yard trick play to Darnell Mooney, much to the delight of commentator, NFL legend Tom Brady.",
-      "published": "Sun, 06 Dec 2026 21:01:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Arteta defends Arsenal's winless run amid calls for January signings",
-      "summary": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
-      "published": "Sun, 06 Dec 2026 21:15:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "summary": "<p>Manchester United win after standoff with fans, City stay stuck in purgatory and Sunderland fans’ derby joy is soured</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-2",
+      "published": "Mon, 07 Dec 2026 08:00:19 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,15 +119,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
-      "summary": "<p>For the first time in a number of years, Tottenham brought hope into this bitter neighbour spat. They were in form, Roberto De Zerbi’s methods taking effect and the question that burned was whether they could free themselves from Arsenal’s vice-like grip. Mikel Arteta had overseen seven wins and a draw in the previo",
-      "published": "Sun, 06 Dec 2026 18:36:05 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
-      "summary": "<p>Fortune has spent much of this season frowning on Sunderland, but at least their latest trip to Tyneside proved as reliably therapeutic as usual.</p><p>The UK has had seven prime ministers since Newcastle last beat their Wearside neighbours in a league match and an extraordinary run stretching back to 2011 continued",
-      "published": "Sun, 06 Dec 2026 16:23:04 GMT"
+      "title": "De Zerbi apologises to ‘good guy’ Mikel Arteta for celebration after Kudus goal",
+      "summary": "<ul><li><p>Spurs manager overjoyed by brilliant strike</p></li><li><p>Arteta: ‘We are still in a really strong position’</p></li></ul><p>Roberto De Zerbi delivered an unprompted apology to Mikel Arteta after losing himself in the euphoria of Mohammed Kudus’s stunning scissor-kick goal that put Tottenham 1-0 up in Sunda",
+      "published": "Sun, 06 Dec 2026 20:58:43 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,6 +137,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
+      "summary": "<p>Fortune has spent much of this season frowning on Sunderland, but at least their latest trip to Tyneside proved as reliably therapeutic as usual.</p><p>The UK has had seven prime ministers since Newcastle last beat their Wearside neighbours in a league match and an extraordinary run stretching back to 2011 continued",
+      "published": "Sun, 06 Dec 2026 16:23:04 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
       "summary": "<p>David Moyes glared at the South Stand of Hill Dickinson Stadium with an icy stare. Everton had dominated Fulham but the home end was in no mood for backslapping after two cheap equalisers and a lack of conviction allowed victory to slip from their team’s grasp.</p><p>Boos greeted the final whistle plus Moyes’s decis",
       "published": "Sun, 06 Dec 2026 16:15:59 GMT"
@@ -146,12 +152,6 @@
       "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
       "summary": "<ul><li><p>Coventry match kick-off was delayed by 95 minutes</p></li><li><p>Co-owner refuses to say whether family will leave club</p></li></ul><p>Avram Glazer has said he did not blame Manchester United fans for trying to stop Saturday’s fixture against Coventry, though the co-owner was “disappointed” by the actions o",
       "published": "Sun, 06 Dec 2026 10:51:43 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
-      "summary": "<p>He may have won it all but – as Manchester City come to town – Barcelona have gone 12 years without tasting Champions League glory</p><p>The footballer who started his senior career still a student was seduced by the idea of ending it as a teacher, a legacy left and a little of what was learned along the way given b",
-      "published": "Sun, 06 Dec 2026 08:00:51 GMT"
     }
   ],
   "verified_fixtures": [

@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-07T06:08:25.154129+00:00",
+    "last_refresh": "2026-12-07T08:41:30.143550+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 10,
+    "current_cycle": 11,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 153.25,
-    "available_cash": 153.25,
-    "active_stakes": 0,
+    "available_cash": 143.25,
+    "active_stakes": 10.0,
     "net_pnl": 53.25,
     "settled_roi_pct": 55.6,
     "goal_progress_pct": 30.6,
@@ -82,6 +82,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-20",
+      "code": "#S20-0712A",
+      "cycle": 11,
+      "eet_date": "2026-12-07",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.48,
+      "potential_return": 22.4,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-07T08:41:30.143550+00:00",
+      "rationale": "Core 3-fold combining home strength in Serie A with elite Champions League match-ups. Fiorentina's strong home record at the Artemio Franchi provides high security against Cagliari. Napoli hold overwhelming tactical superiority over Club Brugge, while Villarreal's attacking unit against Sabah FK guarantees fluid goal opportunities meeting the Over 2.5 line.",
+      "legs": [
+        {
+          "fixture_id": "espn:ita.1:401875107",
+          "league": "Serie A",
+          "kickoff": "2026-12-07T19:45Z",
+          "match": "Fiorentina vs Cagliari",
+          "market": "Fiorentina Win (1)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.champions:401915287",
+          "league": "UEFA Champions League",
+          "kickoff": "2026-12-08T20:00Z",
+          "match": "Napoli vs Club Brugge",
+          "market": "Napoli Win (1)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.champions:401915372",
+          "league": "UEFA Champions League",
+          "kickoff": "2026-12-08T17:45Z",
+          "match": "Villarreal vs Sabah FK",
+          "market": "Over 2.5 Goals",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-21",
+      "code": "#S21-0712B",
+      "cycle": 11,
+      "eet_date": "2026-12-07",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 7.85,
+      "potential_return": 39.25,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-07T08:41:30.143550+00:00",
+      "rationale": "Value 4-fold targeting strong away dynamics and high-tempo European fixtures. Feyenoord's quality edge away at Viking FK makes them firm moneyline picks. Manchester United vs RB Leipzig presents high vertical pace suitable for BTTS Yes. West Brom anchor home advantage in the EFL Championship against Cardiff, while Rangers receive DNB protection in a potentially intense trip to Easter Road against Hibernian.",
+      "legs": [
+        {
+          "fixture_id": "espn:uefa.champions:401915290",
+          "league": "UEFA Champions League",
+          "kickoff": "2026-12-08T17:45Z",
+          "match": "Viking FK vs Feyenoord Rotterdam",
+          "market": "Feyenoord Rotterdam Win (2)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.champions:401915371",
+          "league": "UEFA Champions League",
+          "kickoff": "2026-12-08T20:00Z",
+          "match": "Manchester United vs RB Leipzig",
+          "market": "BTTS Yes",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401880107",
+          "league": "EFL Championship",
+          "kickoff": "2026-12-08T19:45Z",
+          "match": "West Bromwich Albion vs Cardiff City",
+          "market": "West Bromwich Albion Win (1)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:sco.1:401878317",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-07T20:00Z",
+          "match": "Hibernian vs Rangers",
+          "market": "Rangers Draw No Bet (2 DNB)",
+          "odds": 1.6,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-18",
       "code": "#S18-0612A",
