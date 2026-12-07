@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:41:30.143765+00:00",
+  "updated_at": "2026-12-07T16:11:02.317574+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,147 +11,147 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
+      "summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
+      "published": "Mon, 07 Dec 2026 13:57:30 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Pochettino criticises Premier League over Yoro injury",
+      "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+      "published": "Mon, 07 Dec 2026 15:56:57 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "England to host Nations League finals if Three Lions beat Norway",
+      "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
+      "published": "Mon, 07 Dec 2026 14:26:13 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Bezos consortium wins approval to buy Liverpool stake",
+      "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.",
+      "published": "Mon, 07 Dec 2026 11:09:03 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Maresca 'did not speak' about charges when joining Man City",
+      "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
+      "published": "Mon, 07 Dec 2026 15:07:05 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The young Lionesses with a point to prove before Brazil 2027",
+      "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June.",
+      "published": "Mon, 07 Dec 2026 09:56:51 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
       "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
       "published": "Sun, 06 Dec 2026 21:31:26 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
-      "published": "Sun, 06 Dec 2026 18:46:09 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
-      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
-      "published": "Sun, 06 Dec 2026 23:27:20 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
-      "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
-      "published": "Sun, 06 Dec 2026 18:56:29 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Mon, 07 Dec 2026 06:55:24 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Man City spent £420m on players after learning of charges verdict",
-      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
-      "published": "Sun, 06 Dec 2026 19:23:54 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
-      "summary": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
-      "published": "Sun, 06 Dec 2026 20:00:11 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Can anyone catch Arsenal in Premier League title race?",
-      "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
-      "published": "Sun, 06 Dec 2026 23:45:07 GMT"
+      "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
+      "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying.",
+      "published": "Mon, 07 Dec 2026 08:26:52 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
-      "summary": "With the Formula One season having come to an end, we look back at how Mercedes driver Kimi Antonelli dominated to become the youngest ever world champion.",
-      "published": "Mon, 07 Dec 2026 06:00:00 GMT"
+      "title": "Brundle's verdict on Norris vs Russell and 'virtuoso' Verstappen",
+      "summary": "The Abu Dhabi Grand Prix was an excellent way to polish off the 2026 season. Once again, an excellent job was done all round in making the event happen at all given recent troubles in that region, and frankly the whole event was vibrant.",
+      "published": "Mon, 07 Dec 2026 15:40:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "O'Sullivan to open 2027 Masters against reigning champion Wilson",
-      "summary": "Record eight-time Masters winner Ronnie O'Sullivan has been drawn against defending champion Kyren Wilson in the opening round of the 2027 tournament.",
-      "published": "Sun, 06 Dec 2026 23:45:00 GMT"
+      "title": "'Not touching this car again!' - Verstappen skipping post-season test",
+      "summary": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\".",
+      "published": "Mon, 07 Dec 2026 12:35:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Woods 'wants to climb again' but has lots to improve after golf return",
-      "summary": "Tiger Woods says he \"wants to climb again\" after returning to professional golf for the first time in over two years - but knows there are plenty of areas he needs to improve after finishing last at the Hero World Challenge.",
-      "published": "Sun, 06 Dec 2026 23:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Fury vs AJ big fight predictions",
-      "summary": "Champions, fighters and boxing experts break down Tyson Fury vs Anthony Joshua and give <em>Sky Sports </em>their predictions ahead of the all-British heavyweight mega-fight on Friday.",
-      "published": "Mon, 07 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Papers: Man Utd warned to expect further fan protests",
-      "summary": "The top stories and transfer rumours from Monday's newspapers...",
-      "published": "Mon, 07 Dec 2026 08:22:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Trump holds off Wu fightback to claim third UK Championship title",
-      "summary": "Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Championship title with a 10-6 win in the final at the Barbican Centre in York.",
-      "published": "Sun, 06 Dec 2026 22:53:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Kyrgios denies Cash's claims of misogynistic abuse towards female tennis player",
-      "summary": "Nick Kyrgios has denied allegations by Pat Cash that he directed misogynistic abuse at a fellow female player during a charity tennis event in the Caribbean.",
-      "published": "Mon, 07 Dec 2026 07:07:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "NFL round-up: Allen's Bills beaten as Sanders' Browns shock Bengals",
+      "title": "Krack leaves Aston Martin after 2026 season finale",
       "summary": "",
-      "published": "Sun, 06 Dec 2026 22:22:00 GMT"
+      "published": "Sun, 06 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "McLaren weighing up possible penalty challenge",
+      "summary": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
+      "published": "Mon, 07 Dec 2026 11:37:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Norwich boss Clement takes medical leave as health tests continue in Belgium",
+      "summary": "Norwich have confirmed head coach Philippe Clement has begun a period of medical leave.",
+      "published": "Mon, 07 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Maresca denies knowledge of Man City's draft guilty verdict in July",
+      "summary": "Enzo Maresca says he was not aware of the independent commission's draft guilty verdict sent to Manchester City on July 20 - weeks after he was named as the club's new manager.",
+      "published": "Mon, 07 Dec 2026 15:05:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Stoke have won the most league games in top four divisions - is this their season?",
+      "summary": "Bouncing back from relegation out of the Premier League presents a challenge of the highest order. But it is not impossible.",
+      "published": "Mon, 07 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Sky Sports teams up with Percival to launch darts-inspired fashion collection",
+      "summary": "<em>Sky Sports </em>has teamed up with British menswear brand Percival to launch a new unisex clothing collection that gives darts a contemporary style upgrade, just days before the 2026/27 World Darts Championship gets under way.",
+      "published": "Mon, 07 Dec 2026 09:00:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "<p>Manchester United win after standoff with fans, City stay stuck in purgatory and Sunderland fans’ derby joy is soured</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-2",
-      "published": "Mon, 07 Dec 2026 08:00:19 GMT"
+      "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
+      "summary": "<p>11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the  most absurd end to the most absurd evening anyone ever experienced</p><p>For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, aged 33 and a ",
+      "published": "Mon, 07 Dec 2026 14:32:15 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
-      "summary": "<p>The 958-page document of the commission considering the charges brought against City has shed more light on its findings</p><p>On Sunday afternoon came the latest instalment in the case overshadowing this football season when the Premier League published a 958-page document containing the “full decision” of an indep",
-      "published": "Sun, 06 Dec 2026 22:00:07 GMT"
+      "title": "Football regulator to assess ‘certain named individuals’ at Manchester City",
+      "summary": "<ul><li><p>IFR has powers to instruct custodians to sell or leave roles</p></li><li><p>Al-Mubarak and Soriano criticised in panel’s full decision</p></li></ul><p>Manchester City’s embattled executives are to face fresh scrutiny, and potentially be forced to give up their roles, after the independent football regulator ",
+      "published": "Mon, 07 Dec 2026 14:17:58 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "De Zerbi apologises to ‘good guy’ Mikel Arteta for celebration after Kudus goal",
-      "summary": "<ul><li><p>Spurs manager overjoyed by brilliant strike</p></li><li><p>Arteta: ‘We are still in a really strong position’</p></li></ul><p>Roberto De Zerbi delivered an unprompted apology to Mikel Arteta after losing himself in the euphoria of Mohammed Kudus’s stunning scissor-kick goal that put Tottenham 1-0 up in Sunda",
-      "published": "Sun, 06 Dec 2026 20:58:43 GMT"
+      "title": "Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
+      "summary": "<ul><li><p>Premier League and independent regulator ratify deal</p></li><li><p>Amit Bhatia: ‘We look forward to supporting FSG’</p></li></ul><p>A consortium including the Amazon founder Jeff Bezos has been approved to buy a minority stake in Liverpool, completing a deal <a href=\"https://www.theguardian.com/football/202",
+      "published": "Mon, 07 Dec 2026 14:53:36 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
-      "summary": "<ul><li><p>Captain expected to return for Nations League tie with Norway</p></li><li><p>Three Lions could face Sweden in Euro 2028 qualifiers</p></li></ul><p>Thomas Tuchel expects Harry Kane to win his race against time to face Norway in March but the head coach admitted it was “painful” to see England’s in-form captai",
-      "published": "Sun, 06 Dec 2026 18:57:30 GMT"
+      "title": "Nothing to shout about: Schalke’s record home drought runs into Revierderby",
+      "summary": "<p>Dortmund’s Serhou Guirassy did what Schalke have not managed this season – score a goal at the Veltins Arena</p><p>It nearly ended as it had been left last time. In the 1,367 long days since the last <em>Revierderby</em> in March 2023, suffering Schalke fans could at least partially console themselves with the knowl",
+      "published": "Mon, 07 Dec 2026 11:51:29 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "European football: Betis strike late to seal incredible 6-5 win over Atlético",
-      "summary": "<ul><li><p>Atlético and Real Madrid drop points in pursuit of Barça</p></li><li><p>Fan clashes mar Dortmund win, Lazio draw with Atalanta</p></li></ul><p>Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history.</p><p>Marc Pubil",
-      "published": "Sun, 06 Dec 2026 23:27:30 GMT"
+      "title": "Arteta insists Arsenal are better than last season – but the stats say different",
+      "summary": "<p>The manager is muddying the waters with his team’s numbers down in all of the main attacking metrics</p><p>It is a curious feeling to listen to Mikel Arteta’s analysis of Arsenal games at the moment; something to make you question what your eyes have seen. It was certainly the case after <a href=\"https://www.theguar",
+      "published": "Mon, 07 Dec 2026 13:29:45 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
-      "summary": "<p>Fortune has spent much of this season frowning on Sunderland, but at least their latest trip to Tyneside proved as reliably therapeutic as usual.</p><p>The UK has had seven prime ministers since Newcastle last beat their Wearside neighbours in a league match and an extraordinary run stretching back to 2011 continued",
-      "published": "Sun, 06 Dec 2026 16:23:04 GMT"
+      "title": "Coroner apologises to family of Maddy Cusack after further delay to inquest",
+      "summary": "<ul><li><p>Sheffield United player died in September 2023</p></li><li><p>Inquest to conclude in mid-February 2027 at earliest</p></li></ul><p>A coroner has apologised to the family of Maddy Cusack for a further delay to the inquest into the Sheffield United player’s death.</p><p>The former England youth midfielder died",
+      "published": "Mon, 07 Dec 2026 15:46:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
-      "summary": "<p>David Moyes glared at the South Stand of Hill Dickinson Stadium with an icy stare. Everton had dominated Fulham but the home end was in no mood for backslapping after two cheap equalisers and a lack of conviction allowed victory to slip from their team’s grasp.</p><p>Boos greeted the final whistle plus Moyes’s decis",
-      "published": "Sun, 06 Dec 2026 16:15:59 GMT"
+      "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+      "summary": "<p>How the 29 qualified countries are shaping up before Friday’s draw in Rio de Janeiro</p><p>An emphatic <a href=\"https://www.theguardian.com/football/2026/jun/05/spain-england-world-cup-qualifying-match-report\">4-0 home win over England</a> in June ensured automatic qualification for the world champions at their oppo",
+      "published": "Mon, 07 Dec 2026 09:00:31 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
-      "summary": "<ul><li><p>Coventry match kick-off was delayed by 95 minutes</p></li><li><p>Co-owner refuses to say whether family will leave club</p></li></ul><p>Avram Glazer has said he did not blame Manchester United fans for trying to stop Saturday’s fixture against Coventry, though the co-owner was “disappointed” by the actions o",
-      "published": "Sun, 06 Dec 2026 10:51:43 GMT"
+      "title": "England goalkeeper Jordan Pickford fined £87,000 for careless driving",
+      "summary": "<p>Everton player also receives five penalty points for failing to give way in his Lamborghini supercar</p><p>The England goalkeeper Jordan Pickford has been fined £87,000 for driving his Lamborghini supercar without due care and attention.</p><p>The 32-year-old footballer, who plays for Everton, also received five pen",
+      "published": "Mon, 07 Dec 2026 14:39:50 GMT"
     }
   ],
   "verified_fixtures": [
@@ -161,17 +161,6 @@
       "kickoff_utc": "2026-12-07T20:00Z",
       "home": "Sevilla",
       "away": "Málaga",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401882293",
-      "league": "La Liga 2",
-      "kickoff_utc": "2026-12-07T15:15Z",
-      "home": "Burgos",
-      "away": "Cádiz",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
