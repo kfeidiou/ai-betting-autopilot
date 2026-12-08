@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-08T21:53:31.994059+00:00",
+    "last_refresh": "2026-12-08T22:55:36.764968+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,13 +13,13 @@
     }
   },
   "metrics": {
-    "total_equity": 148.25,
-    "available_cash": 143.25,
-    "active_stakes": 5.0,
-    "net_pnl": 48.25,
-    "settled_roi_pct": 41.5,
-    "goal_progress_pct": 29.6,
-    "settled_wins": 3,
+    "total_equity": 165.63,
+    "available_cash": 165.63,
+    "active_stakes": 0,
+    "net_pnl": 65.63,
+    "settled_roi_pct": 67.0,
+    "goal_progress_pct": 33.1,
+    "settled_wins": 4,
     "settled_losses": 8,
     "sprint_challenge": {
       "target_wins": 3,
@@ -79,6 +79,10 @@
     {
       "cycle": "C10-SLIP-18",
       "equity": 153.25
+    },
+    {
+      "cycle": "C11-SLIP-20",
+      "equity": 165.63
     }
   ],
   "slips": [
@@ -90,10 +94,10 @@
       "type": "3-Fold Core",
       "stake": 5.0,
       "total_odds": 4.48,
-      "potential_return": 22.4,
-      "status": "LIVE",
+      "potential_return": 22.38,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 17.38,
       "created_at": "2026-12-07T08:41:30.143550+00:00",
       "rationale": "Core 3-fold combining home strength in Serie A with elite Champions League match-ups. Fiorentina's strong home record at the Artemio Franchi provides high security against Cagliari. Napoli hold overwhelming tactical superiority over Club Brugge, while Villarreal's attacking unit against Sabah FK guarantees fluid goal opportunities meeting the Over 2.5 line.",
       "legs": [
@@ -115,9 +119,9 @@
           "match": "Napoli vs Club Brugge",
           "market": "Napoli Win (1)",
           "odds": 1.55,
-          "live_status": "90'+6'",
+          "live_status": "FT",
           "score": "2-1",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.champions:401915372",
