@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-08T18:56:19.325461+00:00",
+    "last_refresh": "2026-12-08T20:04:23.673307+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 153.25,
+    "total_equity": 148.25,
     "available_cash": 143.25,
-    "active_stakes": 10.0,
-    "net_pnl": 53.25,
-    "settled_roi_pct": 55.6,
-    "goal_progress_pct": 30.6,
+    "active_stakes": 5.0,
+    "net_pnl": 48.25,
+    "settled_roi_pct": 41.5,
+    "goal_progress_pct": 29.6,
     "settled_wins": 3,
-    "settled_losses": 7,
+    "settled_losses": 8,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -115,8 +115,8 @@
           "match": "Napoli vs Club Brugge",
           "market": "Napoli Win (1)",
           "odds": 1.55,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "3'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -126,9 +126,9 @@
           "match": "Villarreal vs Sabah FK",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "52'",
-          "score": "2-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "4-2",
+          "result": "WON"
         }
       ]
     },
@@ -141,9 +141,9 @@
       "stake": 5.0,
       "total_odds": 7.85,
       "potential_return": 39.25,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-07T08:41:30.143550+00:00",
       "rationale": "Value 4-fold targeting strong away dynamics and high-tempo European fixtures. Feyenoord's quality edge away at Viking FK makes them firm moneyline picks. Manchester United vs RB Leipzig presents high vertical pace suitable for BTTS Yes. West Brom anchor home advantage in the EFL Championship against Cardiff, while Rangers receive DNB protection in a potentially intense trip to Easter Road against Hibernian.",
       "legs": [
@@ -154,9 +154,9 @@
           "match": "Viking FK vs Feyenoord Rotterdam",
           "market": "Feyenoord Rotterdam Win (2)",
           "odds": 1.75,
-          "live_status": "53'",
-          "score": "2-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-2",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:uefa.champions:401915371",
@@ -165,8 +165,8 @@
           "match": "Manchester United vs RB Leipzig",
           "market": "BTTS Yes",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "2'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -176,8 +176,8 @@
           "match": "West Bromwich Albion vs Cardiff City",
           "market": "West Bromwich Albion Win (1)",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "19'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -191,7 +191,13 @@
           "score": "1-2",
           "result": "WON"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-08T20:04:35.747954+00:00",
+        "root_cause": "Feyenoord suffered a 3-2 defeat away to Viking FK due to pitch adaptation issues on Stavanger's artificial turf and cold Scandinavian conditions, leading to defensive disorganization against a home side optimized for high-tempo synthetic surface play.",
+        "lesson_learned": "Avoid straight Away Moneyline (2) selections on natural-grass teams traveling to artificial turf venues in European competition, where pitch surface variance heavily amplifies home advantage."
+      }
     },
     {
       "id": "SLIP-18",
@@ -769,9 +775,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-19",
       "created_at": "2026-12-06T17:42:22.550951+00:00"
+    },
+    {
+      "id": "RULE-19",
+      "title": "Artificial Turf Away Favorite Restriction",
+      "desc": "Do not take straight Away Moneyline (2) picks on teams playing away on artificial turf / synthetic pitches in European competitions; demand Draw No Bet (DNB) protection or avoid 1X2 away legs on synthetic surfaces.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-21",
+      "created_at": "2026-12-08T20:04:35.747954+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-08T20:04:35.747954+00:00",
+      "trigger_slip": "SLIP-21",
+      "root_cause": "Feyenoord suffered a 3-2 defeat away to Viking FK due to pitch adaptation issues on Stavanger's artificial turf and cold Scandinavian conditions, leading to defensive disorganization against a home side optimized for high-tempo synthetic surface play.",
+      "lesson_learned": "Avoid straight Away Moneyline (2) selections on natural-grass teams traveling to artificial turf venues in European competition, where pitch surface variance heavily amplifies home advantage.",
+      "rule_added": "RULE-19"
+    },
     {
       "timestamp": "2026-12-06T17:42:22.550951+00:00",
       "trigger_slip": "SLIP-19",

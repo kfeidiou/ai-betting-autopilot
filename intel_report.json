@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:06:12.213982+00:00",
+  "updated_at": "2026-12-08T20:04:16.692697+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+      "published": "Tue, 08 Dec 2026 16:11:05 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Man Utd fan group rules out protest before Leipzig game",
       "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-      "published": "Tue, 08 Dec 2026 13:07:35 GMT"
+      "published": "Tue, 08 Dec 2026 16:59:05 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,18 +41,6 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Football's hidden climate costs - could clubs go out of business?",
-      "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-      "published": "Tue, 08 Dec 2026 12:54:30 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
-      "summary": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-      "published": "Tue, 08 Dec 2026 08:59:42 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
       "summary": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
       "published": "Tue, 08 Dec 2026 08:46:12 GMT"
@@ -58,64 +52,70 @@
       "published": "Tue, 08 Dec 2026 11:01:45 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Teen prodigy Baysal responds to Littler after deciding to play for Turkey",
-      "summary": "Teenager Kaya Baysal says Luke Littler is \"entitled to his opinion\" after being questioned by the world No 1 for taking the decision to represent Turkey instead of England at the World Darts Championship.",
-      "published": "Tue, 08 Dec 2026 16:00:00 GMT"
+      "source": "BBC Sport",
+      "title": "Keane in talks over New York City FC head coach job",
+      "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+      "published": "Tue, 08 Dec 2026 18:38:32 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "History maker! Loughnane breaks Flat record for most wins in a calendar year",
-      "summary": "Billy Loughnane broke yet more ground as he smashed Sir Gordon Richards' record for most Flat winners in a calendar year, bringing up his 270th success aboard The Anthony Gover at Southwell on Tuesday.",
-      "published": "Tue, 08 Dec 2026 15:31:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "He's done it! Loughnane makes history at Southwell",
-      "summary": "Billy Loughnane created history at Southwell on Tuesday when The Anthony Gover provided him with a 270th winner of the year, breaking a record which had stood since 1947.",
-      "published": "Tue, 08 Dec 2026 15:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 Test",
-      "summary": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues.",
-      "published": "Tue, 08 Dec 2026 15:15:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Liverpool latest: Alisson reiterates desire to extend contract",
+      "title": "Pitch to Pod: Lionesses are heading to Brazil, but who will Wiegman take?",
       "summary": "",
-      "published": "Tue, 08 Dec 2026 14:00:00 GMT"
+      "published": "Tue, 08 Dec 2026 19:35:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Stella reveals how McLaren will use Lambiase's 'championship experience'",
-      "summary": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year.",
-      "published": "Tue, 08 Dec 2026 13:00:00 GMT"
+      "title": "Fleming urges Carse to make irresistible case for Test call up",
+      "summary": "Stephen Fleming has urged Brydon Carse to make an irresistible case for Test selection, as the new England coach revealed the pace bowler was in consideration for a call-up.",
+      "published": "Tue, 08 Dec 2026 19:45:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Schedule confirmed for England's Test tour of Bangladesh",
-      "summary": "England's schedule for their two-Test tour of Bangladesh in February has been confirmed.",
-      "published": "Tue, 08 Dec 2026 10:56:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "CL talking points: Man City's Rodri reunion, Nusa's PL audition at Man Utd",
+      "title": "West Ham vs Middlesbrough LIVE!",
       "summary": "",
-      "published": "Tue, 08 Dec 2026 10:08:00 GMT"
+      "published": "Tue, 08 Dec 2026 18:50:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Lowry, Molinari name Ryder Cup heroes in 2027 Team Cup squads",
+      "summary": "Playing captains Shane Lowry and Francesco Molinari have announced their squads for the 2027 Team Cup, with European Ryder Cup heroes Tommy Fleetwood, Tyrrell Hatton and Viktor Hovland all set to feature.",
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
+      "summary": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\".",
+      "published": "Tue, 08 Dec 2026 18:10:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Barcelona vs Man City LIVE!",
+      "summary": "",
+      "published": "Tue, 08 Dec 2026 18:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Aston Villa vs PSG LIVE!",
+      "summary": "",
+      "published": "Tue, 08 Dec 2026 18:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "How Man City plan to appeal verdicts",
+      "summary": "Manchester City's appeal will be heard before Christmas and during the hearing their lawyers will argue that the club should be cleared of all charges.",
+      "published": "Tue, 08 Dec 2026 17:11:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
-      "summary": "<p>Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria</p><p>The place where the referee Jamal al-Sharif celebrated his breakthrough now exists only in his memories. It was in the catacombs of the Abbasiyyin Stadiu",
-      "published": "Tue, 08 Dec 2026 10:00:57 GMT"
+      "title": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – live",
+      "summary": "<p>⚽️ Follow all of the goals as they go in around Europe<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"mailto:daniel.harris@guardian.co.uk\">Email Daniel</a> | And <a href=\"https://www.tiktok.com/@guardiansport\">follow us on TikTok</a></p><p><strong>“Your mention of Dortmund and",
+      "published": "Tue, 08 Dec 2026 19:53:50 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester United fan group rules out Carrington protest before Leipzig game",
-      "summary": "<ul><li><p>Uefa rules: team must arrive 75 minutes before game</p></li><li><p>United face RB Leipzig in the Champions League</p></li></ul><p>The organisers of <a href=\"https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest\">Saturday’s",
-      "published": "Tue, 08 Dec 2026 15:28:39 GMT"
+      "title": "Barcelona v Manchester City: Champions League – live",
+      "summary": "<p>⚽️ Champions League updates from the 8pm GMT kick-off<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league\">Studious Rodri faces City reunion</a> | <a href=\"mailto:scott.murray@guardian",
+      "published": "Tue, 08 Dec 2026 19:49:44 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,15 +125,21 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
+      "summary": "<ul><li><p>Liverpool and Porto to pay tribute before Champions League match</p></li><li><p>Forward, who died in 2025, played for both clubs</p></li></ul><p>Alisson Becker has said football should always remember Diogo Jota’s contribution to the game ahead of a tribute to the former Liverpool and Porto forward at Anfiel",
+      "published": "Tue, 08 Dec 2026 18:53:13 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "The 100 best female footballers in the world 2026 – Nos 100-71",
       "summary": "<p>Signe Gaupset, Sofia Cantore and Bernadette Kakounan are three of the players among the first 30 in our countdown</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/01/the-100-best-female-footballers-in-the-world-2025\">2025 list</a> | <a href=\"https://www.theguardian.com/football/ng-",
       "published": "Tue, 08 Dec 2026 08:00:54 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Enzo Maresca ‘fully trusts’ Manchester City hierarchy despite rule breach publication",
-      "summary": "<ul><li><p>Independent commission releases 958-page document on breaches</p></li><li><p>Maresca: ‘Nothing has changed from my point of view’</p></li></ul><p>The Manchester City manager, Enzo Maresca, insisted that he “fully trusts” the club hierarchy despite the Premier League’s publication of a 958-page document from ",
-      "published": "Mon, 07 Dec 2026 16:55:52 GMT"
+      "title": "Football Daily | From the Ocado clásico to the Copa del Moyes, the FA Cup draw delivers",
+      "summary": "<p><a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\"><strong>Sign up now! Sign up now! Sign up now? Sign up now!</strong></a></p><p>Thanks to a thinly-spread fixture list and a near-total lack of upsets, the weekend’s FA Cup second-round action lacked much sparkle. Wimborne Town’s run ",
+      "published": "Tue, 08 Dec 2026 16:03:23 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,224 +152,9 @@
       "title": "East Asian football federations back Infantino re-election in blow to Tashima",
       "summary": "<ul><li><p>South Korea and China among eight to back Infantino</p></li><li><p>Tashima planning to run against incumbent in election</p></li></ul><p>Eight East Asian football federations including China and North Korea said they are backing Gianni Infantino for re-election as Fifa president, in a blow to the Japanese ca",
       "published": "Tue, 08 Dec 2026 10:17:31 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "‘Defending our city’: Marseille fans in focus amid horrendous violence and anti-racism march",
-      "summary": "<p>Recent attack on Levski Sofia fans has shone spotlight on the club’s 7,000-strong ultra group South Winners</p><p>It was about five minutes before Pierre-Emile Højbjerg’s dramatic late winner for Marseille in the Derby de la Mediterranée when the South Winners made their point. “<em>Bibi on est tous avec toi</em> [B",
-      "published": "Tue, 08 Dec 2026 08:00:55 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.2:401880111",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-08T19:45Z",
-      "home": "Blackburn Rovers",
-      "away": "Norwich City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880110",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-08T19:45Z",
-      "home": "Millwall",
-      "away": "Sheffield United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880109",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-08T19:45Z",
-      "home": "Queens Park Rangers",
-      "away": "Wolverhampton Wanderers",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880108",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-08T19:45Z",
-      "home": "Swansea City",
-      "away": "Bolton Wanderers",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880107",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-08T19:45Z",
-      "home": "West Bromwich Albion",
-      "away": "Cardiff City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880105",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-08T19:45Z",
-      "home": "Wrexham",
-      "away": "Charlton Athletic",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880112",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "Birmingham City",
-      "away": "Watford",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880106",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "West Ham United",
-      "away": "Middlesbrough",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899508",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-08T16:15Z",
-      "home": "Ascoli",
-      "away": "Juve Stabia",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899500",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-08T18:30Z",
-      "home": "Sampdoria",
-      "away": "Modena",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915290",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T17:45Z",
-      "home": "Viking FK",
-      "away": "Feyenoord Rotterdam",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915372",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T17:45Z",
-      "home": "Villarreal",
-      "away": "Sabah FK",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915289",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915288",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "AS Roma",
-      "away": "Sporting CP",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915286",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "Aston Villa",
-      "away": "Paris Saint-Germain",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915285",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915284",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "Bayern Munich",
-      "away": "Slavia Prague",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915371",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "Manchester United",
-      "away": "RB Leipzig",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915287",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-08T20:00Z",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.2:401880104",
       "league": "EFL Championship",
