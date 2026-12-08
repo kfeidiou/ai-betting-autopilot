@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-08T17:53:24.605305+00:00",
+    "last_refresh": "2026-12-08T18:56:19.325461+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -126,8 +126,8 @@
           "match": "Villarreal vs Sabah FK",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "7'",
-          "score": "0-0",
+          "live_status": "52'",
+          "score": "2-1",
           "result": "PENDING"
         }
       ]
@@ -154,8 +154,8 @@
           "match": "Viking FK vs Feyenoord Rotterdam",
           "market": "Feyenoord Rotterdam Win (2)",
           "odds": 1.75,
-          "live_status": "8'",
-          "score": "0-0",
+          "live_status": "53'",
+          "score": "2-1",
           "result": "PENDING"
         },
         {
