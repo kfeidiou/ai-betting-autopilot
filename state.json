@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-09T11:39:19.338780+00:00",
+    "last_refresh": "2026-12-09T13:26:29.006313+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 11,
+    "current_cycle": 12,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 165.63,
-    "available_cash": 165.63,
-    "active_stakes": 0,
+    "available_cash": 155.63,
+    "active_stakes": 10.0,
     "net_pnl": 65.63,
     "settled_roi_pct": 67.0,
     "goal_progress_pct": 33.1,
@@ -86,6 +86,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-22",
+      "code": "#S22-0912A",
+      "cycle": 12,
+      "eet_date": "2026-12-09",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.5,
+      "potential_return": 22.5,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-09T13:26:29.006313+00:00",
+      "rationale": "Targeting strong home favorites across major European competitions backed by high historical Home Win hit-rate telemetry (81.8%). AZ Alkmaar, Benfica, and Liverpool all possess significant squad depth and home advantage against non-top-tier opponents, yielding a balanced 4.50 total multiplier.",
+      "legs": [
+        {
+          "fixture_id": "espn:uefa.europa:401915494",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T17:45Z",
+          "match": "AZ Alkmaar vs SK Sturm Graz",
+          "market": "AZ Alkmaar Win (1)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa:401915491",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T20:00Z",
+          "match": "Benfica vs OFI Crete",
+          "market": "Benfica Win (1)",
+          "odds": 1.4,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.champions:401915369",
+          "league": "UEFA Champions League",
+          "kickoff": "2026-12-09T20:00Z",
+          "match": "Liverpool vs FC Porto",
+          "market": "Liverpool Win (1)",
+          "odds": 1.95,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-23",
+      "code": "#S23-0912B",
+      "cycle": 12,
+      "eet_date": "2026-12-09",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.45,
+      "potential_return": 42.25,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-09T13:26:29.006313+00:00",
+      "rationale": "Constructed to achieve an 8.45 combined multiplier by pairing strong home sides (AC Milan, Real Sociedad, Trabzonspor) with an attacking total goals pick in Freiburg vs Panathinaikos. Strictly compliant with Rule 18 (avoiding La Liga marquee goal traps) and Rule 19 (avoiding unshielded away legs on synthetic surfaces).",
+      "legs": [
+        {
+          "fixture_id": "espn:uefa.europa:401915493",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T20:00Z",
+          "match": "AC Milan vs Sunderland",
+          "market": "AC Milan Win (1)",
+          "odds": 1.6,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa:401915490",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T20:00Z",
+          "match": "Real Sociedad vs Torreense",
+          "market": "Real Sociedad Win (1)",
+          "odds": 1.38,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915796",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-10T17:45Z",
+          "match": "Trabzonspor vs Jablonec",
+          "market": "Trabzonspor Win (1)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915733",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-10T17:45Z",
+          "match": "SC Freiburg vs Panathinaikos",
+          "market": "Over 2.5 Goals",
+          "odds": 2.25,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-20",
       "code": "#S20-0712A",
