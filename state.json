@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-09T18:56:45.047604+00:00",
+    "last_refresh": "2026-12-09T20:17:41.680056+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -130,8 +130,8 @@
           "match": "Liverpool vs FC Porto",
           "market": "Liverpool Win (1)",
           "odds": 1.95,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "16'",
+          "score": "0-0",
           "result": "PENDING"
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:26:29.006609+00:00",
+  "updated_at": "2026-12-09T20:17:33.686743+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,33 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Norwich City boss Clement diagnosed with cancer",
+      "summary": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"extended period of medical leave\" from the Championship club.",
+      "published": "Wed, 09 Dec 2026 17:37:23 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "One in five women unpaid at recent international tournaments",
+      "summary": "One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union.",
+      "published": "Wed, 09 Dec 2026 17:01:50 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Eriksen retires months after second collapse on pitch",
       "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
       "published": "Wed, 09 Dec 2026 12:31:18 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "How Bellingham is building a brand beyond the game",
-      "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
-      "published": "Wed, 09 Dec 2026 08:26:17 GMT"
+      "title": "Alessia Russo receives MBE alongside Lionesses",
+      "summary": "Maidstone-born Alessia Russo is made an MBE for her services to football.",
+      "published": "Wed, 09 Dec 2026 16:02:04 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Built for her' - Brighton unveil updated women's stadium plans",
+      "summary": "Brighton women unveil updated plans for their bespoke stadium, which is proposed to open for the 2030-31 season.",
+      "published": "Wed, 09 Dec 2026 17:10:14 GMT"
     },
     {
       "source": "BBC Sport",
@@ -29,81 +47,87 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
-      "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
-      "published": "Wed, 09 Dec 2026 10:22:54 GMT"
+      "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+      "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
+      "published": "Wed, 09 Dec 2026 16:03:21 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "What xG tells us about how well Premier League teams are playing",
-      "summary": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.",
-      "published": "Wed, 09 Dec 2026 08:24:05 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "No protests, but no win - Man Utd take precautions after fan unrest",
-      "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.",
-      "published": "Tue, 08 Dec 2026 23:51:39 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
-      "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
-      "published": "Wed, 09 Dec 2026 00:07:34 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Manchester City say their defence is irrefutable - this is their argument",
-      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
-      "published": "Tue, 08 Dec 2026 16:11:05 GMT"
+      "title": "Widow of Jota pays tribute at Anfield",
+      "summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother André Silva.",
+      "published": "Wed, 09 Dec 2026 14:34:52 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Premier League Darts increased to 10 players with new format revealed",
-      "summary": "Premier League Darts will take on a new format in 2027, with the event expanded from eight to 10 players.",
-      "published": "Wed, 09 Dec 2026 12:10:00 GMT"
+      "title": "Sherrock: I'd have been silly not to have played on Beat Luke Littler",
+      "summary": "Fallon Sherrock says she would have been \"silly\" not to have played on Netflix's <em>Beat Luke Littler</em> show, saying she \"didn't break any rules\".",
+      "published": "Wed, 09 Dec 2026 19:13:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Panel unanimously rules Man City wrongly denied penalty after Gyokeres handball",
-      "summary": "Manchester City should have been awarded an injury-time penalty against Arsenal for Viktor Gyokeres' handball, a panel has unanimously ruled.",
-      "published": "Wed, 09 Dec 2026 10:30:00 GMT"
+      "title": "'A lot of gaming going on' - Villeneuve sees Hamilton advantage over Leclerc",
+      "summary": "Jacques Villeneuve believes Charles Leclerc has been outmanoeuvred by a resurgent Lewis Hamilton at Ferrari, as the 1997 world champion reflected on the Scuderia's season and their prospects of a stronger 2027.",
+      "published": "Wed, 09 Dec 2026 18:21:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Arteta meets Mourinho having won in England the 'Jose way'",
-      "summary": "It's December 2020 and Jose Mourinho has just won the north London derby. The then-Tottenham boss has historically made regular jibes about Arsenal. But this time, the tone is different.",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT"
+      "title": "Fury wins coin toss to decide ringwalk order in Joshua fight",
+      "summary": "Tyson Fury will walk out second against Anthony Joshua after he won a coin toss to decide the order of ringwalks for the all-British heavyweight clash at the Principality Stadium in Cardiff on Friday night.",
+      "published": "Wed, 09 Dec 2026 17:02:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
-      "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances...",
-      "published": "Wed, 09 Dec 2026 06:00:00 GMT"
+      "title": "What a start! Arsenal pull a goal back against Real Madrid in thriller LIVE!",
+      "summary": "",
+      "published": "Wed, 09 Dec 2026 18:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Raducanu uses protected ranking for Australian Open",
-      "summary": "Emma Raducanu will use a protected ranking to compete at the 2027 Australian Open.",
-      "published": "Tue, 08 Dec 2026 22:50:00 GMT"
+      "title": "Norwich head coach Clement diagnosed with pancreatic cancer",
+      "summary": "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer.",
+      "published": "Wed, 09 Dec 2026 17:10:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "published": "Tue, 08 Dec 2026 22:30:00 GMT"
+      "title": "Southampton vs Burnley LIVE!",
+      "summary": "",
+      "published": "Wed, 09 Dec 2026 19:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Victory over AJ could set Fury up for Dubois after early 2027 tune-up",
-      "summary": "Tyson Fury is contracted to fight again early in 2027 to set up what could be the final fight of his career later that year.",
-      "published": "Wed, 09 Dec 2026 06:00:00 GMT"
+      "title": "Best bits from Fury-AJ's EXPLOSIVE press conference!",
+      "summary": "The best bits of the Tyson Fury vs. Anthony Joshua press conference.",
+      "published": "Wed, 09 Dec 2026 17:48:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Vanhouter aims for heavyweight greatness: 'I'll back up what I say'",
-      "summary": "US heavyweight hope Da&#8217;Mazion Vanhouter is continuing his rapid rise on Friday's Tyson Fury vs Anthony Joshua undercard.",
-      "published": "Wed, 09 Dec 2026 10:52:00 GMT"
+      "title": "England skittle opponents for 52 in warm-up for South Africa series",
+      "summary": "England made an impressive start to their tour of South Africa as they bowled out a CSA Invitation XI for just 52 before building a substantial lead on the opening day in Durban.",
+      "published": "Wed, 09 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Arsenal v Real Madrid: Champions League – live",
+      "summary": "<p>⚽ Minute-by-minute updates from the 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid\">Declan Rice signs new bumper Arsenal contract to 2031</a><br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a hr",
+      "published": "Wed, 09 Dec 2026 19:57:19 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Liverpool v Porto: Champions League – live",
+      "summary": "<p><strong>⚽ </strong>Minute-by-minute updates from 8pm GMT kick-off<br /><strong>⚽ </strong><a href=\"https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live\">Arsenal v Real Madrid: follow live with Scott Murray</a><br /><strong>⚽ </strong><a href=\"https://www.theguardian.com/f",
+      "published": "Wed, 09 Dec 2026 19:56:33 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players",
+      "summary": "<ul><li><p>Agreement in principle reached over £56m pot for players</p></li><li><p>Fifa commits to reinvest profits into the women’s game</p></li></ul><p>Fifa will mandate national associations competing in next summer’s Women’s World Cup to pass on a minimum of 30% of the competition’s projected $220m (£168.6m) prize ",
+      "published": "Wed, 09 Dec 2026 17:04:40 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
+      "summary": "<ul><li><p>Belgian set for an extended period of medical leave</p></li><li><p>Ryan Garry to oversee first team on interim basis</p></li></ul><p>The Norwich head coach, Philippe Clement, has been diagnosed with pancreatic cancer and is set for an extended period of medical leave.</p><p>Clement, 52, took over at Carrow R",
+      "published": "Wed, 09 Dec 2026 17:42:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -114,289 +138,23 @@
     {
       "source": "Football | The Guardian",
       "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
-      "summary": "<ul><li><p>Former Spurs and Manchester United midfielder retires</p></li><li><p>‘It’s my own decision. No doctor has told me to stop’</p></li></ul><p>The former Tottenham and Manchester United midfielder Christian Eriksen has announced his retirement from football at the age of 34.</p><p>The midfielder, who made 151 ap",
+      "summary": "<ul><li><p>Former Spurs and Manchester United midfielder retires</p></li><li><p>‘It’s my own decision. No doctor has told me to stop’</p></li></ul><p>Christian Eriksen, the former Tottenham and Manchester United midfielder, has announced his retirement from football at the age of 34.</p><p>The midfielder, who made 151 ",
       "published": "Wed, 09 Dec 2026 12:38:52 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
-      "summary": "<ul><li><p>Manchester United defender says ‘you can’t expect miracles’</p></li><li><p>‘You can feel and see some things that we are improving’</p></li></ul><p>Matthijs de Ligt has praised the effect of Mauricio Pochettino on Manchester United but admits patience is required because the new head coach is “not a magician",
+      "summary": "<ul><li><p>Manchester United defender says ‘you can’t expect miracles’</p></li><li><p>‘You can feel and see some things that we are improving’</p></li></ul><p>Matthijs de Ligt has praised Mauricio Pochettino’s impact at Manchester United but he admits patience is required because the new head coach is “not a magician”.",
       "published": "Wed, 09 Dec 2026 12:00:38 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘We could get drunk on the plane’: Forty years on from Liverpool v Celtic in the Dubai Super Cup",
-      "summary": "<p>Former players reflect on the 40th anniversary of one of the stranger mid-season meetings in the Middle East</p><p>It was deemed worthy of the Liverpool Echo’s front page splash. “Red stars in mid-air drama” boomed the headline on 10 December 1986. The article reflected on an “emergency above the Middle East” as the",
-      "published": "Wed, 09 Dec 2026 12:00:38 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
-      "summary": "<p>The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did what he does everywhere, scoring his 63rd Champions League goal in 63 games, it was not enough for Manchester City to beat Barcelona for the first ti",
-      "published": "Tue, 08 Dec 2026 22:05:59 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Vertical Aston Villa put down a marker and make life hard for Paris Saint-Germain | Nick Ames",
-      "summary": "<p>Aston Villa had the inspirational John McGinn leading the way as depleted PSG show signs of weakness </p><p>Just short of the half-hour on a breezy, rumbustious night that should have sent smiles beaming into the early December air, John McGinn sent Maghnes Akliouche halfway back to Parc des Princes with a mesmerisi",
-      "published": "Tue, 08 Dec 2026 23:59:40 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller",
-      "summary": "<ul><li><p>Czech side win first game in competition for 19 years</p></li><li><p>AEK Athens and Galatasaray players clash in 3-3 draw</p></li></ul><p><strong>Bayern Munich</strong>’s hopes of booking a top-eight place in the Champions League are all but over after the injury-hit Bundesliga champions crashed to a 5-3 hom",
-      "published": "Tue, 08 Dec 2026 23:04:22 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
-      "summary": "<ul><li><p>‘I joke with Bernardo … he can give me his medal’</p></li><li><p>Madrid manager rails at ‘corruption’ favouring Barcelona</p></li></ul><p>José Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester ",
-      "published": "Tue, 08 Dec 2026 20:56:34 GMT"
+      "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+      "summary": "<p><a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\"><strong>Sign up now! Sign up now! Sign up now? Sign up now!</strong></a></p><p>When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Al",
+      "published": "Wed, 09 Dec 2026 15:15:20 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.2:401880104",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-09T19:45Z",
-      "home": "Derby County",
-      "away": "Bristol City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880103",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-09T19:45Z",
-      "home": "Lincoln City",
-      "away": "Stoke City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880102",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-09T19:45Z",
-      "home": "Preston North End",
-      "away": "Portsmouth",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880101",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "Southampton",
-      "away": "Burnley",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.1:401882849",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-09T19:00Z",
-      "home": "Rayo Vallecano",
-      "away": "Athletic Club",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401883120",
-      "league": "La Liga 2",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "Castellón",
-      "away": "Eibar",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401883122",
-      "league": "La Liga 2",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "FC Andorra",
-      "away": "Mallorca",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401883142",
-      "league": "La Liga 2",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "Granada",
-      "away": "Tenerife",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899503",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-09T18:00Z",
-      "home": "Hellas Verona",
-      "away": "US Avellino",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899509",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-09T19:00Z",
-      "home": "Arezzo",
-      "away": "Cesena",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899505",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-09T19:00Z",
-      "home": "Catanzaro",
-      "away": "Virtus Entella",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899504",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-09T19:00Z",
-      "home": "Empoli",
-      "away": "Sudtirol",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899501",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-09T19:00Z",
-      "home": "Palermo",
-      "away": "Cremonese",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915283",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T17:45Z",
-      "home": "Real Betis",
-      "away": "Como",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915282",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T17:45Z",
-      "home": "Slovan Bratislava",
-      "away": "Shakhtar Donetsk",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915367",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915368",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "Borussia Dortmund",
-      "away": "Internazionale",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915281",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "LASK Linz",
-      "away": "Fenerbahce",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915370",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "Lens",
-      "away": "Bodo/Glimt",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915369",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "Liverpool",
-      "away": "FC Porto",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915366",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "PSV Eindhoven",
-      "away": "Atlético Madrid",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.champions:401915365",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2026-12-09T20:00Z",
-      "home": "VfB Stuttgart",
-      "away": "Lille",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:uefa.europa:401915511",
       "league": "UEFA Europa League",
