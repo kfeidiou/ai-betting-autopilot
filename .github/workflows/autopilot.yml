@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Manual mode (auto, live, intel, bet)'
+        description: 'Run mode (live, intel, bet, or empty for auto)'
         required: false
-        default: 'auto'
+        default: ''
 
 permissions:
   contents: write
@@ -18,11 +18,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install google-genai requests feedparser
-      - env:
+
+      - name: Install dependencies
+        run: pip install google-genai requests feedparser
+
+      - name: Run MODE="${{ github.event.inputs.mode }}"
+        env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           MODE="${{ github.event.inputs.mode }}"
@@ -38,12 +43,18 @@ jobs:
               python autopilot.py --mode intel
             fi
             python autopilot.py --mode live
-            if [ "$HOUR" == "08" ]; then
+            if [ $((10#$HOUR)) -ge 8 ]; then
               python autopilot.py --mode bet
             fi
           fi
-      - run: |
+
+      - name: Commit and push updated state
+        run: |
           git config user.name "AI Betting Autopilot"
           git config user.email "autopilot@users.noreply.github.com"
           git add state.json intel_report.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(autopilot): automated state & intel sync" && git pull --rebase && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: autopilot sync $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase origin main || true
+            git push
+          fi
