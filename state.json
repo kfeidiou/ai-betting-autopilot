@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-10T09:59:51.003617+00:00",
+    "last_refresh": "2026-12-10T11:46:32.369056+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -108,7 +108,7 @@
           "match": "AZ Alkmaar vs SK Sturm Graz",
           "market": "AZ Alkmaar Win (1)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -119,7 +119,7 @@
           "match": "Lyon vs Union St.-Gilloise",
           "market": "Lyon Win (1)",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -130,7 +130,7 @@
           "match": "Racing Genk vs OH Leuven",
           "market": "Racing Genk Win (1)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -158,7 +158,7 @@
           "match": "AFC Bournemouth vs Viktoria Plzen",
           "market": "AFC Bournemouth Win (1)",
           "odds": 1.58,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -169,7 +169,7 @@
           "match": "Marseille vs Celta Vigo",
           "market": "Marseille Win (1)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -180,7 +180,7 @@
           "match": "Hamburg SV vs Schalke 04",
           "market": "Over 2.5 Goals",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -191,7 +191,7 @@
           "match": "Almería vs Albacete",
           "market": "Almería Win (1)",
           "odds": 1.8,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
