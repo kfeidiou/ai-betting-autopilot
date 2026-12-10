@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-10T19:16:57.625125+00:00",
+    "last_refresh": "2026-12-10T21:09:07.853010+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 160.63,
+    "total_equity": 155.63,
     "available_cash": 145.63,
-    "active_stakes": 15.0,
-    "net_pnl": 60.63,
-    "settled_roi_pct": 54.1,
-    "goal_progress_pct": 32.1,
+    "active_stakes": 10.0,
+    "net_pnl": 55.63,
+    "settled_roi_pct": 43.1,
+    "goal_progress_pct": 31.1,
     "settled_wins": 4,
-    "settled_losses": 9,
+    "settled_losses": 10,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -108,9 +108,9 @@
           "match": "AZ Alkmaar vs SK Sturm Graz",
           "market": "AZ Alkmaar Win (1)",
           "odds": 1.65,
-          "live_status": "75'",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.europa:401915485",
@@ -119,8 +119,8 @@
           "match": "Lyon vs Union St.-Gilloise",
           "market": "Lyon Win (1)",
           "odds": 1.68,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "49'",
+          "score": "1-1",
           "result": "PENDING"
         },
         {
@@ -145,9 +145,9 @@
       "stake": 5.0,
       "total_odds": 8.21,
       "potential_return": 41.05,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-10T09:59:51.003617+00:00",
       "rationale": "High-value 4-Fold targeting 8.21 combined odds. Combines Bournemouth and Marseille standard home victories in the UEFA Europa League with Over 2.5 Goals in the attacking Bundesliga matchup (Hamburg SV vs Schalke 04) and Almería home victory in La Liga 2. Completely distinct fixtures with zero overlap from Slip 1.",
       "legs": [
@@ -158,8 +158,8 @@
           "match": "AFC Bournemouth vs Viktoria Plzen",
           "market": "AFC Bournemouth Win (1)",
           "odds": 1.58,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "51'",
+          "score": "2-2",
           "result": "PENDING"
         },
         {
@@ -169,9 +169,9 @@
           "match": "Marseille vs Celta Vigo",
           "market": "Marseille Win (1)",
           "odds": 1.75,
-          "live_status": "73'",
-          "score": "0-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-1",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:ger.1:401884704",
@@ -195,7 +195,13 @@
           "score": "NS",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-10T21:09:17.992962+00:00",
+        "root_cause": "Marseille failed to secure a home victory against Celta Vigo, drawing 1-1 in the UEFA Europa League. Selecting a straight 1X2 home win at sub-1.80 odds against a technically skilled La Liga side underestimated the away resilience and tactical parity of Spanish clubs in European competition, where low-margin draws are common.",
+        "lesson_learned": "Sub-2.00 home favorites in European competitions facing opposition from top-5 domestic leagues carry elevated draw risk and require Draw No Bet (DNB) protection rather than straight 1X2 selections."
+      }
     },
     {
       "id": "SLIP-22",
@@ -275,8 +281,8 @@
           "match": "AC Milan vs Sunderland",
           "market": "AC Milan Win (1)",
           "odds": 1.6,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "47'",
+          "score": "3-0",
           "result": "PENDING"
         },
         {
@@ -286,8 +292,8 @@
           "match": "Real Sociedad vs Torreense",
           "market": "Real Sociedad Win (1)",
           "odds": 1.38,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "51'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
@@ -297,9 +303,9 @@
           "match": "Trabzonspor vs Jablonec",
           "market": "Trabzonspor Win (1)",
           "odds": 1.7,
-          "live_status": "72'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.europa.conf:401915733",
@@ -308,9 +314,9 @@
           "match": "SC Freiburg vs Panathinaikos",
           "market": "Over 2.5 Goals",
           "odds": 2.25,
-          "live_status": "75'",
+          "live_status": "FT",
           "score": "2-1",
-          "result": "PENDING"
+          "result": "WON"
         }
       ]
     },
@@ -1023,9 +1029,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-22",
       "created_at": "2026-12-09T22:07:01.388373+00:00"
+    },
+    {
+      "id": "RULE-21",
+      "title": "European Home Favorite vs Top-5 League DNB Shield",
+      "desc": "Do not take straight 1X2 home win (1) selections priced under 2.00 in European competitions when hosting opponents from top-5 European leagues (La Liga, Premier League, Serie A, Bundesliga, Ligue 1); require Draw No Bet (DNB) protection to hedge against high-frequency tactical draws.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-25",
+      "created_at": "2026-12-10T21:09:17.992962+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-10T21:09:17.992962+00:00",
+      "trigger_slip": "SLIP-25",
+      "root_cause": "Marseille failed to secure a home victory against Celta Vigo, drawing 1-1 in the UEFA Europa League. Selecting a straight 1X2 home win at sub-1.80 odds against a technically skilled La Liga side underestimated the away resilience and tactical parity of Spanish clubs in European competition, where low-margin draws are common.",
+      "lesson_learned": "Sub-2.00 home favorites in European competitions facing opposition from top-5 domestic leagues carry elevated draw risk and require Draw No Bet (DNB) protection rather than straight 1X2 selections.",
+      "rule_added": "RULE-21"
+    },
     {
       "timestamp": "2026-12-09T22:07:01.388373+00:00",
       "trigger_slip": "SLIP-22",
