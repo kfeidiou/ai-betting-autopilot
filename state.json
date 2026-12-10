@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-10T21:09:07.853010+00:00",
+    "last_refresh": "2026-12-10T23:14:17.765062+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 155.63,
-    "available_cash": 145.63,
-    "active_stakes": 10.0,
-    "net_pnl": 55.63,
-    "settled_roi_pct": 43.1,
-    "goal_progress_pct": 31.1,
-    "settled_wins": 4,
-    "settled_losses": 10,
+    "total_equity": 187.86,
+    "available_cash": 187.86,
+    "active_stakes": 0,
+    "net_pnl": 87.86,
+    "settled_roi_pct": 78.0,
+    "goal_progress_pct": 37.6,
+    "settled_wins": 5,
+    "settled_losses": 11,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -83,6 +83,10 @@
     {
       "cycle": "C11-SLIP-20",
       "equity": 165.63
+    },
+    {
+      "cycle": "C12-SLIP-23",
+      "equity": 187.86
     }
   ],
   "slips": [
@@ -95,9 +99,9 @@
       "stake": 5.0,
       "total_odds": 4.57,
       "potential_return": 22.85,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-10T09:59:51.003617+00:00",
       "rationale": "Calibrated 3-Fold Core targeting 4.57 combined odds. AZ Alkmaar and Lyon host mid-tier European opponents at home with strong squad depth, while Racing Genk host OH Leuven in high-liquidity domestic league action. Complies strictly with RULE-08 (all odds > 1.25) and RULE-20 (avoiding short-price elite traps).",
       "legs": [
@@ -119,9 +123,9 @@
           "match": "Lyon vs Union St.-Gilloise",
           "market": "Lyon Win (1)",
           "odds": 1.68,
-          "live_status": "49'",
-          "score": "1-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-2",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:bel.1:401878924",
@@ -134,7 +138,13 @@
           "score": "NS",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-10T23:14:23.287727+00:00",
+        "root_cause": "Lyon settled for a 2-2 draw against Union St.-Gilloise after failing to manage Union's physical pressing and fast transitions during heavy December fixture congestion. Lyon dominated possession but suffered from defensive transition vulnerability and clinical finishing from the high-flying Belgian visitors.",
+        "lesson_learned": "Top-tier Belgian Pro League and Dutch Eredivisie sides consistently pose extreme draw risk when traveling in European competitions due to high physical intensity and counter-attacking quality."
+      }
     },
     {
       "id": "SLIP-25",
@@ -267,10 +277,10 @@
       "type": "4-Fold Value",
       "stake": 5.0,
       "total_odds": 8.45,
-      "potential_return": 42.25,
-      "status": "LIVE",
+      "potential_return": 42.23,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 37.23,
       "created_at": "2026-12-09T13:26:29.006313+00:00",
       "rationale": "Constructed to achieve an 8.45 combined multiplier by pairing strong home sides (AC Milan, Real Sociedad, Trabzonspor) with an attacking total goals pick in Freiburg vs Panathinaikos. Strictly compliant with Rule 18 (avoiding La Liga marquee goal traps) and Rule 19 (avoiding unshielded away legs on synthetic surfaces).",
       "legs": [
@@ -281,9 +291,9 @@
           "match": "AC Milan vs Sunderland",
           "market": "AC Milan Win (1)",
           "odds": 1.6,
-          "live_status": "47'",
+          "live_status": "FT",
           "score": "3-0",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.europa:401915490",
@@ -292,9 +302,9 @@
           "match": "Real Sociedad vs Torreense",
           "market": "Real Sociedad Win (1)",
           "odds": 1.38,
-          "live_status": "51'",
-          "score": "0-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-2",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.europa.conf:401915796",
@@ -1037,9 +1047,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-25",
       "created_at": "2026-12-10T21:09:17.992962+00:00"
+    },
+    {
+      "id": "RULE-22",
+      "title": "Belgian/Dutch European Visitor DNB Shield",
+      "desc": "Do not select straight 1X2 home win (1) picks priced under 1.75 in UEFA competitions when hosting top-tier Belgian Pro League or Dutch Eredivisie opposition; require Draw No Bet (DNB) protection to hedge against high-frequency transition-driven draws.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-24",
+      "created_at": "2026-12-10T23:14:23.287727+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-10T23:14:23.287727+00:00",
+      "trigger_slip": "SLIP-24",
+      "root_cause": "Lyon settled for a 2-2 draw against Union St.-Gilloise after failing to manage Union's physical pressing and fast transitions during heavy December fixture congestion. Lyon dominated possession but suffered from defensive transition vulnerability and clinical finishing from the high-flying Belgian visitors.",
+      "lesson_learned": "Top-tier Belgian Pro League and Dutch Eredivisie sides consistently pose extreme draw risk when traveling in European competitions due to high physical intensity and counter-attacking quality.",
+      "rule_added": "RULE-22"
+    },
     {
       "timestamp": "2026-12-10T21:09:17.992962+00:00",
       "trigger_slip": "SLIP-25",
