@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-10T07:49:48.845101+00:00",
+    "last_refresh": "2026-12-10T09:59:51.003617+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 12,
+    "current_cycle": 13,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 160.63,
-    "available_cash": 155.63,
-    "active_stakes": 5.0,
+    "available_cash": 145.63,
+    "active_stakes": 15.0,
     "net_pnl": 60.63,
     "settled_roi_pct": 54.1,
     "goal_progress_pct": 32.1,
@@ -86,6 +86,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-24",
+      "code": "#S24-1012A",
+      "cycle": 13,
+      "eet_date": "2026-12-10",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.57,
+      "potential_return": 22.85,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-10T09:59:51.003617+00:00",
+      "rationale": "Calibrated 3-Fold Core targeting 4.57 combined odds. AZ Alkmaar and Lyon host mid-tier European opponents at home with strong squad depth, while Racing Genk host OH Leuven in high-liquidity domestic league action. Complies strictly with RULE-08 (all odds > 1.25) and RULE-20 (avoiding short-price elite traps).",
+      "legs": [
+        {
+          "fixture_id": "espn:uefa.europa:401915494",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T17:45Z",
+          "match": "AZ Alkmaar vs SK Sturm Graz",
+          "market": "AZ Alkmaar Win (1)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa:401915485",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T20:00Z",
+          "match": "Lyon vs Union St.-Gilloise",
+          "market": "Lyon Win (1)",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:bel.1:401878924",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-11T19:45Z",
+          "match": "Racing Genk vs OH Leuven",
+          "market": "Racing Genk Win (1)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-25",
+      "code": "#S25-1012B",
+      "cycle": 13,
+      "eet_date": "2026-12-10",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.21,
+      "potential_return": 41.05,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-10T09:59:51.003617+00:00",
+      "rationale": "High-value 4-Fold targeting 8.21 combined odds. Combines Bournemouth and Marseille standard home victories in the UEFA Europa League with Over 2.5 Goals in the attacking Bundesliga matchup (Hamburg SV vs Schalke 04) and Almería home victory in La Liga 2. Completely distinct fixtures with zero overlap from Slip 1.",
+      "legs": [
+        {
+          "fixture_id": "espn:uefa.europa:401915488",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T20:00Z",
+          "match": "AFC Bournemouth vs Viktoria Plzen",
+          "market": "AFC Bournemouth Win (1)",
+          "odds": 1.58,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa:401915495",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T17:45Z",
+          "match": "Marseille vs Celta Vigo",
+          "market": "Marseille Win (1)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ger.1:401884704",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-11T19:30Z",
+          "match": "Hamburg SV vs Schalke 04",
+          "market": "Over 2.5 Goals",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.2:401883094",
+          "league": "La Liga 2",
+          "kickoff": "2026-12-11T19:30Z",
+          "match": "Almería vs Albacete",
+          "market": "Almería Win (1)",
+          "odds": 1.8,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-22",
       "code": "#S22-0912A",
