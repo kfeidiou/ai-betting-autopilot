@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-11T07:41:13.764459+00:00",
+    "last_refresh": "2026-12-11T09:47:09.848686+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 13,
+    "current_cycle": 14,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 187.86,
-    "available_cash": 187.86,
-    "active_stakes": 0,
+    "available_cash": 177.86,
+    "active_stakes": 10.0,
     "net_pnl": 87.86,
     "settled_roi_pct": 78.0,
     "goal_progress_pct": 37.6,
@@ -90,6 +90,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-26",
+      "code": "#S26-1112A",
+      "cycle": 14,
+      "eet_date": "2026-12-11",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.49,
+      "potential_return": 22.45,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-11T09:47:09.848686+00:00",
+      "rationale": "Core 3-fold accumulator targeting strong home favorites in top-tier European domestic leagues. VfB Stuttgart present robust home form against Union Berlin; Villarreal hold tactical superiority over Rayo Vallecano at home; Brest host bottom-tier Troyes aiming to solidify European qualification positioning. All fixtures are domestic league matches avoiding European midweek risk.",
+      "legs": [
+        {
+          "fixture_id": "espn:ger.1:401884708",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-12T14:30Z",
+          "match": "VfB Stuttgart vs 1. FC Union Berlin",
+          "market": "VfB Stuttgart Win (1)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.1:401882767",
+          "league": "La Liga",
+          "kickoff": "2026-12-12T15:15Z",
+          "match": "Villarreal vs Rayo Vallecano",
+          "market": "Villarreal Win (1)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:fra.1:401876374",
+          "league": "Ligue 1",
+          "kickoff": "2026-12-12T19:45Z",
+          "match": "Brest vs Troyes",
+          "market": "Brest Win (1)",
+          "odds": 1.6,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-27",
+      "code": "#S27-1112B",
+      "cycle": 14,
+      "eet_date": "2026-12-11",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 7.52,
+      "potential_return": 37.6,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-11T09:47:09.848686+00:00",
+      "rationale": "High-value 4-fold accumulator across 4 distinct fixtures. Fulham vs Brentford presents high-probability BTTS metrics based on recent derby scoring patterns; Borussia Dortmund, FC Utrecht, and Real Betis carry commanding home records against lower-tier domestic visitors, offering combined odds of 7.52 while strictly satisfying all active governance rules.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401879206",
+          "league": "Premier League",
+          "kickoff": "2026-12-12T15:00Z",
+          "match": "Fulham vs Brentford",
+          "market": "BTTS Yes",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ger.1:401884709",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-12T14:30Z",
+          "match": "Borussia Dortmund vs FC Augsburg",
+          "market": "Borussia Dortmund Win (1)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ned.1:401875516",
+          "league": "Eredivisie",
+          "kickoff": "2026-12-12T15:30Z",
+          "match": "FC Utrecht vs Fortuna Sittard",
+          "market": "FC Utrecht Win (1)",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.1:401882775",
+          "league": "La Liga",
+          "kickoff": "2026-12-12T20:00Z",
+          "match": "Real Betis vs Racing Santander",
+          "market": "Real Betis Win (1)",
+          "odds": 1.72,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-24",
       "code": "#S24-1012A",
