@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-11T09:47:09.848686+00:00",
+    "last_refresh": "2026-12-11T11:30:28.737656+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -112,7 +112,7 @@
           "match": "VfB Stuttgart vs 1. FC Union Berlin",
           "market": "VfB Stuttgart Win (1)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -123,7 +123,7 @@
           "match": "Villarreal vs Rayo Vallecano",
           "market": "Villarreal Win (1)",
           "odds": 1.7,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -134,7 +134,7 @@
           "match": "Brest vs Troyes",
           "market": "Brest Win (1)",
           "odds": 1.6,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -162,7 +162,7 @@
           "match": "Fulham vs Brentford",
           "market": "BTTS Yes",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -173,7 +173,7 @@
           "match": "Borussia Dortmund vs FC Augsburg",
           "market": "Borussia Dortmund Win (1)",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -184,7 +184,7 @@
           "match": "FC Utrecht vs Fortuna Sittard",
           "market": "FC Utrecht Win (1)",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -195,7 +195,7 @@
           "match": "Real Betis vs Racing Santander",
           "market": "Real Betis Win (1)",
           "odds": 1.72,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
