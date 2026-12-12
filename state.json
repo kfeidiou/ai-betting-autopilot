@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-12T14:24:51.905793+00:00",
+    "last_refresh": "2026-12-12T15:58:19.160682+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -223,8 +223,8 @@
           "match": "VfB Stuttgart vs 1. FC Union Berlin",
           "market": "VfB Stuttgart Win (1)",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "68'",
+          "score": "2-0",
           "result": "PENDING"
         },
         {
@@ -234,8 +234,8 @@
           "match": "Villarreal vs Rayo Vallecano",
           "market": "Villarreal Win (1)",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "43'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -273,8 +273,8 @@
           "match": "Fulham vs Brentford",
           "market": "BTTS Yes",
           "odds": 1.68,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "0-2",
           "result": "PENDING"
         },
         {
@@ -284,8 +284,8 @@
           "match": "Borussia Dortmund vs FC Augsburg",
           "market": "Borussia Dortmund Win (1)",
           "odds": 1.55,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "68'",
+          "score": "4-1",
           "result": "PENDING"
         },
         {
@@ -295,8 +295,8 @@
           "match": "FC Utrecht vs Fortuna Sittard",
           "market": "FC Utrecht Win (1)",
           "odds": 1.68,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "25'",
+          "score": "2-0",
           "result": "PENDING"
         },
         {
