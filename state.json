@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-12T15:58:19.160682+00:00",
+    "last_refresh": "2026-12-12T17:08:18.041641+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 187.86,
+    "total_equity": 182.86,
     "available_cash": 167.86,
-    "active_stakes": 20.0,
-    "net_pnl": 87.86,
-    "settled_roi_pct": 78.0,
-    "goal_progress_pct": 37.6,
+    "active_stakes": 15.0,
+    "net_pnl": 82.86,
+    "settled_roi_pct": 67.5,
+    "goal_progress_pct": 36.6,
     "settled_wins": 5,
-    "settled_losses": 11,
+    "settled_losses": 12,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -223,9 +223,9 @@
           "match": "VfB Stuttgart vs 1. FC Union Berlin",
           "market": "VfB Stuttgart Win (1)",
           "odds": 1.65,
-          "live_status": "68'",
-          "score": "2-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-1",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:esp.1:401882767",
@@ -234,9 +234,9 @@
           "match": "Villarreal vs Rayo Vallecano",
           "market": "Villarreal Win (1)",
           "odds": 1.7,
-          "live_status": "43'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:fra.1:401876374",
@@ -260,9 +260,9 @@
       "stake": 5.0,
       "total_odds": 7.52,
       "potential_return": 37.6,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-11T09:47:09.848686+00:00",
       "rationale": "High-value 4-fold accumulator across 4 distinct fixtures. Fulham vs Brentford presents high-probability BTTS metrics based on recent derby scoring patterns; Borussia Dortmund, FC Utrecht, and Real Betis carry commanding home records against lower-tier domestic visitors, offering combined odds of 7.52 while strictly satisfying all active governance rules.",
       "legs": [
@@ -273,9 +273,9 @@
           "match": "Fulham vs Brentford",
           "market": "BTTS Yes",
           "odds": 1.68,
-          "live_status": "HT",
+          "live_status": "FT",
           "score": "0-2",
-          "result": "PENDING"
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:ger.1:401884709",
@@ -284,9 +284,9 @@
           "match": "Borussia Dortmund vs FC Augsburg",
           "market": "Borussia Dortmund Win (1)",
           "odds": 1.55,
-          "live_status": "68'",
-          "score": "4-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "4-2",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:ned.1:401875516",
@@ -295,8 +295,8 @@
           "match": "FC Utrecht vs Fortuna Sittard",
           "market": "FC Utrecht Win (1)",
           "odds": 1.68,
-          "live_status": "25'",
-          "score": "2-0",
+          "live_status": "75'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -310,7 +310,13 @@
           "score": "NS",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-12T17:08:22.366581+00:00",
+        "root_cause": "Fulham suffered a 0-2 home defeat to Brentford in the West London derby, failing to score despite generating chances. Relying on Both Teams To Score (BTTS Yes) exposed the slip to dual-sided finishing variance, where a single defensive shutout immediately invalidated the 4-fold accumulator.",
+        "lesson_learned": "BTTS Yes markets introduce fragile dual-team dependencies (currently 0.0% hit rate across historical slips). Low-priced BTTS legs (~1.68) offer insufficient value relative to the risk of one team failing to convert."
+      }
     },
     {
       "id": "SLIP-24",
@@ -1277,9 +1283,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-24",
       "created_at": "2026-12-10T23:14:23.287727+00:00"
+    },
+    {
+      "id": "RULE-23",
+      "title": "BTTS Dual-Dependency Restriction",
+      "desc": "Do not include Both Teams To Score (BTTS Yes) selections in accumulators unless both participating teams have recorded BTTS in at least 4 of their last 5 respective domestic league matches, eliminating low-odds trap legs reliant on dual-sided offensive efficiency.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-27",
+      "created_at": "2026-12-12T17:08:22.366581+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-12T17:08:22.366581+00:00",
+      "trigger_slip": "SLIP-27",
+      "root_cause": "Fulham suffered a 0-2 home defeat to Brentford in the West London derby, failing to score despite generating chances. Relying on Both Teams To Score (BTTS Yes) exposed the slip to dual-sided finishing variance, where a single defensive shutout immediately invalidated the 4-fold accumulator.",
+      "lesson_learned": "BTTS Yes markets introduce fragile dual-team dependencies (currently 0.0% hit rate across historical slips). Low-priced BTTS legs (~1.68) offer insufficient value relative to the risk of one team failing to convert.",
+      "rule_added": "RULE-23"
+    },
     {
       "timestamp": "2026-12-10T23:14:23.287727+00:00",
       "trigger_slip": "SLIP-24",
