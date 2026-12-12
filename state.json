@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-12T09:19:33.451682+00:00",
+    "last_refresh": "2026-12-12T10:59:16.724338+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -112,7 +112,7 @@
           "match": "PSV Eindhoven vs Telstar",
           "market": "PSV Eindhoven Win (1)",
           "odds": 1.4,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -123,7 +123,7 @@
           "match": "Ajax Amsterdam vs SC Cambuur",
           "market": "Ajax Amsterdam Win (1)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -134,7 +134,7 @@
           "match": "FC Porto vs Estrela",
           "market": "FC Porto Win (1)",
           "odds": 2.1,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -162,7 +162,7 @@
           "match": "Arsenal vs AFC Bournemouth",
           "market": "Arsenal Win (1)",
           "odds": 1.7,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -173,7 +173,7 @@
           "match": "Real Madrid vs Osasuna",
           "market": "Real Madrid Win (1)",
           "odds": 1.6,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -184,7 +184,7 @@
           "match": "Internazionale vs Torino",
           "market": "Internazionale Win (1)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -195,7 +195,7 @@
           "match": "Real Sociedad vs Getafe",
           "market": "Real Sociedad Win (1)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
