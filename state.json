@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-12T19:00:30.883888+00:00",
+    "last_refresh": "2026-12-12T20:57:44.461778+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -245,8 +245,8 @@
           "match": "Brest vs Troyes",
           "market": "Brest Win (1)",
           "odds": 1.6,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "55'",
+          "score": "0-0",
           "result": "PENDING"
         }
       ]
