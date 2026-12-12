@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:19:33.452105+00:00",
+  "updated_at": "2026-12-12T12:09:18.865034+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -59,7 +59,31 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Have your say after Joshua beats Fury to win world title",
+      "title": "Stoke vs West Brom LIVE!",
+      "summary": "",
+      "published": "Sat, 12 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Clayton breaks more records but New Zealand take advantage against Australia",
+      "summary": "Jack Clayton's historic debut for Australia may not be enough to save the series-opening Test in Perth as New Zealand pushed for their first victory in the trans-Tasman contest since 2011.",
+      "published": "Sat, 12 Dec 2026 10:16:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Bournemouth latest: Scott out to continue strong form at Arsenal",
+      "summary": "",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Arsenal latest: Arsenal must embrace difficult moment, says Arteta",
+      "summary": "",
+      "published": "Sat, 12 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hearn fears Joshua suffered broken jaw against Fury",
       "summary": "",
       "published": "Fri, 11 Dec 2026 18:35:00 GMT"
     },
@@ -77,39 +101,21 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Littler explains equipment U-turn to reverse TV title slump at Worlds",
-      "summary": "Luke Littler revealed he changed his darts to avert his recent slump in form after he cruised through to the second round of the World Darts Championship.",
-      "published": "Fri, 11 Dec 2026 23:40:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "McLaren fail to overturn Norris penalty at Abu Dhabi GP",
-      "summary": "McLaren's bid to review Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
+      "title": "McLaren bemoan 'unanswered questions' as Norris penalty review rejected",
+      "summary": "McLaren's bid to overturn Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
       "published": "Sat, 12 Dec 2026 09:06:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Joshua rules out retirement, for himself and Fury",
-      "summary": "Anthony Joshua ruled out retirement for himself and Tyson Fury after his majority-decision victory at the Principality Stadium in Cardiff.",
-      "published": "Sat, 12 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Joshua asks for forgiveness and vows to see daughter after defeating Fury",
-      "summary": "Anthony Joshua asked for forgiveness for not attending the birth of his daughter in the aftermath of his world title triumph over Tyson Fury.",
-      "published": "Sat, 12 Dec 2026 03:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Highlights: Bakole DEMOLISHES Wilder with HUGE KO!",
-      "summary": "Martin Bakole proved he was too big and too powerful for Deontay Wilder as he knocked out the 'Bronze Bomber' in a brutal third round. Fury vs. Joshua is now available to watch globally, only on Netflix.",
-      "published": "Sat, 12 Dec 2026 01:48:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Chelsea v London City Lionesses: Women’s Super League – live",
+      "summary": "<ul><li><p>Women’s Super League updates, 12.45pm GMT kick-off</p></li><li><p><a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/womens-super-league/table\">Table</a> | <a href=\"https://www.tiktok.com/@guardiansport\">Follow us on TikTok</a> | <a href=\"mailt",
+      "published": "Sat, 12 Dec 2026 11:40:33 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Liverpool face in-form Leeds and Manchester City tackle Chelsea – matchday live",
-      "summary": "<ul><li><p>All the latest news before Saturday’s major action</p></li><li><p><a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Latest tables</a> | And <a href=\"mailto:sarah.rendell@theguardian.com\">mail Sarah</a></p></li></ul><p><strong>Whil",
-      "published": "Sat, 12 Dec 2026 09:08:10 GMT"
+      "summary": "<ul><li><p>All the latest news before Saturday’s major action</p></li><li><p><a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Latest tables</a> | And <a href=\"mailto:sarah.rendell@theguardian.com\">mail Sarah</a></p></li></ul><p><strong>Chel",
+      "published": "Sat, 12 Dec 2026 11:54:20 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -140,12 +146,6 @@
       "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
       "summary": "<p>Arsenal’s manager demands more from faltering side, while Liverpool head coach did not like what he saw from team</p> <a href=\"https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers\">Continue reading...</a>",
       "published": "Fri, 11 Dec 2026 17:13:38 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "WSL roundup: Arsenal sweep into post-Slegers era with dominant win at Everton",
-      "summary": "<ul><li><p>Alessia Russo’s double fires Gunners to a 4-1 victory</p></li><li><p>Spurs up to joint-third after 1-0 win against Charlton</p></li></ul><p>Melissa Clarke-Reed got off to a solid start as interim head coach as she guided <strong>Arsenal</strong> to a mature 4-1 victory against <strong>Everton</strong>. Totte",
-      "published": "Fri, 11 Dec 2026 21:42:21 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -453,39 +453,6 @@
       "away_score": 0
     },
     {
-      "fixture_id": "espn:ger.2:401885029",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-12T12:00Z",
-      "home": "Hertha Berlin",
-      "away": "SV Darmstadt 98",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885026",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-12T12:00Z",
-      "home": "Holstein Kiel",
-      "away": "Hannover 96",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885023",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-12T12:00Z",
-      "home": "TSV Eintracht Braunschweig",
-      "away": "Karlsruher SC",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:ger.2:401885027",
       "league": "2. Bundesliga",
       "kickoff_utc": "2026-12-12T19:30Z",
@@ -777,17 +744,6 @@
       "kickoff_utc": "2026-12-12T15:00Z",
       "home": "Kilmarnock",
       "away": "Dundee",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:tur.1:401888221",
-      "league": "Turkish Süper Lig",
-      "kickoff_utc": "2026-12-12T10:30Z",
-      "home": "Erzurum BB",
-      "away": "Kasimpasa",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
