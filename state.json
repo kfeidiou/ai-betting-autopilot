@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-12T20:57:44.461778+00:00",
+    "last_refresh": "2026-12-12T22:11:07.555137+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 182.86,
+    "total_equity": 177.86,
     "available_cash": 167.86,
-    "active_stakes": 15.0,
-    "net_pnl": 82.86,
-    "settled_roi_pct": 67.5,
-    "goal_progress_pct": 36.6,
+    "active_stakes": 10.0,
+    "net_pnl": 77.86,
+    "settled_roi_pct": 58.2,
+    "goal_progress_pct": 35.6,
     "settled_wins": 5,
-    "settled_losses": 12,
+    "settled_losses": 13,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -210,9 +210,9 @@
       "stake": 5.0,
       "total_odds": 4.49,
       "potential_return": 22.45,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-11T09:47:09.848686+00:00",
       "rationale": "Core 3-fold accumulator targeting strong home favorites in top-tier European domestic leagues. VfB Stuttgart present robust home form against Union Berlin; Villarreal hold tactical superiority over Rayo Vallecano at home; Brest host bottom-tier Troyes aiming to solidify European qualification positioning. All fixtures are domestic league matches avoiding European midweek risk.",
       "legs": [
@@ -245,11 +245,17 @@
           "match": "Brest vs Troyes",
           "market": "Brest Win (1)",
           "odds": 1.6,
-          "live_status": "55'",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "0-1",
+          "result": "LOST"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-12T22:11:19.604181+00:00",
+        "root_cause": "Brest suffered a 0-1 domestic defeat at home to Troyes due to post-European midweek fatigue and squad rotation following their European fixture earlier in the week. Despite controlling possession, Brest exhibited lethargic final-third execution and was caught on a counter-attack, exposing the vulnerability of non-elite squads balancing European and domestic demands.",
+        "lesson_learned": "Avoid straight 1X2 domestic moneyline bets on mid-tier clubs returning from midweek European fixtures, as limited squad depth leads to sharp performance drops against defensive low blocks."
+      }
     },
     {
       "id": "SLIP-27",
@@ -1291,9 +1297,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-27",
       "created_at": "2026-12-12T17:08:22.366581+00:00"
+    },
+    {
+      "id": "RULE-24",
+      "title": "Post-European Domestic Favorite Shield",
+      "desc": "Do not select straight 1X2 home win (1) picks priced below 1.70 in domestic league matches occurring within 72 hours of a midweek European fixture for non-elite clubs lacking deep squad rotation; demand Draw No Bet (DNB) protection or avoid straight ML legs.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-26",
+      "created_at": "2026-12-12T22:11:19.604181+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-12T22:11:19.604181+00:00",
+      "trigger_slip": "SLIP-26",
+      "root_cause": "Brest suffered a 0-1 domestic defeat at home to Troyes due to post-European midweek fatigue and squad rotation following their European fixture earlier in the week. Despite controlling possession, Brest exhibited lethargic final-third execution and was caught on a counter-attack, exposing the vulnerability of non-elite squads balancing European and domestic demands.",
+      "lesson_learned": "Avoid straight 1X2 domestic moneyline bets on mid-tier clubs returning from midweek European fixtures, as limited squad depth leads to sharp performance drops against defensive low blocks.",
+      "rule_added": "RULE-24"
+    },
     {
       "timestamp": "2026-12-12T17:08:22.366581+00:00",
       "trigger_slip": "SLIP-27",
