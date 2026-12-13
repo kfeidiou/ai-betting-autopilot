@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-13T20:52:25.009256+00:00",
+    "last_refresh": "2026-12-13T21:58:42.332384+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -201,9 +201,9 @@
           "match": "Crystal Palace vs Manchester United",
           "market": "Manchester United Draw No Bet (2 DNB)",
           "odds": 1.95,
-          "live_status": "90'+6'",
+          "live_status": "FT",
           "score": "2-1",
-          "result": "PENDING"
+          "result": "WON"
         }
       ]
     },
@@ -240,9 +240,9 @@
           "match": "Ajax Amsterdam vs SC Cambuur",
           "market": "Ajax Amsterdam Win (1)",
           "odds": 1.45,
-          "live_status": "90'+4'",
+          "live_status": "FT",
           "score": "2-1",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:por.1:401885369",
@@ -251,8 +251,8 @@
           "match": "FC Porto vs Estrela",
           "market": "FC Porto Win (1)",
           "odds": 2.1,
-          "live_status": "21'",
-          "score": "0-0",
+          "live_status": "67'",
+          "score": "2-1",
           "result": "PENDING"
         }
       ]
