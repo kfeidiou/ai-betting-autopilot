@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-13T07:56:27.979344+00:00",
+    "last_refresh": "2026-12-13T09:44:50.572415+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 15,
+    "current_cycle": 16,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 177.86,
-    "available_cash": 167.86,
-    "active_stakes": 10.0,
+    "available_cash": 157.86,
+    "active_stakes": 20.0,
     "net_pnl": 77.86,
     "settled_roi_pct": 58.2,
     "goal_progress_pct": 35.6,
@@ -90,6 +90,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-30",
+      "code": "#S30-1312A",
+      "cycle": 16,
+      "eet_date": "2026-12-13",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.52,
+      "potential_return": 22.6,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-13T09:44:50.572415+00:00",
+      "rationale": "Core slip leveraging high-telemetry markets (Home Win 72.7%, Over 2.5 Goals 75.0%). Atlético Madrid and Atalanta boast dominant home records against mid/lower-tier opponents. Hoffenheim vs Bayern features two high-tempo offensive setups with a strong historical probability of clearing Over 2.5 Goals.",
+      "legs": [
+        {
+          "fixture_id": "espn:esp.1:401882776",
+          "league": "La Liga",
+          "kickoff": "2026-12-13T13:00Z",
+          "match": "Atlético Madrid vs Valencia",
+          "market": "Atlético Madrid Win (1)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ita.1:401875032",
+          "league": "Serie A",
+          "kickoff": "2026-12-14T17:30Z",
+          "match": "Atalanta vs Genoa",
+          "market": "Atalanta Win (1)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ger.1:401884707",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-13T16:30Z",
+          "match": "TSG Hoffenheim vs Bayern Munich",
+          "market": "Over 2.5 Goals",
+          "odds": 1.8,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-31",
+      "code": "#S31-1312B",
+      "cycle": 16,
+      "eet_date": "2026-12-13",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.23,
+      "potential_return": 41.15,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-13T09:44:50.572415+00:00",
+      "rationale": "Value slip targeting distinct fixtures with strong tactical backing. Juventus and Club Brugge present high-probability domestic home fixtures. Rennes vs Monaco features two attack-minded Ligue 1 teams, while Manchester United receives Draw No Bet shield protection on the road at Selhurst Park pursuant to Rule 04.",
+      "legs": [
+        {
+          "fixture_id": "espn:ita.1:401874783",
+          "league": "Serie A",
+          "kickoff": "2026-12-14T19:45Z",
+          "match": "Juventus vs Monza",
+          "market": "Juventus Win (1)",
+          "odds": 1.48,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:bel.1:401878918",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-13T15:00Z",
+          "match": "Club Brugge vs KVC Westerlo",
+          "market": "Club Brugge Win (1)",
+          "odds": 1.5,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:fra.1:401876369",
+          "league": "Ligue 1",
+          "kickoff": "2026-12-13T16:15Z",
+          "match": "Stade Rennais vs AS Monaco",
+          "market": "Over 2.5 Goals",
+          "odds": 1.9,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879207",
+          "league": "Premier League",
+          "kickoff": "2026-12-13T19:00Z",
+          "match": "Crystal Palace vs Manchester United",
+          "market": "Manchester United Draw No Bet (2 DNB)",
+          "odds": 1.95,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-28",
       "code": "#S28-1212A",

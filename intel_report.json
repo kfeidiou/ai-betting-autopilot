@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:57:38.696920+00:00",
+  "updated_at": "2026-12-13T09:44:50.572915+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,24 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
+      "summary": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
+      "published": "Sun, 13 Dec 2026 07:39:01 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Have Hayes' once-intimidating USA lost their aura?",
+      "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
+      "published": "Sun, 13 Dec 2026 08:42:42 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+      "summary": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
+      "published": "Sat, 12 Dec 2026 21:19:01 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
@@ -23,45 +41,57 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Lewis-Potter catches the eye in front of Tuchel",
-      "summary": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
-      "published": "Sat, 12 Dec 2026 19:54:58 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Chelsea ensure London remains royal blue",
-      "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
-      "published": "Sat, 12 Dec 2026 16:36:17 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Verbruggen on Man Utd radar - Sunday's gossip",
-      "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
-      "published": "Sat, 12 Dec 2026 20:33:13 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
       "summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
       "published": "Sat, 12 Dec 2026 18:51:30 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Ipswich drop into relegation zone as Newcastle ease to victory",
-      "summary": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
-      "published": "Sat, 12 Dec 2026 19:59:32 GMT"
+      "title": "Lewis-Potter catches the eye in front of Tuchel",
+      "summary": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+      "published": "Sat, 12 Dec 2026 19:54:58 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
-      "summary": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
-      "published": "Sat, 12 Dec 2026 19:59:25 GMT"
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Sun, 13 Dec 2026 07:10:23 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Why Krueger could be a nightmare for Van Veen at Worlds",
+      "summary": "Fred Krueger could prove to be a nightmare first-round opponent for second seed Gian van Veen when they meet at the World Darts Championship.",
+      "published": "Sun, 13 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event",
+      "summary": "English duo Alex Fitzpatrick and Lottie Woad finished their final seven holes in seven-under par to tie the foursomes record with an eight-under 64 and open up a three-shot lead at the Grant Thornton Invitational.",
+      "published": "Sat, 12 Dec 2026 23:14:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Papers: Arsenal put eight forwards on shortlist but not Vini Jr",
+      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+      "published": "Sat, 12 Dec 2026 22:10:00 GMT"
     },
     {
       "source": "SkySports | News",
       "title": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
       "summary": "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago.",
       "published": "Sat, 12 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Champions Cup: Munster hold on to win at Bristol as Sale stun Leinster in Dublin",
+      "summary": "Munster survived being reduced to 12 players en route to a remarkable 15-14 Champions Cup victory away to Bristol Bears at Ashton Gate.",
+      "published": "Sat, 12 Dec 2026 16:29:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hrgovic: Fury should retire for real after Joshua loss",
+      "summary": "Filip Hrgovic has urged Tyson Fury to 'retire' following his defeat to Anthony Joshua.",
+      "published": "Sun, 13 Dec 2026 07:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -76,40 +106,22 @@
       "published": "Sat, 12 Dec 2026 19:28:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Kilmarnock 3-1 Dundee",
-      "summary": "Watch the highlights from the Scottish Premiership match between Kilmarnock and Dundee.",
-      "published": "Sat, 12 Dec 2026 20:34:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Dundee United's home woes continue with defeat to St Mirren",
-      "summary": "Dundee United's poor home league form continued as they were comfortably beaten 2-0 by struggling St Mirren at Tannadice.",
-      "published": "Sat, 12 Dec 2026 19:43:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Dundee Utd 0-2 St Mirren",
-      "summary": "Watch highlights from the Scottish Premiership match between Dundee United and St Mirren.",
-      "published": "Sat, 12 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Darts Championship: Zonneveld in action with Wade vs Greaves to come LIVE!",
-      "summary": "",
-      "published": "Sat, 12 Dec 2026 18:40:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Falkirk 0-0 Aberdeen",
-      "summary": "Highlights from the Scottish Premiership match between Falkirk and Aberdeen.",
-      "published": "Sat, 12 Dec 2026 20:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Arsenal look to snap winless streak and another big game for Manchester United – matchday live",
+      "summary": "<p>⚽ Countdown to all Sunday’s live football action<br />⚽ <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a> | <a href=\"https://www.instagram.com/guardian_sport/?hl=en\">Fol",
+      "published": "Sun, 13 Dec 2026 09:26:57 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
-      "summary": "<p>Enzo Maresca spent the first Christmas after his “divorce” from Chelsea by inviting his former family to a pantomime with his Manchester City stepkids. It was a ludicrous production full of comedy, drama and bizarre use of technology to keep everyone on the edge of their seats to the end.</p><p>Keeping up with the j",
-      "published": "Sat, 12 Dec 2026 19:54:16 GMT"
+      "title": "Manchester City’s Enzo Maresca will accept long VAR delays if decisions are correct",
+      "summary": "<ul><li><p>VAR reviews added nine minutes to 3-3 Chelsea draw</p></li><li><p>Chelsea’s Alonso believes foul led to Colwill own goal</p></li></ul><p>Enzo Maresca has said he is happy to wait for video referee decisions, as long as they reach the correct outcome. <a href=\"https://www.theguardian.com/football/2026/dec/12/",
+      "published": "Sat, 12 Dec 2026 21:15:24 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
+      "summary": "<p>Just like the 5-0 drubbing by Crystal Palace 54 years ago, Sunday is a pivotal moment for the top flight’s bottom two clubs</p><p>It was 54 years ago next Wednesday that Manchester United went to Crystal Palace and hit what remains their postwar nadir. As it will be when they meet at Selhurst Park on Sunday, United ",
+      "published": "Sat, 12 Dec 2026 20:00:43 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,64 +131,30 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise",
+      "summary": "<p>Former Bosnia and Herzegovina international on how he led Hull’s remarkable revival from Championship strugglers to Premier League success story</p><p>Nestled among the baubles, lights and typical Christmas decorations, a familiar face has been planted halfway up the tree in the reception at Hull City’s no-frills tr",
+      "published": "Sun, 13 Dec 2026 08:00:03 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Newcastle’s lightning start piles pressure on O’Neil after Fernandez-Pardo double",
       "summary": "<p>It’s never a great sign when your own fans start singing, “You’re getting sacked in the morning”, and there’s an even greater sense of foreboding when they’re doing so in the seventh minute of the game.</p><p>Two years to the week since Gary O’Neil was <a href=\"https://www.theguardian.com/football/2024/dec/15/wolves",
       "published": "Sat, 12 Dec 2026 17:01:25 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "European football: López and Jesus star as Barcelona hit Malaga for six",
+      "title": "European football: López and Jesus star as Barcelona hit Málaga for six",
       "summary": "<ul><li><p>Dortmund’s Veerman sets up four in win over Augsburg</p></li><li><p>PSG win Paris derby 2-0 to extend Ligue 1 lead</p></li></ul><p>Fermín López and Gabriel Jesus struck twice each as <strong>Barcelona</strong> thrashed <strong>Málaga</strong> 6-0 to move 11 points clear at the top of La Liga. Raphinha and Ka",
-      "published": "Sat, 12 Dec 2026 20:11:47 GMT"
+      "published": "Sat, 12 Dec 2026 22:31:06 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
-      "summary": "<p></p><p>Rivalry? What rivalry? There had been a huge buildup to the meeting of the league leaders, Chelsea, the WSL old guard, and the new pretenders to the throne, third-placed London City Lionesses. It had been heavily marketed as the big new London rivalry; we were told that the capital isn’t big enough for the bo",
-      "published": "Sat, 12 Dec 2026 14:55:38 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Anthony and Lewis-Potter catch Fulham cold to fire Brentford dreams",
-      "summary": "<p>Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere. Keith Andrews’ team ended Saturday down the District line in a Champions League position. Early goals from Jaidon Anthony and Keane Lewis-Potter were t",
-      "published": "Sat, 12 Dec 2026 17:10:08 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
-      "summary": "<ul><li><p>Lionessess squad will fly out to games from single venue</p></li><li><p>Camp close to Rio de Janeiro identified as first preference</p></li></ul><p>England Women will follow the travel blueprint of Thomas Tuchel’s 2026 World Cup campaign by basing themselves at a single venue throughout the World Cup and fly",
-      "published": "Sat, 12 Dec 2026 16:23:43 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Championship roundup: Boro go top with win at Preston; Wolves held by Millwall",
-      "summary": "<ul><li><p>Preston 1-3 Middlesbrough; Wolves 1-1 Millwall</p></li><li><p>Stoke edge West Brom; West Ham earn welcome win</p></li></ul><p>Amario Cozier-Duberry inspired <strong>Middlesbrough</strong> to a 3-1 victory over <strong>Preston</strong> at Deepdale, putting Boro top of the Championship. Leo Castledine had put ",
-      "published": "Sat, 12 Dec 2026 18:43:44 GMT"
+      "title": "Vancouver Whitecaps to host MLS Cup againstNew England as relocation rumors swirl",
+      "summary": "<ul><li><p>Jack Harrison’s two assists lead Revs over Charlotte FC</p></li><li><p>Brian White scores twice for Vancouver v St Louis</p></li><li><p>Both clubs are seeking their first-ever MLS Cup title</p></li></ul><p>The Vancouver Whitecaps will host the New England Revolution in MLS Cup, after a pair of 2-0 wins from ",
+      "published": "Sun, 13 Dec 2026 04:20:08 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:usa.1:401938766",
-      "league": "MLS",
-      "kickoff_utc": "2026-12-12T23:30Z",
-      "home": "New England Revolution",
-      "away": "Charlotte FC",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:usa.1:401938810",
-      "league": "MLS",
-      "kickoff_utc": "2026-12-13T02:00Z",
-      "home": "Vancouver Whitecaps",
-      "away": "St. Louis CITY SC",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401878746",
       "league": "Premier League",
@@ -766,6 +744,94 @@
       "kickoff_utc": "2026-12-13T17:30Z",
       "home": "PAOK",
       "away": "Panathinaikos",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879205",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-14T20:00Z",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882772",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-14T20:00Z",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401882289",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-14T19:30Z",
+      "home": "Eldense",
+      "away": "FC Andorra",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875032",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-14T17:30Z",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401874783",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-14T19:45Z",
+      "home": "Juventus",
+      "away": "Monza",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885368",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-14T20:15Z",
+      "home": "Benfica",
+      "away": "Braga",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888228",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-14T17:00Z",
+      "home": "Gaziantep FK",
+      "away": "Besiktas",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:gre.1:401896711",
+      "league": "Greek Super League",
+      "kickoff_utc": "2026-12-14T17:00Z",
+      "home": "Kifisia",
+      "away": "OFI Crete",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
