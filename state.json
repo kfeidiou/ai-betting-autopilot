@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-13T13:10:38.370782+00:00",
+    "last_refresh": "2026-12-13T15:00:49.932413+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 177.86,
+    "total_equity": 172.86,
     "available_cash": 157.86,
-    "active_stakes": 20.0,
-    "net_pnl": 77.86,
-    "settled_roi_pct": 58.2,
-    "goal_progress_pct": 35.6,
+    "active_stakes": 15.0,
+    "net_pnl": 72.86,
+    "settled_roi_pct": 49.9,
+    "goal_progress_pct": 34.6,
     "settled_wins": 5,
-    "settled_losses": 13,
+    "settled_losses": 14,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -99,9 +99,9 @@
       "stake": 5.0,
       "total_odds": 4.52,
       "potential_return": 22.6,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-13T09:44:50.572415+00:00",
       "rationale": "Core slip leveraging high-telemetry markets (Home Win 72.7%, Over 2.5 Goals 75.0%). Atlético Madrid and Atalanta boast dominant home records against mid/lower-tier opponents. Hoffenheim vs Bayern features two high-tempo offensive setups with a strong historical probability of clearing Over 2.5 Goals.",
       "legs": [
@@ -112,9 +112,9 @@
           "match": "Atlético Madrid vs Valencia",
           "market": "Atlético Madrid Win (1)",
           "odds": 1.55,
-          "live_status": "9'",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-2",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:ita.1:401875032",
@@ -138,7 +138,13 @@
           "score": "NS",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-13T15:00:58.120501+00:00",
+        "root_cause": "Atlético Madrid conceded late to draw 2-2 with Valencia following a high-intensity midweek UEFA Champions League fixture, suffering from defensive fatigue and rotation-driven lapses. Selecting a straight 1X2 Home Win at 1.55 exposed the slip to unhedged draw variance on a team facing immediate post-European fixture hangover.",
+        "lesson_learned": "Low-odds domestic favorites returning from crucial midweek Champions League fixtures carry heightened draw risk regardless of domestic home record strength. Demanding Draw No Bet (DNB) protection or avoiding sub-1.60 ML picks on post-UCL weekend fixtures is essential to protect bankroll stability."
+      }
     },
     {
       "id": "SLIP-31",
@@ -273,8 +279,8 @@
           "match": "Arsenal vs AFC Bournemouth",
           "market": "Arsenal Win (1)",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-1",
           "result": "PENDING"
         },
         {
@@ -295,8 +301,8 @@
           "match": "Internazionale vs Torino",
           "market": "Internazionale Win (1)",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-2",
           "result": "PENDING"
         },
         {
@@ -1416,9 +1422,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-26",
       "created_at": "2026-12-12T22:11:19.604181+00:00"
+    },
+    {
+      "id": "RULE-25",
+      "title": "Post-UCL Domestic Home Favorite DNB Restriction",
+      "desc": "Do not select straight 1X2 home win (1) picks priced under 1.60 in top-5 domestic league matches occurring within 72 hours of a midweek UEFA Champions League fixture; require Draw No Bet (DNB) protection or avoid the match entirely to prevent post-European fatigue traps.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-30",
+      "created_at": "2026-12-13T15:00:58.120501+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-13T15:00:58.120501+00:00",
+      "trigger_slip": "SLIP-30",
+      "root_cause": "Atlético Madrid conceded late to draw 2-2 with Valencia following a high-intensity midweek UEFA Champions League fixture, suffering from defensive fatigue and rotation-driven lapses. Selecting a straight 1X2 Home Win at 1.55 exposed the slip to unhedged draw variance on a team facing immediate post-European fixture hangover.",
+      "lesson_learned": "Low-odds domestic favorites returning from crucial midweek Champions League fixtures carry heightened draw risk regardless of domestic home record strength. Demanding Draw No Bet (DNB) protection or avoiding sub-1.60 ML picks on post-UCL weekend fixtures is essential to protect bankroll stability.",
+      "rule_added": "RULE-25"
+    },
     {
       "timestamp": "2026-12-12T22:11:19.604181+00:00",
       "trigger_slip": "SLIP-26",
