@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-13T09:44:50.572415+00:00",
+    "last_refresh": "2026-12-13T11:14:41.557471+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -112,7 +112,7 @@
           "match": "Atlético Madrid vs Valencia",
           "market": "Atlético Madrid Win (1)",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -123,7 +123,7 @@
           "match": "Atalanta vs Genoa",
           "market": "Atalanta Win (1)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -134,7 +134,7 @@
           "match": "TSG Hoffenheim vs Bayern Munich",
           "market": "Over 2.5 Goals",
           "odds": 1.8,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -162,7 +162,7 @@
           "match": "Juventus vs Monza",
           "market": "Juventus Win (1)",
           "odds": 1.48,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -173,7 +173,7 @@
           "match": "Club Brugge vs KVC Westerlo",
           "market": "Club Brugge Win (1)",
           "odds": 1.5,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -184,7 +184,7 @@
           "match": "Stade Rennais vs AS Monaco",
           "market": "Over 2.5 Goals",
           "odds": 1.9,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -195,7 +195,7 @@
           "match": "Crystal Palace vs Manchester United",
           "market": "Manchester United Draw No Bet (2 DNB)",
           "odds": 1.95,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
