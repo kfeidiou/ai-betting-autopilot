@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-13T17:02:02.431460+00:00",
+    "last_refresh": "2026-12-13T19:02:24.175749+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -190,9 +190,9 @@
           "match": "Stade Rennais vs AS Monaco",
           "market": "Over 2.5 Goals",
           "odds": 1.9,
-          "live_status": "45'+2'",
-          "score": "1-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "4-2",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401879207",
@@ -201,8 +201,8 @@
           "match": "Crystal Palace vs Manchester United",
           "market": "Manchester United Draw No Bet (2 DNB)",
           "odds": 1.95,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "2'",
+          "score": "0-0",
           "result": "PENDING"
         }
       ]
