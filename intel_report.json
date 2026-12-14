@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:52:19.621380+00:00",
+  "updated_at": "2026-12-14T08:10:48.191139+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,39 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+      "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+      "published": "Sun, 13 Dec 2026 23:23:53 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Kane wins BBC Sports Personality of the Year 2026",
       "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
       "published": "Sun, 13 Dec 2026 19:42:44 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Brain team & the professor' - how Hull City are defying the odds",
+      "summary": "As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
+      "published": "Mon, 14 Dec 2026 06:41:16 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The English coaches set to battle the Lionesses in Brazil",
+      "summary": "When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.",
+      "published": "Mon, 14 Dec 2026 08:00:26 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+      "summary": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
+      "published": "Sun, 13 Dec 2026 23:19:04 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+      "summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
+      "published": "Sun, 13 Dec 2026 21:01:31 GMT"
     },
     {
       "source": "BBC Sport",
@@ -23,165 +53,75 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
-      "summary": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
-      "published": "Sun, 13 Dec 2026 19:35:00 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Chawinga voted BBC Women's Footballer of the Year",
-      "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
-      "published": "Sun, 13 Dec 2026 18:35:22 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "'Special moment' - Lincoln and Norwich unite for Clement",
-      "summary": "Norwich City interim boss Ryan Garry praises Lincoln City's \"outstanding\" treatment of the Canaries as they created a \"special moment\" to pay tribute to Philippe Clement.",
-      "published": "Sun, 13 Dec 2026 18:33:39 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Bayern want Spurs winger Moore - Monday's gossip",
-      "summary": "Bayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for sale and Liverpool rule out a potential January exit for Ryan Gravenberch.",
-      "published": "Sun, 13 Dec 2026 20:40:15 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Kane wins inaugural Men's Footballer of the Year award",
-      "summary": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
-      "published": "Sun, 13 Dec 2026 20:21:25 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Olsson scores four in 16 minutes as Liverpool beat Birmingham",
-      "summary": "Beata Olsson scores four goals in 16 remarkable first-half minutes as Liverpool blew Birmingham City away with a statement victory.",
-      "published": "Sun, 13 Dec 2026 19:59:55 GMT"
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Mon, 14 Dec 2026 07:03:40 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Euro latest: Lazio win Rome derby, Torino hold Inter, Bayern lose at Hoffenheim",
+      "title": "'Darts gave me a reason to go and chase the dream'",
+      "summary": "Age is just a number for Welshman Derek Coulson...",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Van Veen and Anderson breeze through with dominant wins at Ally Pally",
+      "summary": "Gian van Veen raced through to the second round of the World Darts Championship, as Gary Anderson also delivered a statement win at the Alexandra Palace.",
+      "published": "Sun, 13 Dec 2026 22:34:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Van Veen: Ally Pally changed my life and there's more to come",
+      "summary": "Travelling up the hill to Alexandra Palace ahead of his World Darts Championship opener a year ago, Gian van Veen says he was wracked with nerves. Fast forward 12 months, and the same journey gave the Dutchman his happiest feeling in 2026.&#160;",
+      "published": "Mon, 14 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Woad and Fitzpatrick shine in Grant Thornton Invitational win",
+      "summary": "England&#8217;s Lottie Woad and Alex Fitzpatrick shook off pressure during the back nine to win the PGA and LPGA Tour Grant Thornton Invitational.",
+      "published": "Sun, 13 Dec 2026 21:39:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Poch insists Man Utd are 'good enough' to stay up despite Palace defeat",
+      "summary": "Manchester United head coach Mauricio Pochettino insisted his squad are \"good enough\" to avoid relegation despite now being level on points with bottom-of-the-table Crystal Palace after their 2-1 defeat at Selhurst Park.",
+      "published": "Mon, 14 Dec 2026 06:34:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'Nobody puts ideas in my head' - Burnham met City ahead of PL open letter",
+      "summary": "",
+      "published": "Mon, 14 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Papers: Man Utd legend says players are in a relegation dogfight",
+      "summary": "The top stories and transfer rumours from Monday's newspapers...",
+      "published": "Sat, 12 Dec 2026 22:10:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Euro latest: Bayern beaten again as Real Madrid hit five",
       "summary": "",
       "published": "Sun, 13 Dec 2026 19:25:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Jackson scores hat-trick as Villa hit Coventry for six",
-      "summary": "Hat-trick hero Nicolas Jackson guided Aston Villa to a dominant 6-0 win at Coventry City to extend their unbeaten run to 11 games in the Premier League.",
-      "published": "Sun, 13 Dec 2026 18:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Kerjota scores twice as Hearts beat Motherwell ahead of big week",
-      "summary": "Sabah Kerjota notched a double as rampant Hearts set themselves up for a big week by defeating Motherwell 3-0 at Tynecastle to move within seven points of Scottish Premiership leaders Rangers.",
-      "published": "Sun, 13 Dec 2026 18:22:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "NFL Week 14 live scores",
-      "summary": "Follow the latest scores from around the NFL in Week 14 of the 2026 season.",
-      "published": "Sun, 13 Dec 2026 17:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Hearts 3-0 Motherwell",
-      "summary": "Watch highlights from the Scottish Premiership match between Hearts and Motherwell.",
-      "published": "Sun, 13 Dec 2026 19:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Game on? Mbeumo pulls a goal back for Man Utd at Palace LIVE!",
-      "summary": "",
-      "published": "Tue, 10 Nov 2026 12:34:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Joshua avoids broken jaw during win over Fury",
-      "summary": "Anthony Joshua did not suffer a broken jaw in his world title victory over Tyson Fury, Sky Sports News understands.",
-      "published": "Sun, 13 Dec 2026 16:13:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Bournemouth latest: Rose defends 'special' Adams over Arsenal penalties",
-      "summary": "",
-      "published": "Sun, 13 Dec 2026 17:12:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Follow live: Rashford finds Mbeumo as Man United pulls one back in relegation battle",
-      "summary": "null",
-      "published": "Sun, 13 Dec 2026 15:39:57 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Sources: Man City appeal against landmark guilty verdict to start on Monday",
-      "summary": "Manchester City's appeal against a verdict of serious financial misconduct is set to begin on Monday, sources have told ESPN.",
-      "published": "Sun, 13 Dec 2026 14:12:26 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Arteta after Bournemouth win: Arsenal players 'took ownership' for bad run",
-      "summary": "Mikel Arteta praised Arsenal's players for \"taking ownership\" after their poor run as Bournemouth were brushed aside 4-1 in an excellent second-half display at the Emirates Stadium.",
-      "published": "Sun, 13 Dec 2026 14:12:26 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Italy taste rare World Cup success, beat Spain to win U17 title",
-      "summary": "Italy got a rare bit of good news in World Cup play Sunday, beating Spain 3-1 in the final of the annual Under-17 tournament.",
-      "published": "Sun, 13 Dec 2026 14:12:26 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "USMNT's Pepi lauds 'one of the best goals' of career after PSV hat trick",
-      "summary": "United States striker Ricardo Pepi said he scored one of the best goals of his career after netting a hat trick in PSV Eindhoven's 4-1 win over Telstar on Sunday.",
-      "published": "Sun, 13 Dec 2026 14:12:26 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Bayern Munich lose again to sink to third in Bundesliga",
-      "summary": "Bayern Munich's struggles continued with a 3-1 defeat at Hoffenheim on Sunday to lose more ground in the Bundesliga title race.",
-      "published": "Sun, 13 Dec 2026 14:12:26 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Liverpool's Olsson makes WSL history with lightning fast four-goal salvo",
-      "summary": "Beata Olsson delivered the quickest four-goal salvo in Women's Super League history as Liverpool's 16-minute first-half spell blew away hosts Birmingham on their way to a 4-2 victory.",
-      "published": "Sun, 13 Dec 2026 14:12:26 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Washington Spirit name former USWNT U20 coach Vicky Jepson as head coach",
-      "summary": "The Washington Spirit has named Vicky Jepson as its new head coach.",
-      "published": "Sun, 13 Dec 2026 14:12:26 EST"
+      "source": "Football | The Guardian",
+      "title": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+      "summary": "<p>Senne Lammens set the tone when he collided with a post in the warm-up but Heaven’s injury led to the decisive goal</p><p>If there was a moment that summed up the predicament Mauricio Pochettino and Manchester United find themselves in, it came in the 54th minute at Selhurst Park. With his team <a href=\"https://www.",
+      "published": "Sun, 13 Dec 2026 23:05:05 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Crystal Palace v Manchester United: Premier League – live",
-      "summary": "<p>⚽ Updates on the 7.30pm (GMT) kick-off at Selhurst Park <br />⚽ <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a> | <a href=\"https://www.instagram.com/guardian_sport/?hl",
-      "published": "Sun, 13 Dec 2026 20:44:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Harry Kane named BBC Sports Personality of the Year 2026",
-      "summary": "<ul><li><p>England captain wins BBC award for first time </p></li><li><p>Sprinter Amy Hunt finishes as runner-up</p></li></ul><p>Harry Kane capped a remarkable 12 months by becoming the first male footballer to be named BBC Sports Personality of the Year since 2009 – and then was given a hug by three of his four childr",
-      "published": "Sun, 13 Dec 2026 19:33:39 GMT"
+      "title": "Arsenal can cruise to title in a league made dysfunctional by 17 years of the City supremacy | Barney Ronay",
+      "summary": "<p>While Mikel Arteta’s leaders do the right things again, ragged draw felt a bit like watching the big shootout at the end of a gruelling disaster movie</p><p><em>Speak to us, Master! Speak to us!</em></p><p><em>Go away!</em></p> <a href=\"https://www.theguardian.com/football/2026/dec/13/manchester-city-chelsea-arsenal",
+      "published": "Sun, 13 Dec 2026 21:30:07 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Jackson hat-trick and Alysson double help Aston Villa hit Coventry for six",
-      "summary": "<p>If Aston Villa supporters were seeking hard evidence that this iteration is moving in the right direction, then surely this demolition of Coventry was it. Nicolas Jackson, signed in a club-record deal in the summer, got a hat-trick and the substitute Alysson helped himself to a double after Johan Manzambi, another o",
+      "summary": "<p>If Aston Villa supporters were seeking concrete evidence that this iteration is moving in the right direction, then surely this demolition of Coventry was it. Nicolas Jackson, signed in a club-record deal in the summer, got a hat-trick and Alysson helped himself to a double after Johan Manzambi, another of those to ",
       "published": "Sun, 13 Dec 2026 18:47:04 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ødegaard doubles up as Arsenal end winless streak in style against Bournemouth",
-      "summary": "<p>Can it really be called a crisis when it ends with a 4-1 win to take Arsenal six points clear at the top of the Premier League? Not really, although what is true is there was a moment when this game appeared to be heading in a much more uncomfortable direction for Mikel Arteta.</p><p>The locals were restless for muc",
-      "published": "Sun, 13 Dec 2026 16:15:13 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Rangers beat 10-man Hibs in Scottish League Cup final to end three-year trophy drought",
-      "summary": "<p>It was a final Rangers dare not lose. Save a first-half period where panic set in, presumably over the consequences of such an outcome, that never looked likely. Hibernian ended the day as they started it, at the foot of Scotland’s top flight, with the added pain of failing to secure a League Cup. Rangers deservedly",
-      "published": "Sun, 13 Dec 2026 17:15:16 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -191,15 +131,27 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "WSL roundup: Manchester City falter again and Olsson hits four in 16 minutes for Liverpool",
-      "summary": "<ul><li><p>Champions City drop points in 2-2 draw at Crystal Palace</p></li><li><p>Olsson breaks WSL record with four goals in 16 minutes</p></li></ul><p><strong>Manchester City</strong> failed to win again in the Women’s Super League as they were held to a 2-2 draw by lowly <strong>Crystal Palace</strong>.</p><p>The d",
-      "published": "Sun, 13 Dec 2026 14:31:19 GMT"
+      "title": "Brighton rediscover goalscoring touch to sink Everton and soar back up to third",
+      "summary": "<p></p><p>Fabian Hürzeler was delighted with Brighton’s resilience after they won for the first time in five games with a 2-1 victory against Everton.</p><p>Goals in each half from Pascal Gross and Charalampos Kostoulas respectively proved enough, despite Tyler Dibling scoring his first goal for David Moyes’s side to g",
+      "published": "Sun, 13 Dec 2026 16:45:11 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Brighton rediscover goalscoring touch to sink Everton and soar back up to third",
-      "summary": "<p></p><p>Brighton moved up to third in the Premier League table after returning to winning ways with a 2-1 victory against Everton. The visitors finished strongly after they had found a way back through Tyler Dibling’s first goal for the club, but the Seagulls held on.</p><p>Neither side came into the fixture in parti",
-      "published": "Sun, 13 Dec 2026 16:45:11 GMT"
+      "title": "European football: Leaders Lazio win fiery Rome derby while Bayern Munich lose",
+      "summary": "<ul><li><p>Gattuso’s side five points clear after Inter held by Torino</p></li><li><p>Hoffenheim beat Bayern; Vinícius stars for Real Madrid</p></li></ul><p>Mattia Zaccagni’s second-half penalty earned <strong>Lazio</strong> a 2-1 ⁠home victory over <strong>Roma</strong> on Sunday, sending them six points clear at the ",
+      "published": "Sun, 13 Dec 2026 22:58:55 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Rangers beat 10-man Hibs in Scottish League Cup final to end three-year trophy drought",
+      "summary": "<p>It was a final Rangers dare not lose. Save a first-half period where panic set in, presumably over the consequences of such an outcome, that never looked likely. Hibernian ended the day as they started it, at the foot of Scotland’s top flight, with the added pain of failing to secure a League Cup. Rangers deservedly",
+      "published": "Sun, 13 Dec 2026 17:15:16 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "WSL roundup: Manchester City falter again and Olsson hits four in 16 minutes for Liverpool",
+      "summary": "<ul><li><p>Champions City drop points in 2-2 draw at Crystal Palace</p></li><li><p>Olsson breaks WSL record with four goals in 16 minutes</p></li></ul><p><strong>Manchester City</strong> failed to win again in the Women’s Super League as they were held to a 2-2 draw by lowly <strong>Crystal Palace</strong>.</p><p>The d",
+      "published": "Sun, 13 Dec 2026 14:31:19 GMT"
     }
   ],
   "verified_fixtures": [
