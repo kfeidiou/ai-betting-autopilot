@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-14T08:10:48.190644+00:00",
+    "last_refresh": "2026-12-14T10:51:10.283651+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -116,7 +116,7 @@
           "match": "Benfica vs Braga",
           "market": "Benfica Win (1)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -127,7 +127,7 @@
           "match": "Atalanta vs Genoa",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -138,7 +138,7 @@
           "match": "Hull City vs Tottenham Hotspur",
           "market": "Tottenham Hotspur Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -166,7 +166,7 @@
           "match": "Gaziantep FK vs Besiktas",
           "market": "Besiktas Draw No Bet (2 DNB)",
           "odds": 1.48,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -177,7 +177,7 @@
           "match": "Espanyol vs Celta Vigo",
           "market": "Espanyol Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -188,7 +188,7 @@
           "match": "Kifisia vs OFI Crete",
           "market": "OFI Crete Draw No Bet (2 DNB)",
           "odds": 1.72,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -199,7 +199,7 @@
           "match": "Eldense vs FC Andorra",
           "market": "Eldense Win (1)",
           "odds": 1.95,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
