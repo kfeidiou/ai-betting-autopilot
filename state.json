@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-14T16:34:54.850287+00:00",
+    "last_refresh": "2026-12-14T18:15:42.039534+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -127,8 +127,8 @@
           "match": "Atalanta vs Genoa",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "45'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -166,8 +166,8 @@
           "match": "Gaziantep FK vs Besiktas",
           "market": "Besiktas Draw No Bet (2 DNB)",
           "odds": 1.48,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "54'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -188,8 +188,8 @@
           "match": "Kifisia vs OFI Crete",
           "market": "OFI Crete Draw No Bet (2 DNB)",
           "odds": 1.72,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "55'",
+          "score": "2-0",
           "result": "PENDING"
         },
         {
