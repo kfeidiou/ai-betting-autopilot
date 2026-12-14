@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-14T20:16:40.190726+00:00",
+    "last_refresh": "2026-12-14T21:58:07.148828+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 184.17,
+    "total_equity": 174.17,
     "available_cash": 169.17,
-    "active_stakes": 15.0,
-    "net_pnl": 84.17,
-    "settled_roi_pct": 55.9,
-    "goal_progress_pct": 36.8,
+    "active_stakes": 5.0,
+    "net_pnl": 74.17,
+    "settled_roi_pct": 42.4,
+    "goal_progress_pct": 34.8,
     "settled_wins": 6,
-    "settled_losses": 15,
+    "settled_losses": 17,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -116,8 +116,8 @@
           "match": "Benfica vs Braga",
           "market": "Benfica Win (1)",
           "odds": 1.65,
-          "live_status": "1'",
-          "score": "0-0",
+          "live_status": "83'",
+          "score": "2-2",
           "result": "PENDING"
         },
         {
@@ -138,9 +138,9 @@
           "match": "Hull City vs Tottenham Hotspur",
           "market": "Tottenham Hotspur Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "16'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-0",
+          "result": "WON"
         }
       ]
     },
@@ -153,9 +153,9 @@
       "stake": 5.0,
       "total_odds": 8.34,
       "potential_return": 41.7,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-14T08:10:48.190644+00:00",
       "rationale": "Value slip targets a 4-fold multiplier (~8.33) utilizing strict risk-hedging via DNB shields. Besiktas away in Turkey, Espanyol at home in La Liga, and OFI Crete in Greece are all backed with Draw No Bet protection under RULE-04 to convert potential draw traps into push legs, paired with Eldense taking advantage of home pitch superiority in La Liga 2.",
       "legs": [
@@ -177,8 +177,8 @@
           "match": "Espanyol vs Celta Vigo",
           "market": "Espanyol Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "14'",
-          "score": "0-0",
+          "live_status": "90'+8'",
+          "score": "1-1",
           "result": "PENDING"
         },
         {
@@ -199,11 +199,17 @@
           "match": "Eldense vs FC Andorra",
           "market": "Eldense Win (1)",
           "odds": 1.95,
-          "live_status": "45'+1'",
-          "score": "1-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-2",
+          "result": "LOST"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-14T21:58:17.711407+00:00",
+        "root_cause": "Eldense lost 1-2 at home to FC Andorra in La Liga 2, exposing the slip to unhedged variance as the only leg without Draw No Bet protection while the other three DNB legs successfully avoided losses (1 Win, 2 Pushes). Second-tier leagues like La Liga 2 possess extreme competitive parity, making straight 1X2 home favorites near ~1.95 odds highly vulnerable to away transition attacks.",
+        "lesson_learned": "Never leave a single unhedged 1X2 straight win leg in a multi-leg value accumulator when betting on high-parity second-tier domestic leagues; lower-division fixtures require Draw No Bet (DNB) or Double Chance protection."
+      }
     },
     {
       "id": "SLIP-30",
@@ -270,9 +276,9 @@
       "stake": 5.0,
       "total_odds": 8.23,
       "potential_return": 41.15,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-13T09:44:50.572415+00:00",
       "rationale": "Value slip targeting distinct fixtures with strong tactical backing. Juventus and Club Brugge present high-probability domestic home fixtures. Rennes vs Monaco features two attack-minded Ligue 1 teams, while Manchester United receives Draw No Bet shield protection on the road at Selhurst Park pursuant to Rule 04.",
       "legs": [
@@ -283,9 +289,9 @@
           "match": "Juventus vs Monza",
           "market": "Juventus Win (1)",
           "odds": 1.48,
-          "live_status": "31'",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-2",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:bel.1:401878918",
@@ -320,7 +326,13 @@
           "score": "2-1",
           "result": "WON"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-14T22:00:25.041552+00:00",
+        "root_cause": "Juventus suffered a 1-2 home shock defeat to Monza after squad rotation and post-European fatigue caught them vulnerable on the counter-attack. Despite territorial dominance, wasteful finishing and early defensive lapses allowed Monza to snatch all three points.",
+        "lesson_learned": "Sub-1.50 domestic home favorites during congested December schedules carry severe structural trap risk when returning from European midweeks, confirming that straight 1X2 legs on high-density Serie A favorites fail to offer sufficient margin of safety."
+      }
     },
     {
       "id": "SLIP-28",
@@ -1559,9 +1571,31 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-29",
       "created_at": "2026-12-13T17:02:09.812374+00:00"
+    },
+    {
+      "id": "RULE-27",
+      "title": "Second-Tier Domestic League DNB Shield",
+      "desc": "Do not select straight 1X2 win (1 or 2) picks in second-tier European leagues (e.g., La Liga 2, Serie B, EFL Championship, Ligue 2) priced above 1.70; mandate Draw No Bet (DNB) or Double Chance protection to shield accumulators against high league parity and volatile upset rates.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-33",
+      "created_at": "2026-12-14T21:58:17.711407+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-14T22:00:25.041552+00:00",
+      "trigger_slip": "SLIP-31",
+      "root_cause": "Juventus suffered a 1-2 home shock defeat to Monza after squad rotation and post-European fatigue caught them vulnerable on the counter-attack. Despite territorial dominance, wasteful finishing and early defensive lapses allowed Monza to snatch all three points.",
+      "lesson_learned": "Sub-1.50 domestic home favorites during congested December schedules carry severe structural trap risk when returning from European midweeks, confirming that straight 1X2 legs on high-density Serie A favorites fail to offer sufficient margin of safety.",
+      "rule_added": null
+    },
+    {
+      "timestamp": "2026-12-14T21:58:17.711407+00:00",
+      "trigger_slip": "SLIP-33",
+      "root_cause": "Eldense lost 1-2 at home to FC Andorra in La Liga 2, exposing the slip to unhedged variance as the only leg without Draw No Bet protection while the other three DNB legs successfully avoided losses (1 Win, 2 Pushes). Second-tier leagues like La Liga 2 possess extreme competitive parity, making straight 1X2 home favorites near ~1.95 odds highly vulnerable to away transition attacks.",
+      "lesson_learned": "Never leave a single unhedged 1X2 straight win leg in a multi-leg value accumulator when betting on high-parity second-tier domestic leagues; lower-division fixtures require Draw No Bet (DNB) or Double Chance protection.",
+      "rule_added": "RULE-27"
+    },
     {
       "timestamp": "2026-12-13T17:02:09.812374+00:00",
       "trigger_slip": "SLIP-29",
