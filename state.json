@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-14T21:58:07.148828+00:00",
+    "last_refresh": "2026-12-14T23:22:51.467962+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,13 +13,13 @@
     }
   },
   "metrics": {
-    "total_equity": 174.17,
-    "available_cash": 169.17,
-    "active_stakes": 5.0,
-    "net_pnl": 74.17,
-    "settled_roi_pct": 42.4,
-    "goal_progress_pct": 34.8,
-    "settled_wins": 6,
+    "total_equity": 192.56,
+    "available_cash": 192.56,
+    "active_stakes": 0,
+    "net_pnl": 92.56,
+    "settled_roi_pct": 55.9,
+    "goal_progress_pct": 38.5,
+    "settled_wins": 7,
     "settled_losses": 17,
     "sprint_challenge": {
       "target_wins": 3,
@@ -91,6 +91,10 @@
     {
       "cycle": "C15-SLIP-28",
       "equity": 179.17
+    },
+    {
+      "cycle": "C17-SLIP-32",
+      "equity": 192.56
     }
   ],
   "slips": [
@@ -102,10 +106,10 @@
       "type": "3-Fold Core",
       "stake": 5.0,
       "total_odds": 4.68,
-      "potential_return": 23.4,
-      "status": "LIVE",
+      "potential_return": 23.39,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 18.39,
       "created_at": "2026-12-14T08:10:48.190644+00:00",
       "rationale": "Core slip combines three high-probability outcomes adhering to governance shields. Benfica at home provides solid 1X2 market value, Atalanta vs Genoa leverages our high-hit-rate Over 2.5 goals market while bypassing RULE-26 Serie A 1X2 post-UCL restrictions, and Tottenham Hotspur on the road is protected by RULE-04 Draw No Bet shield against Premier League away variance.",
       "legs": [
@@ -116,9 +120,9 @@
           "match": "Benfica vs Braga",
           "market": "Benfica Win (1)",
           "odds": 1.65,
-          "live_status": "83'",
-          "score": "2-2",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-2",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:ita.1:401875032",
