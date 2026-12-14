@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:37:45.350421+00:00",
+  "updated_at": "2026-12-14T16:34:51.669888+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,21 +11,27 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-      "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
-      "published": "Sun, 13 Dec 2026 23:23:53 GMT"
+      "title": "How Man Utd defence has got worse - and a dilemma for January",
+      "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
+      "published": "Mon, 14 Dec 2026 13:07:01 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Man City appeal against financial breaches verdict under way",
+      "title": "Man City lawyer Pannick 'confident' as appeal begins",
       "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-      "published": "Mon, 14 Dec 2026 08:44:40 GMT"
+      "published": "Mon, 14 Dec 2026 12:46:18 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Kane wins BBC Sports Personality of the Year 2026",
-      "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
-      "published": "Sun, 13 Dec 2026 19:42:44 GMT"
+      "title": "Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
+      "summary": "Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.",
+      "published": "Mon, 14 Dec 2026 13:07:47 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Rangers lose £14.7m despite profit on player sales",
+      "summary": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
+      "published": "Mon, 14 Dec 2026 13:55:11 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,27 +41,57 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Kane wins BBC Sports Personality of the Year 2026",
+      "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
+      "published": "Sun, 13 Dec 2026 19:42:44 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "The English coaches set to battle the Lionesses in Brazil",
       "summary": "When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.",
       "published": "Mon, 14 Dec 2026 08:00:26 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
-      "summary": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
-      "published": "Sun, 13 Dec 2026 23:19:04 GMT"
+      "title": "Rangers and Hibs face sanctions over use of flares",
+      "summary": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
+      "published": "Mon, 14 Dec 2026 15:02:39 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-      "summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-      "published": "Sun, 13 Dec 2026 21:01:31 GMT"
+      "source": "SkySports | News",
+      "title": "Who could replace Vasseur at Ferrari?",
+      "summary": "Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur's exit from Formula 1's most-scrutinised job was confirmed.",
+      "published": "Mon, 14 Dec 2026 15:53:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Title feels like a formality for Arsenal side yet to hit top gear",
-      "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
-      "published": "Sun, 13 Dec 2026 18:24:49 GMT"
+      "source": "SkySports | News",
+      "title": "'I’m always confident' - Lord Pannick KC leads Man City appeal",
+      "summary": "",
+      "published": "Mon, 14 Dec 2026 14:27:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Carabao Cup talking points: Man City must be aware of Bradford cupset",
+      "summary": "",
+      "published": "Mon, 14 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "All 108 EFL matches over festive period on Sky",
+      "summary": "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
+      "published": "Mon, 14 Dec 2026 14:11:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Martin on Leicester's young stars",
+      "summary": "\"I'm still a reasonably young coach, I think, at 40!\"",
+      "published": "Mon, 14 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Gary Neville: Man City players must be affected by guilty verdict",
+      "summary": "<em>Sky Sports'</em> Gary Neville insists Man City players will have been impacted by the current uncertainty surrounding the club.",
+      "published": "Mon, 14 Dec 2026 15:05:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -70,88 +106,52 @@
       "published": "Mon, 14 Dec 2026 11:45:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Ref Watch: Should Colwill's OG vs Man City have been disallowed?",
-      "summary": "",
-      "published": "Mon, 14 Dec 2026 12:16:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Merson: Keeping Man Utd up isn't hard - I could do it for free!",
-      "summary": "Sky Sports' Paul Merson believes keeping Manchester United in the Premier League is not difficult and that he could guide them to safety.",
-      "published": "Mon, 14 Dec 2026 12:15:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Vasseur resigns as Ferrari team principal",
-      "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\".",
-      "published": "Mon, 14 Dec 2026 09:21:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "England add Carse to Test squad in South Africa",
-      "summary": "England have added Brydon Carse to their Test squad in South Africa following the injury to fellow fast bowler Josh Tongue.",
-      "published": "Mon, 14 Dec 2026 09:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Ferrari power struggle? Hamilton and Leclerc's most HEATED clashes this season",
-      "summary": "Watch the most heated clashes between Ferrari team-mates Lewis Hamilton and Charles Leclerc this season.",
-      "published": "Mon, 02 Nov 2026 16:39:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Worse under Poch? Man Utd's stats are declining as problems ramp up",
-      "summary": "New manager bounce? Man Utd have slumped to joint-bottom of the Premier League and have regressed in key stats at both ends of the pitch since Mauricio Pochettino's arrival.",
-      "published": "Mon, 14 Dec 2026 09:46:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "WSL talking points: Olsson makes history and Earps watches thrashing from bench",
+      "summary": "<p>Liverpool’s Swede became the first player to score four in one half, while London City endured a derby to forget</p><p>Beata Olsson became the first player to score four goals in a single half of a WSL game as she led Liverpool to a 4-2 win over Birmingham City. The forward struck four times in 16 minutes before bei",
+      "published": "Mon, 14 Dec 2026 13:11:37 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "<p>Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour?</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-gol",
-      "published": "Mon, 14 Dec 2026 08:00:28 GMT"
+      "title": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
+      "summary": "<p>Incidents in the Man City v Chelsea match suggest TV viewers are being prioritised over fans watching the game live</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aENz7Gtjz6",
+      "published": "Mon, 14 Dec 2026 15:34:20 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Harry Kane reveals twin 2027 targets to improve on memorable personal year",
-      "summary": "<ul><li><p>Spoty and Ballon d’Or winner wants team trophies</p></li><li><p>Champions League and Nations League on his wish list</p></li></ul><p>Harry Kane says <a href=\"https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty\">winning the BBC Sports Personality of the",
-      "published": "Mon, 14 Dec 2026 12:00:51 GMT"
+      "title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+      "summary": "<p>Fans have no faith in club hierarchy to get it right in transfer window even as  spectre of relegation looms large</p><p>The Manchester United School for Delinquents had arrived for their trip to London on Sunday and the head count off the bus was going well. Mainoo? Here. Rashford? Here. And then it was not. Cunha?",
+      "published": "Mon, 14 Dec 2026 16:05:44 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
-      "summary": "<p>The former Celtic star answers your questions about his big move to London, why he should have chosen Anfield and his relationship with George Graham</p><p><strong>You’ve spoken about Danny McGrain being almost a father figure to you </strong><strong>coming through at Celtic. </strong><strong>Is there a story about ",
-      "published": "Mon, 14 Dec 2026 08:00:27 GMT"
+      "title": "Football Daily | Newcastle ensure all Ipswich hope evaporates in short order",
+      "summary": "<p><a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\"><strong>Sign up now! Sign up now! Sign up now? Sign up now!</strong></a></p><p>While bitter rivals Norwich City have been busy pulling off the unprecedented feat of following five straight league defeats with five straight wins and f",
+      "published": "Mon, 14 Dec 2026 15:48:32 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "The Hotspot | Power to the people: how Udinese’s stadium became a renewable energy community hub",
-      "summary": "<p>The Serie A club transforms power generated by solar panels on the roof into proceeds for essential local causes</p><p>There wasn’t a cloud in the Udine sky. Sunlight glinted off the snow-capped peaks of the Julian Alps lining the horizon as fans of ​​<em>Le Zebrette</em> (The Little Zebras) gathered at Bluenergy St",
-      "published": "Mon, 14 Dec 2026 10:40:58 GMT"
+      "title": "Mikey Moore comes of age as Köln rediscover their taste for a Bundesliga party",
+      "summary": "<p>Season of inconsistency gave way to a night of brilliance for the Spurs loanee whose partnership with Saïd El Mala inspired an emphatic victory over Leipzig</p><p>“The lads should celebrate today. And everyone else in the city today, please have a lot of fun too. Tear up the pubs. Have a blast.” Superfluous words, r",
+      "published": "Mon, 14 Dec 2026 13:42:18 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
-      "summary": "<p>Senne Lammens set the tone when he collided with a post in the warm-up but Heaven’s injury led to the decisive goal</p><p>If there was a moment that summed up the predicament Mauricio Pochettino and Manchester United find themselves in, it came in the 54th minute at Selhurst Park. With his team <a href=\"https://www.",
-      "published": "Sun, 13 Dec 2026 23:05:05 GMT"
+      "title": "Manchester City lawyer David Pannick confident of winning appeal as hearing begins",
+      "summary": "<ul><li><p>Appeal hearing starts, verdict expected next month</p></li><li><p>Maresca not ‘wasting energy’ worrying about outcome</p></li></ul><p>Manchester City’s leading lawyer, David Pannick, said he was confident the club would win their appeal against the verdict that they breached Premier League financial rules as",
+      "published": "Mon, 14 Dec 2026 13:11:53 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
-      "summary": "<p>American viewers will have to pay to watch the men’s and women’s tournaments until at least 2034. Fifa no longer seems to care about the growth of the game</p><p>The 2026 World Cup final drew more than 66 million viewers in the United States, between the English- and Spanish-language broadcasts. That’s because it ai",
-      "published": "Mon, 14 Dec 2026 12:17:33 GMT"
+      "title": "PSG ease to victory against Paris FC in a derby that does not yet really matter",
+      "summary": "<p>Ligue 1 needs this rivalry to blossom but, as things stand, Luis Enrique can win it without picking his star players</p><p>By <a href=\"https://www.getfootballnewsfrance.com/\">Get French Football News</a></p><p>Paris Saint-Germain were <a href=\"https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-",
+      "published": "Mon, 14 Dec 2026 13:39:50 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Jackson hat-trick and Alysson double help Aston Villa hit Coventry for six",
-      "summary": "<p>If Aston Villa supporters were seeking concrete evidence that this iteration is moving in the right direction, then surely this demolition of Coventry was it. Nicolas Jackson, signed in a club-record deal in the summer, got a hat-trick and Alysson helped himself to a double after Johan Manzambi, another of those to ",
-      "published": "Sun, 13 Dec 2026 18:47:04 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "O’Nien earns point for Sunderland against Nottingham Forest after Delap delivers",
-      "summary": "<p>As full time approached, a flock of seagulls circled over the pitch. They were preparing to fight for the scraps of food dropped by the departing crowd and their presence felt strangely symbolic; in order to remain part of the Premier League, both these teams will need to demonstrate similar resilience between now a",
-      "published": "Sun, 13 Dec 2026 16:18:43 GMT"
+      "title": "Lazio survive Rome derby of rage to suggest they can do a Leicester",
+      "summary": "<p>There was beauty, ugliness and a ‘criminal act against football’ but victory went to the last undefeated side in Europe’s top five leagues</p><p>A decade has passed since Leicester City’s run to a Premier League title, and <a href=\"https://www.theguardian.com/football/2016/may/03/leicester-city-title-inside-story-pr",
+      "published": "Mon, 14 Dec 2026 12:31:06 GMT"
     }
   ],
   "verified_fixtures": [
