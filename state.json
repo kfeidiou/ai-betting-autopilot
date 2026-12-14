@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-14T18:15:42.039534+00:00",
+    "last_refresh": "2026-12-14T20:16:40.190726+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -116,8 +116,8 @@
           "match": "Benfica vs Braga",
           "market": "Benfica Win (1)",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "1'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -127,9 +127,9 @@
           "match": "Atalanta vs Genoa",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "45'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401879205",
@@ -138,8 +138,8 @@
           "match": "Hull City vs Tottenham Hotspur",
           "market": "Tottenham Hotspur Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "16'",
+          "score": "1-0",
           "result": "PENDING"
         }
       ]
@@ -166,9 +166,9 @@
           "match": "Gaziantep FK vs Besiktas",
           "market": "Besiktas Draw No Bet (2 DNB)",
           "odds": 1.48,
-          "live_status": "54'",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-3",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:esp.1:401882772",
@@ -177,8 +177,8 @@
           "match": "Espanyol vs Celta Vigo",
           "market": "Espanyol Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "14'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -188,9 +188,9 @@
           "match": "Kifisia vs OFI Crete",
           "market": "OFI Crete Draw No Bet (2 DNB)",
           "odds": 1.72,
-          "live_status": "55'",
-          "score": "2-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-2",
+          "result": "PUSH"
         },
         {
           "fixture_id": "espn:esp.2:401882289",
@@ -199,8 +199,8 @@
           "match": "Eldense vs FC Andorra",
           "market": "Eldense Win (1)",
           "odds": 1.95,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "45'+1'",
+          "score": "1-1",
           "result": "PENDING"
         }
       ]
@@ -283,8 +283,8 @@
           "match": "Juventus vs Monza",
           "market": "Juventus Win (1)",
           "odds": 1.48,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "31'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {

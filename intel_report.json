@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:34:51.669888+00:00",
+  "updated_at": "2026-12-14T20:16:36.932414+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -35,6 +35,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Charity renews calls for temporary concussion subs",
+      "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+      "published": "Mon, 14 Dec 2026 18:33:28 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "'Brain team & the professor' - how Hull City are defying the odds",
       "summary": "As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
       "published": "Mon, 14 Dec 2026 06:41:16 GMT"
@@ -52,10 +58,16 @@
       "published": "Mon, 14 Dec 2026 08:00:26 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Rangers and Hibs face sanctions over use of flares",
-      "summary": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
-      "published": "Mon, 14 Dec 2026 15:02:39 GMT"
+      "source": "SkySports | News",
+      "title": "Palace latest: Eagles open to ending Guessand’s loan from Villa",
+      "summary": "",
+      "published": "Mon, 14 Dec 2026 19:10:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Cross takes on Coulson",
+      "summary": "",
+      "published": "Mon, 14 Dec 2026 18:30:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -94,28 +106,10 @@
       "published": "Mon, 14 Dec 2026 15:05:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Lions star Clark apologises for punching Titans lineman Latham",
-      "summary": "Detroit Lions safety Chuck Clark has apologised after he was ejected for punching Tennessee Titans offensive lineman JC Latham and was held back by teammates when he tried to charge back onto the field.",
-      "published": "Mon, 14 Dec 2026 11:08:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "England pick seamer with shades of Bumrah in ODI squad",
-      "summary": "Uncapped Middlesex seamer Naavya Sharma has been named in an 18-man England squad for the three-match ODI series in South Africa in January.",
-      "published": "Mon, 14 Dec 2026 11:45:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
-      "title": "WSL talking points: Olsson makes history and Earps watches thrashing from bench",
-      "summary": "<p>Liverpool’s Swede became the first player to score four in one half, while London City endured a derby to forget</p><p>Beata Olsson became the first player to score four goals in a single half of a WSL game as she led Liverpool to a 4-2 win over Birmingham City. The forward struck four times in 16 minutes before bei",
-      "published": "Mon, 14 Dec 2026 13:11:37 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
-      "summary": "<p>Incidents in the Man City v Chelsea match suggest TV viewers are being prioritised over fans watching the game live</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aENz7Gtjz6",
-      "published": "Mon, 14 Dec 2026 15:34:20 GMT"
+      "title": "Hull City v Tottenham: Premier League – live",
+      "summary": "<p>⚽️ Premier League updates from the 8pm GMT kick-off<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/2026/dec/14/football-daily-email-ipswich-newcastle\">Read today’s Football Daily</a> | <a href=\"mailto:daniel.harris.casual@theguardian.com\">E",
+      "published": "Mon, 14 Dec 2026 19:57:57 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,9 +119,27 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Football Daily | Newcastle ensure all Ipswich hope evaporates in short order",
-      "summary": "<p><a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\"><strong>Sign up now! Sign up now! Sign up now? Sign up now!</strong></a></p><p>While bitter rivals Norwich City have been busy pulling off the unprecedented feat of following five straight league defeats with five straight wins and f",
-      "published": "Mon, 14 Dec 2026 15:48:32 GMT"
+      "title": "Only two Fifa council members took chance to read World Cup sell-off documents",
+      "summary": "<ul><li><p>Viewing possible only in Zurich and with signing of NDA</p></li><li><p>Hewitt and Montagliani the two from 35 eligible members</p></li></ul><p>Only two of 35 eligible Fifa council members read the confidential <a href=\"https://www.theguardian.com/football/2026/aug/01/fifa-scraps-plan-to-sell-off-stakes-in-wo",
+      "published": "Mon, 14 Dec 2026 19:00:01 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
+      "summary": "<p>Club’s once-distinctive identity is unravelling and the man who made them Spain’s great footballing disruptors is struggling to recognise his own team</p><p>“That’s football, <em>papá.</em>” One day, the line José Bordalás kept repeating to his players in training slipped out in public and suddenly it was everywhere",
+      "published": "Mon, 14 Dec 2026 17:09:41 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
+      "summary": "<p>Incidents in the Man City v Chelsea match suggest TV viewers are being prioritised over fans watching the game live</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aENz7Gtjz6",
+      "published": "Mon, 14 Dec 2026 15:34:20 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "WSL talking points: Olsson makes history and Earps watches thrashing from bench",
+      "summary": "<p>Liverpool’s Swede became the first player to score four in one half, while London City endured a derby to forget</p><p>Beata Olsson became the first player to score four goals in a single half of a WSL game as she led Liverpool to a 4-2 win over Birmingham City. The forward struck four times in 16 minutes before bei",
+      "published": "Mon, 14 Dec 2026 13:11:37 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,111 +149,10 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester City lawyer David Pannick confident of winning appeal as hearing begins",
-      "summary": "<ul><li><p>Appeal hearing starts, verdict expected next month</p></li><li><p>Maresca not ‘wasting energy’ worrying about outcome</p></li></ul><p>Manchester City’s leading lawyer, David Pannick, said he was confident the club would win their appeal against the verdict that they breached Premier League financial rules as",
-      "published": "Mon, 14 Dec 2026 13:11:53 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "PSG ease to victory against Paris FC in a derby that does not yet really matter",
-      "summary": "<p>Ligue 1 needs this rivalry to blossom but, as things stand, Luis Enrique can win it without picking his star players</p><p>By <a href=\"https://www.getfootballnewsfrance.com/\">Get French Football News</a></p><p>Paris Saint-Germain were <a href=\"https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-",
-      "published": "Mon, 14 Dec 2026 13:39:50 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Lazio survive Rome derby of rage to suggest they can do a Leicester",
       "summary": "<p>There was beauty, ugliness and a ‘criminal act against football’ but victory went to the last undefeated side in Europe’s top five leagues</p><p>A decade has passed since Leicester City’s run to a Premier League title, and <a href=\"https://www.theguardian.com/football/2016/may/03/leicester-city-title-inside-story-pr",
       "published": "Mon, 14 Dec 2026 12:31:06 GMT"
     }
   ],
-  "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401879205",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-14T20:00Z",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.1:401882772",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-14T20:00Z",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401882289",
-      "league": "La Liga 2",
-      "kickoff_utc": "2026-12-14T19:30Z",
-      "home": "Eldense",
-      "away": "FC Andorra",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.1:401875032",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-14T17:30Z",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.1:401874783",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-14T19:45Z",
-      "home": "Juventus",
-      "away": "Monza",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:por.1:401885368",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-14T20:15Z",
-      "home": "Benfica",
-      "away": "Braga",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:tur.1:401888228",
-      "league": "Turkish Süper Lig",
-      "kickoff_utc": "2026-12-14T17:00Z",
-      "home": "Gaziantep FK",
-      "away": "Besiktas",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:gre.1:401896711",
-      "league": "Greek Super League",
-      "kickoff_utc": "2026-12-14T17:00Z",
-      "home": "Kifisia",
-      "away": "OFI Crete",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    }
-  ]
+  "verified_fixtures": []
 }
