@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:03:18.668404+00:00",
+  "updated_at": "2026-12-15T23:11:48.134558+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,24 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+      "published": "Tue, 15 Dec 2026 12:55:52 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "published": "Tue, 15 Dec 2026 22:00:03 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Prince William criticises football finance regulations",
+      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
+      "published": "Tue, 15 Dec 2026 20:35:36 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
@@ -23,27 +41,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Prince William criticises football finance regulations",
-      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
-      "published": "Tue, 15 Dec 2026 20:35:36 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-      "published": "Tue, 15 Dec 2026 12:55:52 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "What now as Dundee search for eighth manager in eight years?",
       "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
       "published": "Tue, 15 Dec 2026 17:39:54 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
-      "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
-      "published": "Mon, 14 Dec 2026 23:10:23 GMT"
+      "title": "The weird and wonderful phenomenon of 'positionless' players",
+      "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
+      "published": "Tue, 15 Dec 2026 07:03:21 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,10 +58,28 @@
       "published": "Tue, 15 Dec 2026 10:46:04 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "The weird and wonderful phenomenon of 'positionless' players",
-      "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
-      "published": "Tue, 15 Dec 2026 07:03:21 GMT"
+      "source": "SkySports | News",
+      "title": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
+      "summary": "",
+      "published": "Mon, 14 Dec 2026 10:05:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Man City hammer 10-man Bradford to reach Carabao Cup semis",
+      "summary": "Manchester City cruised into the semi-finals of the Carabao Cup as they hammered 10-man Bradford City 5-0.",
+      "published": "Tue, 15 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Chelsea latest: Blues unlikely to sign midfielder in January",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 21:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -82,46 +106,16 @@
       "published": "Tue, 15 Dec 2026 19:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Lewis fires in Man City second vs 10-man Bradford LIVE!",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 18:32:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Lawrence on 'tight timeline' to clear NFL concussion protocol",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 17:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Gassiev to push for shot at AJ's title: 'I can knock any guy out!'",
-      "summary": "Murat Gassiev will push for a mandatory shot at new WBA &#8216;super&#8217; champion Anthony Joshua.",
-      "published": "Tue, 15 Dec 2026 17:56:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
+      "summary": "<p>As a third-tier club facing the modern day kings of the Carabao Cup, some old football truisms felt relevant to Bradford’s task: keep it tight, nothing silly early on, get through the opening 20 minutes unscathed. Yet Bradford’s quarter-final visit to Manchester City was over almost before it started, as they found ",
+      "published": "Tue, 15 Dec 2026 22:00:26 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester City v Bradford City: Carabao Cup quarter-final – live",
-      "summary": "<p>⚽ Carabao Cup updates from 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict\">City’s lawyer ‘confident’ of winning appeal</a></p><p><strong",
-      "published": "Tue, 15 Dec 2026 20:51:13 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
-      "summary": "<p>Risky high lines are proving costly – and Ipswich give themselves more mountains to climb than anyone else</p><p>You cannot afford to arrive late to a Premier League game. There were nine goals in the opening 15 minutes of matches in the most recent round of fixtures, the highest number of 2026-27.</p><p>This season",
-      "published": "Tue, 15 Dec 2026 15:15:27 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
-      "summary": "<p>The Premier League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes</p><p>Judging by Bastian Dankert’s grin, you’d think Christmas had come early. He has enjoyed an extraordinary year as a video assistant referee: in May, he worked on the 2026 Champions League final;",
-      "published": "Tue, 15 Dec 2026 15:18:51 GMT"
+      "title": "Diallo asks for Fifa electoral commission chair to step down over neutrality worries",
+      "summary": "<ul><li><p>Bruno Chiomento is longstanding associate of Infantino</p></li><li><p>Diallo letter calls for steps to guarantee fair election</p></li></ul><p>The Fifa presidential candidate Philippe Diallo has asked for the chair of the governing body’s ­electoral commission, Bruno Chiomento, to step down due to concerns a",
+      "published": "Tue, 15 Dec 2026 20:52:32 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,27 +125,33 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
+      "summary": "<ul><li><p>Prince of Wales ‘frustrated’ by impact on Aston Villa</p></li><li><p>Sale of Jacob Ramsey to Newcastle was ‘bitter pill’</p></li></ul><p>The Prince of Wales has said Premier League financial rules are “not fit for purpose” and admitted to feeling “frustrated” by Aston Villa’s restrictions in the transfer mar",
+      "published": "Tue, 15 Dec 2026 22:37:01 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
       "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitiké is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January",
       "published": "Tue, 15 Dec 2026 15:03:39 GMT"
     },
     {
       "source": "Football | The Guardian",
+      "title": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
+      "summary": "<p>The Premier League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes</p><p>Judging by Bastian Dankert’s grin, you would think Christmas had come early. He has enjoyed an extraordinary year as a video assistant referee: in May, he worked on the Champions League final; ",
+      "published": "Tue, 15 Dec 2026 15:18:51 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
+      "summary": "<p>Risky high lines are proving costly – and Ipswich give themselves more mountains to climb than anyone else</p><p>You cannot afford to arrive late to a Premier League game. There were nine goals in the opening 15 minutes of matches in the most recent round of fixtures, the highest number of 2026-27.</p><p>This season",
+      "published": "Tue, 15 Dec 2026 15:15:27 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
       "summary": "<p><a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\"><strong>Sign up now! Sign up now! Sign up now? Sign up now!</strong></a></p><p>A competition so high-profile and prestigious that the majority of English football fans aren’t aware its final is being played on Wednesday, the Fifa Int",
       "published": "Tue, 15 Dec 2026 13:52:26 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "David Squires on … a football journeyman serving up a Christmas classic",
-      "summary": "<p>As you’ve been good this year, our cartoonist brings you the best of Harry McKirdy’s recent anecdotes</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97",
-      "published": "Tue, 15 Dec 2026 11:06:11 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
-      "summary": "<p>Australian’s press conferences remain entertaining as he targets trophies with Cristiano Ronaldo and João Félix</p><p>Ange Postecoglou’s press conferences with Al-Nassr have been entertaining as the Australian grapples with the intricacies of Saudi Arabian football. After giving lectures on the need to allow players",
-      "published": "Tue, 15 Dec 2026 07:01:41 GMT"
     }
   ],
   "verified_fixtures": [
