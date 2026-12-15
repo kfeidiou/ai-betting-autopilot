@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:20:53.326872+00:00",
+  "updated_at": "2026-12-15T19:17:01.943977+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -29,6 +29,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "What now as Dundee search for eighth manager in eight years?",
+      "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
+      "published": "Tue, 15 Dec 2026 17:39:54 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
       "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
       "published": "Mon, 14 Dec 2026 23:10:23 GMT"
@@ -47,15 +53,39 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
-      "summary": "Steven Pressley resigns as Dundee head coach with immediate effect, saying a \"different voice, fresh energy and a new perspective are required\".",
-      "published": "Tue, 15 Dec 2026 10:14:09 GMT"
+      "title": "Cushing leading candidate to become Arsenal head coach",
+      "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
+      "published": "Tue, 15 Dec 2026 12:29:24 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Bradford expect 'world class' Man City opposition",
-      "summary": "Bradford City boss Michael Duff says regardless of who Manchester City name in their team for Tuesday's Carabao Cup quarter-final his side will face \"world class\" opposition.",
-      "published": "Tue, 15 Dec 2026 09:43:04 GMT"
+      "source": "SkySports | News",
+      "title": "Nicolson extends MVP deal as she looks to win undisputed glory",
+      "summary": "Skye Nicolson, the two-weight world champion and Tokyo Olympian, has agreed a multi-year extension to her deal with Jake Paul's Most Valuable Promotions (MVP).",
+      "published": "Tue, 15 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Greenwood will feature against Austria Wien, says Jeglertz",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Foden, Cherki and Semenyo all start for Man City vs Bradford LIVE!",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 18:32:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Lawrence on 'tight timeline' to clear NFL concussion protocol",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 17:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Gassiev to push for shot at AJ's title: 'I can knock any guy out!'",
+      "summary": "Murat Gassiev will push for a mandatory shot at new WBA &#8216;super&#8217; champion Anthony Joshua.",
+      "published": "Tue, 15 Dec 2026 17:56:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -71,51 +101,15 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Listen in! VAR audio from Gyokeres controversial handball against Man City",
-      "summary": "Speaking on Match Officials Mic'd Up, Howard Webb and Michael Owen reflect on the VAR audio from the incident between Arsenal and Manchester City where Viktor Gyokeres appeared to handle the ball in the box.",
-      "published": "Tue, 15 Dec 2026 17:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "McLaren reveal Lambiase start date as Red Bull confirm new racing structure",
-      "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
-      "published": "Tue, 15 Dec 2026 16:40:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "South Africa: From 'disrespecting' Test cricket to the best team in it",
-      "summary": "Clyde Fortuin, Raynard van Tonder, Shaun von Berg, Tshepo Moreki, Edward Moore.",
-      "published": "Tue, 15 Dec 2026 13:15:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'VERY expressive!' - Justin Hood's dramatic face pulls!",
-      "summary": "Justin Hood pulled off some interesting facials after he missed a few darts at double against Daniel Larsson before eventually winning set two.",
-      "published": "Tue, 15 Dec 2026 13:20:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Hood is BACK! Pocket Rocket lights up Ally Pally on return",
-      "summary": "Justin Hood is back to light up Alexandra Palace for the World Darts Championship as he gets set to face Sweden's Daniel Larsson.",
-      "published": "Tue, 15 Dec 2026 12:52:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'Football is back!' O'Hara delights in Hull's viral mask celebrations",
-      "summary": "Jamie O'Hara shared his delight at Hull City's viral mask celebrations against Tottenham on Monday, declaring \"football is back!\"",
-      "published": "Tue, 15 Dec 2026 12:55:00 GMT"
+      "title": "James Anderson on South Africa vs England and Robinson's 'joke' bowling skills",
+      "summary": "",
+      "published": "Sun, 20 Sep 2026 08:00:00 BST"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitike is taking longer than expected to recover from a serious achilles injury but Liverpool will not seek short-term solutions in the January ",
-      "published": "Tue, 15 Dec 2026 15:03:39 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
-      "summary": "<p>The Premier League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes</p><p>Judging by Bastian Dankert’s grin, you’d think Christmas had come early. He has enjoyed an extraordinary year as a video assistant referee: in May, he worked on the 2026 Champions League final;",
-      "published": "Tue, 15 Dec 2026 15:18:51 GMT"
+      "title": "Manchester City v Bradford City: Carabao Cup quarter-final – live",
+      "summary": "<p>⚽ Carabao Cup updates from 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict\">City’s lawyer ‘confident’ of winning appeal</a></p><p><strong",
+      "published": "Tue, 15 Dec 2026 19:01:03 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,21 +119,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
-      "summary": "<p>The last round of the league phase is being played on Wednesday after changes to the format with no teams playing in Europe involved and a Swiss-style table</p><p>On Wednesday evening the inaugural league phase of the Subway Players’ Cup comes to an end with seven teams hoping to join the already qualified Mancheste",
-      "published": "Tue, 15 Dec 2026 11:51:54 GMT"
+      "title": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
+      "summary": "<p>The Premier League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes</p><p>Judging by Bastian Dankert’s grin, you’d think Christmas had come early. He has enjoyed an extraordinary year as a video assistant referee: in May, he worked on the 2026 Champions League final;",
+      "published": "Tue, 15 Dec 2026 15:18:51 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Thomas Frank bemoans ‘horrendous’ two-legged Carabao Cup semi-finals",
-      "summary": "<ul><li><p>Crystal Palace play Sunderland in last eight on Wednesday</p></li><li><p>Frank says quarter-final is a ‘win-win situation’ for Palace</p></li></ul><p>Thomas Frank has said it is “horrendous” that the Carabao Cup semi-finals are still played over two legs, and suggested he would not be too disappointed if Cry",
-      "published": "Tue, 15 Dec 2026 13:30:27 GMT"
+      "title": "Rui Pinto to lose safe house after Portuguese authorities confirm end of protected status",
+      "summary": "<ul><li><p>Whistleblower had appealed against initial decision</p></li><li><p>He exposed financial wrongdoing at Manchester City</p></li></ul><p>Rui Pinto is to lose the protection afforded to him by the Portuguese authorities after 31 January after confirmation of a decision taken in September. The withdrawal of his p",
+      "published": "Tue, 15 Dec 2026 17:54:46 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "David Squires on … a football journeyman serving up a Christmas classic",
-      "summary": "<p>As you’ve been good this year, our cartoonist brings you the best of Harry McKirdy’s recent anecdotes</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97",
-      "published": "Tue, 15 Dec 2026 11:06:11 GMT"
+      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitike is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January",
+      "published": "Tue, 15 Dec 2026 15:03:39 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -149,9 +143,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
-      "summary": "<ul><li><p>Messi wins despite Miami’s disappointing season</p></li><li><p>Passes Preki for most MLS MVP awards all-time</p></li></ul><p>Lionel Messi would much rather be playing for another MLS Cup this weekend. He’ll have to settle for league history instead.</p><p>Major League Soccer has a three-time Most Valuable Pl",
-      "published": "Tue, 15 Dec 2026 15:23:42 GMT"
+      "title": "David Squires on … a football journeyman serving up a Christmas classic",
+      "summary": "<p>As you’ve been good this year, our cartoonist brings you the best of Harry McKirdy’s recent anecdotes</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97",
+      "published": "Tue, 15 Dec 2026 11:06:11 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+      "summary": "<p>Australian’s press conferences remain entertaining as he targets trophies with Cristiano Ronaldo and João Félix</p><p>Ange Postecoglou’s press conferences with Al-Nassr have been entertaining as the Australian grapples with the intricacies of Saudi Arabian football. After giving lectures on the need to allow players",
+      "published": "Tue, 15 Dec 2026 07:01:41 GMT"
     }
   ],
   "verified_fixtures": [
