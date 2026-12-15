@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:17:01.943977+00:00",
+  "updated_at": "2026-12-15T21:03:18.668404+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -20,6 +20,12 @@
       "title": "Why Liverpool and Iraola must restore Anfield fear factor",
       "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
       "published": "Tue, 15 Dec 2026 16:58:53 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Prince William criticises football finance regulations",
+      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
+      "published": "Tue, 15 Dec 2026 20:35:36 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,10 +58,22 @@
       "published": "Tue, 15 Dec 2026 07:03:21 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Cushing leading candidate to become Arsenal head coach",
-      "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
-      "published": "Tue, 15 Dec 2026 12:29:24 GMT"
+      "source": "SkySports | News",
+      "title": "Football latest: Toney breaks Ronaldo's SPL season-scoring record",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Fox: DeChambeau brought golf into disrepute during Open penalty row",
+      "summary": "The Open champion Ryan Fox has suggested Bryson DeChambeau brought golf \"into disrepute\" with his response to being penalised during the tournament at Royal Birkdale in July.",
+      "published": "Tue, 15 Dec 2026 19:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "‘Money can’t buy memories’ - but PSL cash poses big questions for cricket",
+      "summary": "Serious cash is being splashed in the Pakistan Super League but England white-ball captain Harry Brook won't be seeing any of it.",
+      "published": "Tue, 15 Dec 2026 19:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,13 +83,13 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Greenwood will feature against Austria Wien, says Jeglertz",
+      "title": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
       "summary": "",
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Foden, Cherki and Semenyo all start for Man City vs Bradford LIVE!",
+      "title": "Lewis fires in Man City second vs 10-man Bradford LIVE!",
       "summary": "",
       "published": "Tue, 15 Dec 2026 18:32:00 GMT"
     },
@@ -88,28 +106,10 @@
       "published": "Tue, 15 Dec 2026 17:56:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Searle beats Sykes in first-round classic as Hood vows to hit nine-darter",
-      "summary": "Ryan Searle beat Tom Sykes in a first-round classic at the World Darts Championship with a sudden-death leg victory.",
-      "published": "Tue, 15 Dec 2026 17:05:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'Natural position': VAR audio for Gyokeres handball released",
-      "summary": "VAR Darren England insisted repeatedly that Viktor Gyokeres' arms were in a \"natural position\" when reviewing Manchester City's controversial penalty appeal against Arsenal &#8211; a decision referees' chief Howard Webb has admitted was wrong.",
-      "published": "Tue, 15 Dec 2026 17:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "James Anderson on South Africa vs England and Robinson's 'joke' bowling skills",
-      "summary": "",
-      "published": "Sun, 20 Sep 2026 08:00:00 BST"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "Manchester City v Bradford City: Carabao Cup quarter-final – live",
       "summary": "<p>⚽ Carabao Cup updates from 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict\">City’s lawyer ‘confident’ of winning appeal</a></p><p><strong",
-      "published": "Tue, 15 Dec 2026 19:01:03 GMT"
+      "published": "Tue, 15 Dec 2026 20:51:13 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -132,7 +132,7 @@
     {
       "source": "Football | The Guardian",
       "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitike is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January",
+      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitiké is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January",
       "published": "Tue, 15 Dec 2026 15:03:39 GMT"
     },
     {
