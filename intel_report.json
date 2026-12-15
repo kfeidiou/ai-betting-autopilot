@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:36:53.101399+00:00",
+  "updated_at": "2026-12-15T13:30:27.848524+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,12 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+      "published": "Tue, 15 Dec 2026 12:55:52 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
@@ -35,6 +41,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Cushing leading candidate to become Arsenal head coach",
+      "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
+      "published": "Tue, 15 Dec 2026 12:29:24 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
       "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
       "published": "Mon, 14 Dec 2026 23:43:46 GMT"
@@ -46,16 +58,28 @@
       "published": "Tue, 15 Dec 2026 07:16:16 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "published": "Mon, 14 Dec 2026 23:05:20 GMT"
+      "source": "SkySports | News",
+      "title": "South Africa: From 'disrespecting' Test cricket to the best team in it",
+      "summary": "Clyde Fortuin, Raynard van Tonder, Shaun von Berg, Tshepo Moreki, Edward Moore.",
+      "published": "Tue, 15 Dec 2026 13:15:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "The Irishman thriving in Norway after leaving Liverpool",
-      "summary": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
-      "published": "Tue, 15 Dec 2026 07:51:12 GMT"
+      "source": "SkySports | News",
+      "title": "'Football is back!' O'Hara delights in Hull's viral mask celebrations",
+      "summary": "Jamie O'Hara shared his delight at Hull City's viral mask celebrations against Tottenham on Monday, declaring \"football is back!\"",
+      "published": "Tue, 15 Dec 2026 12:55:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship: Fan favourite Hood in action with Gurney to come LIVE!",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Which NFL games are live on Sky this week?",
+      "summary": "The 2026 NFL season reaches Week 15 as the race to the playoffs enters the home stretch, with nine games live on Sky Sports...",
+      "published": "Tue, 15 Dec 2026 11:53:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -82,30 +106,6 @@
       "published": "Tue, 15 Dec 2026 07:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Warren: Dubois would take Joshua rematch 'in a heartbeat'",
-      "summary": "Daniel Dubois would take a rematch with Anthony Joshua \"in a heartbeat\", according to the WBO heavyweight world champion's promoter, Frank Warren.",
-      "published": "Tue, 15 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Carra says Spurs not ready to push on as De Zerbi laments Christmas 'gift'",
-      "summary": "Roberto De Zerbi says Tottenham gave Hull City a \"big gift for Christmas\" after errors from Antonin Kinsky and Mohammed Kudus led to both goals in the 2-0 win for the Tigers.",
-      "published": "Mon, 14 Dec 2026 22:31:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Michael Smith sets Worlds alight as Cross, Ross Smith also progress",
-      "summary": "Michael Smith put the World Darts Championships on notice with a 105.98 average, the highest of the tournament so far, in a 3-0 drubbing of Brody Klinge.",
-      "published": "Mon, 14 Dec 2026 12:56:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Toothless Tottenham hand Hull win as Tigers move up to sixth",
-      "summary": "Surprise package Hull moved up to sixth in the Premier League with a 2-0 home win over toothless Tottenham, who gifted the Tigers their two goals.",
-      "published": "Mon, 14 Dec 2026 22:00:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "David Squires on … a football journeyman serving up a Christmas classic",
       "summary": "<p>As you’ve been good this year, our cartoonist brings you the best of Harry McKirdy’s recent anecdotes</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97",
@@ -113,15 +113,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
-      "summary": "<p>At some stage, the narrative surrounding a promoted team making a promising start and catching established sides cold has to represent something more. We are probably already past that point for Hull. Christmas is just around the corner, they are yet to be beaten at home and this latest victory lifted them to sixth ",
-      "published": "Mon, 14 Dec 2026 22:08:00 GMT"
+      "title": "The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
+      "summary": "<p>The last round of the league phase is being played on Wednesday after changes to the format with no teams playing in Europe involved and a Swiss-style table</p><p>On Wednesday evening the inaugural league phase of the Subway Players’ Cup comes to an end with seven teams hoping to join the already qualified Mancheste",
+      "published": "Tue, 15 Dec 2026 11:51:54 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
       "summary": "<p>Australian’s press conferences remain entertaining as he targets trophies with Cristiano Ronaldo and João Félix</p><p>Ange Postecoglou’s press conferences with Al-Nassr have been entertaining as the Australian grapples with the intricacies of Saudi Arabian football. After giving lectures on the need to allow players",
       "published": "Tue, 15 Dec 2026 07:01:41 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
+      "summary": "<p>At some stage, the narrative surrounding a promoted team making a promising start and catching established sides cold has to represent something more. We are probably already past that point for Hull. Christmas is just around the corner, they are yet to be beaten at home and this latest victory lifted them to sixth ",
+      "published": "Mon, 14 Dec 2026 22:08:00 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,12 +152,6 @@
       "title": "Manchester City lawyer David Pannick confident of winning appeal as hearing begins",
       "summary": "<ul><li><p>Appeal hearing starts, verdict expected next month</p></li><li><p>Maresca not ‘wasting energy’ worrying about outcome</p></li></ul><p>Manchester City’s leading lawyer, David Pannick, said he was confident the club would win their appeal against the verdict that they breached Premier League financial rules as",
       "published": "Mon, 14 Dec 2026 13:11:53 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
-      "summary": "<p>Incidents in the Man City v Chelsea match suggest TV viewers are being prioritised over fans watching the game live</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aENz7Gtjz6",
-      "published": "Mon, 14 Dec 2026 15:34:20 GMT"
     }
   ],
   "verified_fixtures": [
