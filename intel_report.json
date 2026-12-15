@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:34:18.676542+00:00",
+  "updated_at": "2026-12-15T17:20:53.326872+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -17,6 +17,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
+      "published": "Tue, 15 Dec 2026 16:58:53 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
       "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
       "published": "Tue, 15 Dec 2026 12:55:52 GMT"
@@ -26,6 +32,12 @@
       "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
       "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
       "published": "Mon, 14 Dec 2026 23:10:23 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Iraola wants month off for players to maximise performance",
+      "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+      "published": "Tue, 15 Dec 2026 10:46:04 GMT"
     },
     {
       "source": "BBC Sport",
@@ -46,16 +58,28 @@
       "published": "Tue, 15 Dec 2026 09:43:04 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Cushing leading candidate to become Arsenal head coach",
-      "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
-      "published": "Tue, 15 Dec 2026 12:29:24 GMT"
+      "source": "SkySports | News",
+      "title": "Searle beats Sykes in first-round classic as Hood vows to hit nine-darter",
+      "summary": "Ryan Searle beat Tom Sykes in a first-round classic at the World Darts Championship with a sudden-death leg victory.",
+      "published": "Tue, 15 Dec 2026 17:05:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
-      "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
-      "published": "Mon, 14 Dec 2026 23:43:46 GMT"
+      "source": "SkySports | News",
+      "title": "'Natural position': VAR audio for Gyokeres handball released",
+      "summary": "VAR Darren England insisted repeatedly that Viktor Gyokeres' arms were in a \"natural position\" when reviewing Manchester City's controversial penalty appeal against Arsenal &#8211; a decision referees' chief Howard Webb has admitted was wrong.",
+      "published": "Tue, 15 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Listen in! VAR audio from Gyokeres controversial handball against Man City",
+      "summary": "Speaking on Match Officials Mic'd Up, Howard Webb and Michael Owen reflect on the VAR audio from the incident between Arsenal and Manchester City where Viktor Gyokeres appeared to handle the ball in the box.",
+      "published": "Tue, 15 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "McLaren reveal Lambiase start date as Red Bull confirm new racing structure",
+      "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
+      "published": "Tue, 15 Dec 2026 16:40:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -82,28 +106,22 @@
       "published": "Tue, 15 Dec 2026 12:55:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "World Darts Championship: Soutar wins with Searle to come LIVE!",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 12:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitike is taking longer than expected to recover from a serious achilles injury but Liverpool will not seek short-term solutions in the January ",
+      "published": "Tue, 15 Dec 2026 15:03:39 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "'Dad with the silly haircut!' - Smith's son is NOT fan of dad's new hairdo!",
-      "summary": "At the World Championship of Darts, Ross Smith recalls his son making fun of his new haircut during his walkout.",
-      "published": "Tue, 15 Dec 2026 08:27:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
+      "summary": "<p>The Premier League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes</p><p>Judging by Bastian Dankert’s grin, you’d think Christmas had come early. He has enjoyed an extraordinary year as a video assistant referee: in May, he worked on the 2026 Champions League final;",
+      "published": "Tue, 15 Dec 2026 15:18:51 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Which NFL games are live on Sky this week?",
-      "summary": "The 2026 NFL season reaches Week 15 as the race to the playoffs enters the home stretch, with nine games live on Sky Sports...",
-      "published": "Tue, 15 Dec 2026 11:53:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'Dundee need a different voice' - Pressley's shock resignation as head coach",
-      "summary": "Steven Pressley has stepped down as Dundee head coach, saying the club need \"a different voice, fresh energy and a new perspective\".",
-      "published": "Tue, 15 Dec 2026 10:49:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
+      "summary": "<p>Risky high lines are proving costly – and Ipswich give themselves more mountains to climb than anyone else</p><p>You cannot afford to arrive late to a Premier League game. There were nine goals in the opening 15 minutes of matches in the most recent round of fixtures, the highest number of 2026-27.</p><p>This season",
+      "published": "Tue, 15 Dec 2026 15:15:27 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,9 +131,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
-      "summary": "<p><a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\"><strong>Sign up now! Sign up now! Sign up now? Sign up now!</strong></a></p><p>A competition so high-profile and prestigious that the majority of English football fans aren’t aware its final is being played on Wednesday, the Fifa Int",
-      "published": "Tue, 15 Dec 2026 13:52:26 GMT"
+      "title": "Thomas Frank bemoans ‘horrendous’ two-legged Carabao Cup semi-finals",
+      "summary": "<ul><li><p>Crystal Palace play Sunderland in last eight on Wednesday</p></li><li><p>Frank says quarter-final is a ‘win-win situation’ for Palace</p></li></ul><p>Thomas Frank has said it is “horrendous” that the Carabao Cup semi-finals are still played over two legs, and suggested he would not be too disappointed if Cry",
+      "published": "Tue, 15 Dec 2026 13:30:27 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,33 +143,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitike is taking longer than expected to recover from a serious achilles injury but Liverpool will not seek short-term solutions in the January ",
-      "published": "Tue, 15 Dec 2026 15:03:39 GMT"
+      "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
+      "summary": "<p><a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\"><strong>Sign up now! Sign up now! Sign up now? Sign up now!</strong></a></p><p>A competition so high-profile and prestigious that the majority of English football fans aren’t aware its final is being played on Wednesday, the Fifa Int",
+      "published": "Tue, 15 Dec 2026 13:52:26 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Thomas Frank bemoans ‘horrendous’ two-legged Carabao Cup semi-finals",
-      "summary": "<ul><li><p>Crystal Palace play Sunderland in last eight on Wednesday</p></li><li><p>Frank says quarter-final is a ‘win-win situation’ for Palace</p></li></ul><p>Thomas Frank has said it is “horrendous” that the Carabao Cup semi-finals are still played over two legs, and suggested he would not be too disappointed if Cry",
-      "published": "Tue, 15 Dec 2026 13:30:27 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
-      "summary": "<p>At some stage, the narrative surrounding a promoted team making a promising start and catching established sides cold has to represent something more. We are probably already past that point for Hull. Christmas is just around the corner, they are yet to be beaten at home and this latest victory lifted them to sixth ",
-      "published": "Mon, 14 Dec 2026 22:08:00 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Only two Fifa council members took chance to read World Cup sell-off documents",
-      "summary": "<ul><li><p>Viewing possible only in Zurich and with signing of NDA</p></li><li><p>Hewitt and Montagliani the two from 35 eligible members</p></li></ul><p>Only two of 35 eligible Fifa council members read the confidential <a href=\"https://www.theguardian.com/football/2026/aug/01/fifa-scraps-plan-to-sell-off-stakes-in-wo",
-      "published": "Mon, 14 Dec 2026 19:00:01 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
-      "summary": "<p>Australian’s press conferences remain entertaining as he targets trophies with Cristiano Ronaldo and João Félix</p><p>Ange Postecoglou’s press conferences with Al-Nassr have been entertaining as the Australian grapples with the intricacies of Saudi Arabian football. After giving lectures on the need to allow players",
-      "published": "Tue, 15 Dec 2026 07:01:41 GMT"
+      "title": "Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
+      "summary": "<ul><li><p>Messi wins despite Miami’s disappointing season</p></li><li><p>Passes Preki for most MLS MVP awards all-time</p></li></ul><p>Lionel Messi would much rather be playing for another MLS Cup this weekend. He’ll have to settle for league history instead.</p><p>Major League Soccer has a three-time Most Valuable Pl",
+      "published": "Tue, 15 Dec 2026 15:23:42 GMT"
     }
   ],
   "verified_fixtures": [
