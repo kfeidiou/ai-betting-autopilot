@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:56:10.813770+00:00",
+  "updated_at": "2026-12-15T11:36:53.101399+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,7 +11,7 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Is unpredictable Premier League low on quality or harder than ever?",
+      "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
       "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
       "published": "Mon, 14 Dec 2026 23:10:23 GMT"
     },
@@ -20,6 +20,18 @@
       "title": "The weird and wonderful phenomenon of 'positionless' players",
       "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
       "published": "Tue, 15 Dec 2026 07:03:21 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
+      "summary": "Steven Pressley resigns as Dundee head coach with immediate effect, saying a \"different voice, fresh energy and a new perspective are required\".",
+      "published": "Tue, 15 Dec 2026 10:14:09 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Bradford expect 'world class' Man City opposition",
+      "summary": "Bradford City boss Michael Duff says regardless of who Manchester City name in their team for Tuesday's Carabao Cup quarter-final his side will face \"world class\" opposition.",
+      "published": "Tue, 15 Dec 2026 09:43:04 GMT"
     },
     {
       "source": "BBC Sport",
@@ -46,16 +58,10 @@
       "published": "Tue, 15 Dec 2026 07:51:12 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Tue, 15 Dec 2026 06:34:04 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
-      "summary": "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.",
-      "published": "Mon, 14 Dec 2026 23:25:21 GMT"
+      "source": "SkySports | News",
+      "title": "'Dundee need a different voice' - Pressley's shock resignation as head coach",
+      "summary": "Steven Pressley has stepped down as Dundee head coach, saying the club need \"a different voice, fresh energy and a new perspective\".",
+      "published": "Tue, 15 Dec 2026 10:49:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -83,7 +89,7 @@
     },
     {
       "source": "SkySports | News",
-      "title": "De Zerbi: We gave Hull a 'big gift for Christmas'",
+      "title": "Carra says Spurs not ready to push on as De Zerbi laments Christmas 'gift'",
       "summary": "Roberto De Zerbi says Tottenham gave Hull City a \"big gift for Christmas\" after errors from Antonin Kinsky and Mohammed Kudus led to both goals in the 2-0 win for the Tigers.",
       "published": "Mon, 14 Dec 2026 22:31:00 GMT"
     },
@@ -100,22 +106,22 @@
       "published": "Mon, 14 Dec 2026 22:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Hull move sixth with big win over wasteful Spurs",
-      "summary": "FREE TO WATCH: Highlights from Hull City&#8217;s match against Tottenham Hotspur in the Premier League.",
-      "published": "Mon, 14 Dec 2026 22:09:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
-      "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
-      "summary": "<p>Australian’s press conferences remain entertaining as he targets trophies with Cristiano Ronaldo and João Félix</p><p>Ange Postecoglou’s press conferences with Al-Nassr have been entertaining as the Australian grapples with the intricacies of Saudi Arabian football. After giving lectures on the need to allow players",
-      "published": "Tue, 15 Dec 2026 07:01:41 GMT"
+      "title": "David Squires on … a football journeyman serving up a Christmas classic",
+      "summary": "<p>As you’ve been good this year, our cartoonist brings you the best of Harry McKirdy’s recent anecdotes</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97",
+      "published": "Tue, 15 Dec 2026 11:06:11 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
       "summary": "<p>At some stage, the narrative surrounding a promoted team making a promising start and catching established sides cold has to represent something more. We are probably already past that point for Hull. Christmas is just around the corner, they are yet to be beaten at home and this latest victory lifted them to sixth ",
       "published": "Mon, 14 Dec 2026 22:08:00 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+      "summary": "<p>Australian’s press conferences remain entertaining as he targets trophies with Cristiano Ronaldo and João Félix</p><p>Ange Postecoglou’s press conferences with Al-Nassr have been entertaining as the Australian grapples with the intricacies of Saudi Arabian football. After giving lectures on the need to allow players",
+      "published": "Tue, 15 Dec 2026 07:01:41 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,27 +137,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
-      "summary": "<p>Incidents in the Man City v Chelsea match suggest TV viewers are being prioritised over fans watching the game live</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aENz7Gtjz6",
-      "published": "Mon, 14 Dec 2026 15:34:20 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Lazio survive Rome derby of rage to suggest they can do a Leicester",
-      "summary": "<p>There was beauty, ugliness and a ‘criminal act against football’ but victory went to the last undefeated side in Europe’s top five leagues</p><p>A decade has passed since Leicester City’s run to a Premier League title, and <a href=\"https://www.theguardian.com/football/2016/may/03/leicester-city-title-inside-story-pr",
-      "published": "Mon, 14 Dec 2026 12:31:06 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
-      "summary": "<p>Club’s once-distinctive identity is unravelling and the man who made them Spain’s great footballing disruptors is struggling to recognise his own team</p><p>“That’s football, <em>papá.</em>” One day, the line José Bordalás kept repeating to his players in training slipped out in public and suddenly it was everywhere",
-      "published": "Mon, 14 Dec 2026 17:09:41 GMT"
+      "title": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
+      "summary": "<p>The organization overseeing the US lower divisions has lost five clubs this offseason, prompting deep internal concerns</p><p>Tommy McCabe knows what it’s like to live the life of a journeyman in American soccer. Over the course of an eight-year playing career, the 28-year-old has plied his trade for nine clubs acro",
+      "published": "Tue, 15 Dec 2026 10:00:17 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Manchester City lawyer David Pannick confident of winning appeal as hearing begins",
       "summary": "<ul><li><p>Appeal hearing starts, verdict expected next month</p></li><li><p>Maresca not ‘wasting energy’ worrying about outcome</p></li></ul><p>Manchester City’s leading lawyer, David Pannick, said he was confident the club would win their appeal against the verdict that they breached Premier League financial rules as",
       "published": "Mon, 14 Dec 2026 13:11:53 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
+      "summary": "<p>Incidents in the Man City v Chelsea match suggest TV viewers are being prioritised over fans watching the game live</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aENz7Gtjz6",
+      "published": "Mon, 14 Dec 2026 15:34:20 GMT"
     }
   ],
   "verified_fixtures": [
