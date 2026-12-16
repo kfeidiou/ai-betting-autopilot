@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:11:48.134558+00:00",
+  "updated_at": "2026-12-16T04:41:10.185644+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,12 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+      "published": "Tue, 15 Dec 2026 23:20:06 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
@@ -52,10 +58,10 @@
       "published": "Tue, 15 Dec 2026 07:03:21 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Iraola wants month off for players to maximise performance",
-      "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
-      "published": "Tue, 15 Dec 2026 10:46:04 GMT"
+      "source": "SkySports | News",
+      "title": "Self: I've never thought of emulating Littler - 'I only wanted to win a set!'",
+      "summary": "\"Tonight, I wanted to just win a set,\" 17-year-old Archie Self told media moments after his debut at the World Darts Championship in front of a dazzled Alexandra Palace.",
+      "published": "Tue, 15 Dec 2026 20:36:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -100,15 +106,9 @@
       "published": "Tue, 15 Dec 2026 19:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Nicolson extends MVP deal as she looks to win undisputed glory",
-      "summary": "Skye Nicolson, the two-weight world champion and Tokyo Olympian, has agreed a multi-year extension to her deal with Jake Paul's Most Valuable Promotions (MVP).",
-      "published": "Tue, 15 Dec 2026 19:00:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
-      "summary": "<p>As a third-tier club facing the modern day kings of the Carabao Cup, some old football truisms felt relevant to Bradford’s task: keep it tight, nothing silly early on, get through the opening 20 minutes unscathed. Yet Bradford’s quarter-final visit to Manchester City was over almost before it started, as they found ",
+      "summary": "<p>As a third-tier club facing the modern day kings of the Carabao Cup, some old football truisms felt relevant to Bradford’s task: keep it tight, nothing silly early on, get through the opening 20 minutes unscathed. Yet the League One side’s trip to Manchester City was finished as a contest in the space of seven minut",
       "published": "Tue, 15 Dec 2026 22:00:26 GMT"
     },
     {
@@ -131,9 +131,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitiké is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January",
-      "published": "Tue, 15 Dec 2026 15:03:39 GMT"
+      "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+      "summary": "<ul><li><p>Fans throw stones and break windows as bus travels to stadium</p></li><li><p>Spanish champions shrug off trouble to win 3-0 and advance</p></li></ul><p>Barcelona’s team bus was attacked before their Copa del Rey last 32 game away to Real Zaragoza on Tuesday, with rival fans smashing windows by pelting bottle",
+      "published": "Tue, 15 Dec 2026 23:32:39 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -143,15 +143,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
-      "summary": "<p>Risky high lines are proving costly – and Ipswich give themselves more mountains to climb than anyone else</p><p>You cannot afford to arrive late to a Premier League game. There were nine goals in the opening 15 minutes of matches in the most recent round of fixtures, the highest number of 2026-27.</p><p>This season",
-      "published": "Tue, 15 Dec 2026 15:15:27 GMT"
+      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitiké is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January",
+      "published": "Tue, 15 Dec 2026 15:03:39 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
-      "summary": "<p><a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\"><strong>Sign up now! Sign up now! Sign up now? Sign up now!</strong></a></p><p>A competition so high-profile and prestigious that the majority of English football fans aren’t aware its final is being played on Wednesday, the Fifa Int",
-      "published": "Tue, 15 Dec 2026 13:52:26 GMT"
+      "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
+      "summary": "<ul><li><p>Crystal Palace play Sunderland in last eight on Wednesday</p></li><li><p>Frank says quarter-final is a ‘win-win situation’ for Palace</p></li></ul><p>Thomas Frank has said it is ­“horrendous” the Carabao Cup semi-finals are still played over two legs and suggested he would not be too disappointed if Crystal ",
+      "published": "Tue, 15 Dec 2026 13:30:27 GMT"
     }
   ],
   "verified_fixtures": [
@@ -161,6 +161,204 @@
       "kickoff_utc": "2026-12-16T17:00Z",
       "home": "Atromitos",
       "away": "AEK Athens",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915731",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Ajax Amsterdam",
+      "away": "Getafe",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915627",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "AS Monaco",
+      "away": "Lincoln Red Imps",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915626",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Atalanta",
+      "away": "Mjällby AIF",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915623",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Borac Banja Luka",
+      "away": "Riga FC",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915614",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Braga",
+      "away": "Egnatia",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915615",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "CSKA Sofia",
+      "away": "FC Thun",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915625",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "FC Lugano",
+      "away": "Sint-Truidense",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915730",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "FC Midtjylland",
+      "away": "Hajduk Split",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915729",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "FC Nordsjælland",
+      "away": "KuPS Kuopio",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915624",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "FC Twente",
+      "away": "Kairat Almaty",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915619",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Inter D'Escaldes",
+      "away": "AGF",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915621",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Jablonec",
+      "away": "Iberia 1999",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915618",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "KAA Gent",
+      "away": "SK Brann",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915620",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Kauno Zalgiris",
+      "away": "SC Freiburg",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915617",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Pafos",
+      "away": "Heart of Midlothian",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915616",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Panathinaikos",
+      "away": "Brighton & Hove Albion",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915622",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Red Star Belgrade",
+      "away": "Trabzonspor",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:uefa.europa.conf:401915613",
+      "league": "UEFA Conference League",
+      "kickoff_utc": "2026-12-17T20:00Z",
+      "home": "Universitatea Craiova",
+      "away": "F.C. København",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
