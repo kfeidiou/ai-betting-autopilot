@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-16T07:54:25.281445+00:00",
+    "last_refresh": "2026-12-16T08:51:58.441585+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 17,
+    "current_cycle": 18,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 192.56,
-    "available_cash": 192.56,
-    "active_stakes": 0,
+    "available_cash": 182.56,
+    "active_stakes": 10.0,
     "net_pnl": 92.56,
     "settled_roi_pct": 55.9,
     "goal_progress_pct": 38.5,
@@ -98,6 +98,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-34",
+      "code": "#S34-1612A",
+      "cycle": 18,
+      "eet_date": "2026-12-16",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.68,
+      "potential_return": 23.4,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-16T08:51:58.441585+00:00",
+      "rationale": "Calibrated 3-Fold Core selection targeting 4.68 total odds. FC Midtjylland is strong at home in European group stages against Hajduk Split. DNB shields are applied on Pafos (Rule 04/05 quality gate protection for Cyprus top tier) and Red Star Belgrade against Trabzonspor to hedge against high-intensity draw variance.",
+      "legs": [
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915730",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-17T20:00Z",
+          "match": "FC Midtjylland vs Hajduk Split",
+          "market": "FC Midtjylland Win (1)",
+          "odds": 1.72,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915617",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-17T20:00Z",
+          "match": "Pafos vs Heart of Midlothian",
+          "market": "Pafos Draw No Bet (1 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915622",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-17T20:00Z",
+          "match": "Red Star Belgrade vs Trabzonspor",
+          "market": "Red Star Belgrade Draw No Bet (1 DNB)",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-35",
+      "code": "#S35-1612B",
+      "cycle": 18,
+      "eet_date": "2026-12-16",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 7.53,
+      "potential_return": 37.65,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-16T08:51:58.441585+00:00",
+      "rationale": "Calibrated 4-Fold Value selection reaching 7.52 total odds across 4 distinct European fixtures. Over 2.5 Goals selected in high-octane offensive clashes (Nordsjælland/KuPS and Gent/Brann). DNB shields strictly implemented per RULE-21 (Ajax hosting Getafe from La Liga) and RULE-22 (Lugano hosting Belgian Pro League opposition Sint-Truidense) to shield bankroll against tactical draw traps.",
+      "legs": [
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915729",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-17T20:00Z",
+          "match": "FC Nordsjælland vs KuPS Kuopio",
+          "market": "Over 2.5 Goals",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915618",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-17T20:00Z",
+          "match": "KAA Gent vs SK Brann",
+          "market": "Over 2.5 Goals",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915731",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-17T20:00Z",
+          "match": "Ajax Amsterdam vs Getafe",
+          "market": "Ajax Amsterdam Draw No Bet (1 DNB)",
+          "odds": 1.58,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915625",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-17T20:00Z",
+          "match": "FC Lugano vs Sint-Truidense",
+          "market": "FC Lugano Draw No Bet (1 DNB)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-32",
       "code": "#S32-1412A",

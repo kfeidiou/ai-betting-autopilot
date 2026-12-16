@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:41:10.185644+00:00",
+  "updated_at": "2026-12-16T08:51:58.441968+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,27 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+      "published": "Wed, 16 Dec 2026 07:28:27 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
+      "summary": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+      "published": "Wed, 16 Dec 2026 08:23:02 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Cherki's perfect response serves as reminder of magical talent",
       "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
       "published": "Tue, 15 Dec 2026 23:20:06 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "How Man Utd youngsters can help first-team situation",
+      "summary": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+      "published": "Wed, 16 Dec 2026 07:52:48 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,75 +53,75 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
-      "published": "Tue, 15 Dec 2026 14:48:37 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
-      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
-      "published": "Tue, 15 Dec 2026 16:58:53 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "What now as Dundee search for eighth manager in eight years?",
-      "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
-      "published": "Tue, 15 Dec 2026 17:39:54 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "The weird and wonderful phenomenon of 'positionless' players",
-      "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
-      "published": "Tue, 15 Dec 2026 07:03:21 GMT"
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Wed, 16 Dec 2026 06:44:05 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Self: I've never thought of emulating Littler - 'I only wanted to win a set!'",
-      "summary": "\"Tonight, I wanted to just win a set,\" 17-year-old Archie Self told media moments after his debut at the World Darts Championship in front of a dazzled Alexandra Palace.",
-      "published": "Tue, 15 Dec 2026 20:36:00 GMT"
+      "title": "Stokes signed by IPL's Kolkata Knight Riders for £1.2m",
+      "summary": "Ben Stokes has been signed by Indian Premier League side Kolkata Knight Riders.",
+      "published": "Wed, 16 Dec 2026 08:23:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
-      "summary": "",
-      "published": "Mon, 14 Dec 2026 10:05:00 GMT"
+      "title": "Butch Harmon reduced to tears after surprise entrance to World Golf Hall of Fame",
+      "summary": "Butch Harmon received a welcome surprise by being entered into the World Golf Hall of Fame and was then moved to tears by some heartfelt messages from all the golf legends whose careers he's helped over the years.",
+      "published": "Wed, 16 Dec 2026 08:02:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 22:00:00 GMT"
+      "title": "Jokic vs Morant - NBA stars ejected after starting on-court brawl!",
+      "summary": "Nikola Jokic and Ja Morant were both ejected after getting in a tangle, fighting for on-court position, during Denver Nuggets' 120-111 win over the Portland Trail Blazers.",
+      "published": "Wed, 16 Dec 2026 07:28:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Man City hammer 10-man Bradford to reach Carabao Cup semis",
-      "summary": "Manchester City cruised into the semi-finals of the Carabao Cup as they hammered 10-man Bradford City 5-0.",
-      "published": "Tue, 15 Dec 2026 21:30:00 GMT"
+      "title": "Khelif returns to boxing to win first bout since Olympic Games",
+      "summary": "Olympic champion Imane Khelif returned to action to win her first professional bout since the Paris Games in 2024.",
+      "published": "Wed, 16 Dec 2026 07:26:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Chelsea latest: Blues unlikely to sign midfielder in January",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 21:00:00 GMT"
+      "title": "Murray and Federer return to the court for Wawrinka's farewell - live on Sky",
+      "summary": "Andy Murray and Roger Federer return to action for Stan Wawrinka's farewell exhibition event - live on Sky Sports this Saturday night.",
+      "published": "Wed, 16 Dec 2026 07:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Football latest: Toney breaks Ronaldo's SPL season-scoring record",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 20:00:00 GMT"
+      "title": "Anderson: England losing 2-1 in South Africa would not be 'disastrous'",
+      "summary": "James Anderson told the Sky Sports Cricket Podcast that a 2-1 defeat for England against South Africa would not be \"disastrous\" as they embark on a Test series that will be \"much more difficult\" than next summer's home Ashes.",
+      "published": "Wed, 16 Dec 2026 07:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Fox: DeChambeau brought golf into disrepute during Open penalty row",
-      "summary": "The Open champion Ryan Fox has suggested Bryson DeChambeau brought golf \"into disrepute\" with his response to being penalised during the tournament at Royal Birkdale in July.",
-      "published": "Tue, 15 Dec 2026 19:30:00 GMT"
+      "title": "Cummins ruled out of second New Zealand Test with shoulder injury",
+      "summary": "Australia captain Pat Cummins will miss the second Test against New Zealand after suffering a rotator cuff muscle strain in his right bowling shoulder.",
+      "published": "Wed, 16 Dec 2026 06:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "‘Money can’t buy memories’ - but PSL cash poses big questions for cricket",
-      "summary": "Serious cash is being splashed in the Pakistan Super League but England white-ball captain Harry Brook won't be seeing any of it.",
-      "published": "Tue, 15 Dec 2026 19:00:00 GMT"
+      "title": "Humphries: I've been denied 'dream final' with Littler",
+      "summary": "Luke Humphries admits he is disappointed that it is not possible he will potentially face Luke Littler in the final of the World Darts Championship.",
+      "published": "Tue, 08 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
+      "summary": "<p>Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>There was an air of inevitability about <a href=\"https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-repor",
+      "published": "Wed, 16 Dec 2026 08:00:32 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
+      "summary": "<p>Head coach on having to prove herself in a male-dominated world, going to Old Trafford as a fan in 2014 and overcoming a difficult start</p><p>There was one candidate who stood out unlike any other in the Catalan Football Federation’s Uefa Pro Licence coaching class of 2016-17. She recalls being the only woman on th",
+      "published": "Wed, 16 Dec 2026 08:00:32 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
+      "summary": "<p>Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible?</p><ul><li><p><a href=\"mailto:knowledge@theguardian.com\"><strong>Mail us</strong></a><strong> with all of your questions and answers</strong></p></li></ul><p><strong>“We all know about the <a ",
+      "published": "Wed, 16 Dec 2026 08:00:32 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -134,24 +152,6 @@
       "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
       "summary": "<ul><li><p>Fans throw stones and break windows as bus travels to stadium</p></li><li><p>Spanish champions shrug off trouble to win 3-0 and advance</p></li></ul><p>Barcelona’s team bus was attacked before their Copa del Rey last 32 game away to Real Zaragoza on Tuesday, with rival fans smashing windows by pelting bottle",
       "published": "Tue, 15 Dec 2026 23:32:39 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
-      "summary": "<p>The Premier League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes</p><p>Judging by Bastian Dankert’s grin, you would think Christmas had come early. He has enjoyed an extraordinary year as a video assistant referee: in May, he worked on the Champions League final; ",
-      "published": "Tue, 15 Dec 2026 15:18:51 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-      "summary": "<ul><li><p>Forward has been out since April after rupturing tendon</p></li><li><p>Van Dijk and Gravenberch to miss Bournemouth tie</p></li></ul><p>Andoni Iraola has said Hugo Ekitiké is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January",
-      "published": "Tue, 15 Dec 2026 15:03:39 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
-      "summary": "<ul><li><p>Crystal Palace play Sunderland in last eight on Wednesday</p></li><li><p>Frank says quarter-final is a ‘win-win situation’ for Palace</p></li></ul><p>Thomas Frank has said it is ­“horrendous” the Carabao Cup semi-finals are still played over two legs and suggested he would not be too disappointed if Crystal ",
-      "published": "Tue, 15 Dec 2026 13:30:27 GMT"
     }
   ],
   "verified_fixtures": [
