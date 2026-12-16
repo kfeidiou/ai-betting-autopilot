@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:33:26.622078+00:00",
+  "updated_at": "2026-12-16T20:36:02.453734+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,6 +11,12 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Fifa to revamp Peace Prize after Trump controversy",
+      "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+      "published": "Wed, 16 Dec 2026 16:06:39 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Newcastle United announce plan to build new stadium",
       "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
       "published": "Wed, 16 Dec 2026 13:03:29 GMT"
@@ -19,13 +25,25 @@
       "source": "BBC Sport",
       "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
       "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-      "published": "Wed, 16 Dec 2026 11:31:58 GMT"
+      "published": "Wed, 16 Dec 2026 19:05:54 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Fifa to revamp Peace Prize after Trump controversy",
-      "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-      "published": "Wed, 16 Dec 2026 16:06:39 GMT"
+      "title": "Watford owner Pozzo in talks to sell Championship club",
+      "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+      "published": "Wed, 16 Dec 2026 17:59:05 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+      "published": "Wed, 16 Dec 2026 17:57:44 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Arsenal agree deal to appoint Cushing as manager",
+      "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
+      "published": "Wed, 16 Dec 2026 17:22:44 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,81 +53,93 @@
     },
     {
       "source": "BBC Sport",
-      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-      "published": "Wed, 16 Dec 2026 07:28:27 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Arsenal won title despite most injuries in Europe",
-      "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-      "published": "Wed, 16 Dec 2026 15:00:09 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
       "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
       "published": "Wed, 16 Dec 2026 16:05:17 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
-      "summary": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
-      "published": "Wed, 16 Dec 2026 08:23:02 GMT"
-    },
-    {
       "source": "SkySports | News",
-      "title": "Ireland's F2 champion Dunne to race in IndyCar in 2027",
+      "title": "WCL LIVE! Arsenal make it three, Chelsea and Man City ahead",
       "summary": "",
-      "published": "Sun, 06 Dec 2026 10:00:00 GMT"
+      "published": "Wed, 16 Dec 2026 19:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship schedule: Humphries, RvB in action on Wednesday",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace<em> on Sky Sports Darts</em>.",
+      "title": "Timber fires Palace in front vs Sunderland LIVE!",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 18:13:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Munyua crashes out, Barney in action before Humphries",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Liverpool vs Bournemouth still level LIVE!",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 09:31:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Rock stunned by Gawlas in shock Ally Pally exit",
+      "summary": "Josh Rock's torrid second half of the year continued after a shock 3-1 defeat to Adam Gawlas and first-round exit at the World Darts Championship.",
+      "published": "Wed, 16 Dec 2026 16:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'What took you so long?!' - Rory relives retaining green jacket at Masters",
+      "summary": "Rory McIlroy revisits how he won the Masters for the second straight year at Augusta.",
+      "published": "Wed, 16 Dec 2026 19:55:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Ferrari announce 2027 car launch date and name",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 17:41:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
+      "summary": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
       "published": "Wed, 16 Dec 2026 16:20:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Scheffler wins fifth-straight PGA Tour Player of the Year award",
-      "summary": "Scottie Scheffler been crowned the PGA Tour's Player of the Year for the fifth season in a row, matching Tiger Woods' streak between 1999 and 2003.",
-      "published": "Wed, 16 Dec 2026 13:34:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'He doesn't fancy this!' - Doets wins 27-dart leg after THREE visits to madhouse!",
-      "summary": "The crowd were loving it after Kevin Doets finally won the leg on his third visit to double one!",
-      "published": "Wed, 16 Dec 2026 14:51:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Championship LIVE! Rock dumped out by Gawlas in Ally Pally shock",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 13:10:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Hall and Robinson among Man Utd January targets but not Balogun",
-      "summary": "Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either player, with Newcastle United and Fulham reluctant to sell, <em>Sky Sports News </em>has been told.",
-      "published": "Wed, 16 Dec 2026 14:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "PGA Tour announces first European winner of Rookie of the Year award",
-      "summary": "Kristoffer Reitan has become the first European winner of the PGA Tour's Rookie of the Year, as English pair Alex Fitzpatrick and Marco Penge both missed out.",
-      "published": "Wed, 16 Dec 2026 13:32:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "The next Ally Pally SUPERSTAR? Watch Archie Self's nine darter at just 16!",
-      "summary": "Archie Self has taken the World Darts Championships by storm but he has already shown his class with a televised nine darter at the MODUS Super Series. Coverage courtesy of MODUS Super Series - Pluto TV.",
-      "published": "Wed, 16 Dec 2026 12:19:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
+      "summary": "<p>⚽ Carabao Cup updates from 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola\">Ekitiké’s return delayed</a> | <a href=\"mailto:scott.murray@theguardian.com\">E",
+      "published": "Wed, 16 Dec 2026 20:24:57 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
-      "summary": "<ul><li><p>Mikel Arteta’s side had 102 injuries – 31 more than any side</p></li><li><p>Chelsea (71 injuries) and Liverpool (65) made up top three</p></li></ul><p>Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found.</p><p>Mikel Arteta’s side had 102 inj",
-      "published": "Wed, 16 Dec 2026 15:00:42 GMT"
+      "title": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
+      "summary": "<p>⚽ Updates from 8pm GMT games as league stage concludes<br />⚽ <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026\">Top 100 players in the world</a> | <a href=\"https://www.theguardian.com/football/women-s-champions-league/table\">Live table</a> | <",
+      "published": "Wed, 16 Dec 2026 20:24:18 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
+      "summary": "<ul><li><p>Cushing poised to take charge after winter break</p></li><li><p>He won WSL with Manchester City in 2016</p></li></ul><p>Arsenal Women have agreed a deal with ­Denver Summit that will allow Nick Cushing to become their head coach.</p><p>The Englishman has a contract until 2028 with the NWSL side but it is und",
+      "published": "Wed, 16 Dec 2026 17:17:47 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Some football clubs have looked to profit from associated charities, report claims",
+      "summary": "<ul><li><p>Concerns over charges to charities and transparency</p></li><li><p>Calls for independent regulator to become involved</p></li></ul><p>Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity s",
+      "published": "Wed, 16 Dec 2026 17:56:32 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha | Nick Ames",
+      "summary": "<p>Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future</p><p>On a stage in the outer reaches of Doha, Gianni&nbsp;Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time there was no <a href=\"https://www.",
+      "published": "Wed, 16 Dec 2026 20:00:11 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
+      "summary": "<ul><li><p>Old Trafford head coach becomes a racehorse part-owner </p></li><li><p>Ferguson fallout over horse began club’s precipitous slide</p></li></ul><p>Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as the club’s fans face up to the possibility that they will pr",
+      "published": "Wed, 16 Dec 2026 17:11:03 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -122,50 +152,9 @@
       "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
       "summary": "<ul><li><p>Fans will need extra subscription for Champions League</p></li><li><p>Skydance could show elite tournament on Channel 5</p></li></ul><p>TNT Sports will continue to broadcast the Premier League and Prem Rugby in the UK next season after <a href=\"https://www.theguardian.com/media/2026/jul/22/paramount-skydance",
       "published": "Wed, 16 Dec 2026 15:36:32 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
-      "summary": "<ul><li><p>Project rests on planning permission and finance</p></li><li><p>PIF prepared to sell up to a 25% stake to new investors</p></li></ul><p>Newcastle United have announced that moving to a new purpose-built stadium just north of St James’ Park is their “preferred direction of travel”.</p><p>The club believe this",
-      "published": "Wed, 16 Dec 2026 12:16:01 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
-      "summary": "<p>Businessman accused by 12 more women of sexual abuse or predatory behaviour during 80s and 90s, which he denies</p><p>Twelve more women have accused the West Ham United co-owner David Sullivan of sexual abuse or predatory behaviour.</p><p>The businessman is alleged to have engaged in an unwanted sex act with two wom",
-      "published": "Wed, 16 Dec 2026 12:14:21 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
-      "summary": "<p>Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>There was an air of inevitability about <a href=\"https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-repor",
-      "published": "Wed, 16 Dec 2026 08:00:32 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
-      "summary": "<p>Head coach on having to prove herself in a male-dominated world, going to Old Trafford as a fan in 2014 and overcoming a difficult start</p><p>There was one candidate who stood out unlike any other in the Catalan Football Federation’s Uefa Pro Licence coaching class of 2016-17. She recalls being the only woman on th",
-      "published": "Wed, 16 Dec 2026 08:00:32 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
-      "summary": "<p>As a third-tier club facing the modern day kings of the Carabao Cup, some old football truisms felt relevant to Bradford’s task: keep it tight, nothing silly early on, get through the opening 20 minutes unscathed. Yet the League One side’s trip to Manchester City was finished as a contest in the space of seven minut",
-      "published": "Tue, 15 Dec 2026 22:00:26 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:gre.1:401896749",
-      "league": "Greek Super League",
-      "kickoff_utc": "2026-12-16T17:00Z",
-      "home": "Atromitos",
-      "away": "AEK Athens",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:uefa.europa.conf:401915731",
       "league": "UEFA Conference League",
