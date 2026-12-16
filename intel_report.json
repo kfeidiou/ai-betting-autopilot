@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:51:58.441968+00:00",
+  "updated_at": "2026-12-16T12:46:56.885303+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,18 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "Newcastle United announce plan to build new stadium",
+      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "published": "Wed, 16 Dec 2026 12:24:05 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+      "published": "Wed, 16 Dec 2026 11:31:58 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
@@ -46,16 +58,40 @@
       "published": "Tue, 15 Dec 2026 22:00:03 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Prince William criticises football finance regulations",
-      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
-      "published": "Tue, 15 Dec 2026 20:35:36 GMT"
+      "source": "SkySports | News",
+      "title": "McIlroy to design 2031 Ryder Cup course in Spain",
+      "summary": "Rory McIlroy is set to work alongside esteemed golf course architect Gil Hanse to design the venue for the 2031 Ryder Cup.",
+      "published": "Wed, 16 Dec 2026 12:30:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Wed, 16 Dec 2026 06:44:05 GMT"
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Doets and Rock headline afternoon session",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 12:10:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Wilder 'doesn't want to accept retirement'",
+      "summary": "Deontay Wilder has suggested he will continue his boxing career despite a crushing loss to Martin Bakole in Cardiff.",
+      "published": "Wed, 16 Dec 2026 10:57:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
+      "summary": "Jurrien Timber has committed to a new Arsenal contract until 2031.",
+      "published": "Wed, 16 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Newcastle to explore development of new 'world-class' stadium",
+      "summary": "Newcastle have announced plans to build a new stadium to replace St James' Park.&#160;",
+      "published": "Wed, 16 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Bavuma back to lead South Africa vs England with Pretorius called up",
+      "summary": "South Africa have selected their team for the first Test against England at the Wanderers Stadium in Johannesburg, starting on Thursday live on Sky.",
+      "published": "Wed, 16 Dec 2026 09:10:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -70,46 +106,16 @@
       "published": "Wed, 16 Dec 2026 08:02:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Jokic vs Morant - NBA stars ejected after starting on-court brawl!",
-      "summary": "Nikola Jokic and Ja Morant were both ejected after getting in a tangle, fighting for on-court position, during Denver Nuggets' 120-111 win over the Portland Trail Blazers.",
-      "published": "Wed, 16 Dec 2026 07:28:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Khelif returns to boxing to win first bout since Olympic Games",
-      "summary": "Olympic champion Imane Khelif returned to action to win her first professional bout since the Paris Games in 2024.",
-      "published": "Wed, 16 Dec 2026 07:26:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Murray and Federer return to the court for Wawrinka's farewell - live on Sky",
-      "summary": "Andy Murray and Roger Federer return to action for Stan Wawrinka's farewell exhibition event - live on Sky Sports this Saturday night.",
-      "published": "Wed, 16 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Anderson: England losing 2-1 in South Africa would not be 'disastrous'",
-      "summary": "James Anderson told the Sky Sports Cricket Podcast that a 2-1 defeat for England against South Africa would not be \"disastrous\" as they embark on a Test series that will be \"much more difficult\" than next summer's home Ashes.",
-      "published": "Wed, 16 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Cummins ruled out of second New Zealand Test with shoulder injury",
-      "summary": "Australia captain Pat Cummins will miss the second Test against New Zealand after suffering a rotator cuff muscle strain in his right bowling shoulder.",
-      "published": "Wed, 16 Dec 2026 06:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Humphries: I've been denied 'dream final' with Littler",
-      "summary": "Luke Humphries admits he is disappointed that it is not possible he will potentially face Luke Littler in the final of the World Darts Championship.",
-      "published": "Tue, 08 Dec 2026 07:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
+      "summary": "<ul><li><p>Project rests on planning permission and finance</p></li><li><p>PIF prepared to sell up to a 25% stake to new investors</p></li></ul><p>Newcastle United have announced that moving to a new purpose-built stadium just north of St James’ Park is their “preferred direction of travel”.</p><p>The club believe this",
+      "published": "Wed, 16 Dec 2026 12:16:01 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
-      "summary": "<p>Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>There was an air of inevitability about <a href=\"https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-repor",
-      "published": "Wed, 16 Dec 2026 08:00:32 GMT"
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
+      "summary": "<p>Businessman accused by 12 more women of sexual abuse or predatory behaviour during 80s and 90s, which he denies</p><p>Twelve more women have accused the West Ham United co-owner David Sullivan of sexual abuse or predatory behaviour.</p><p>The businessman is alleged to have engaged in an unwanted sex act with two wom",
+      "published": "Wed, 16 Dec 2026 12:14:21 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,8 +125,8 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
-      "summary": "<p>Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible?</p><ul><li><p><a href=\"mailto:knowledge@theguardian.com\"><strong>Mail us</strong></a><strong> with all of your questions and answers</strong></p></li></ul><p><strong>“We all know about the <a ",
+      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
+      "summary": "<p>Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>There was an air of inevitability about <a href=\"https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-repor",
       "published": "Wed, 16 Dec 2026 08:00:32 GMT"
     },
     {
@@ -131,27 +137,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Diallo asks for Fifa electoral commission chair to step down over neutrality worries",
-      "summary": "<ul><li><p>Bruno Chiomento is longstanding associate of Infantino</p></li><li><p>Diallo letter calls for steps to guarantee fair election</p></li></ul><p>The Fifa presidential candidate Philippe Diallo has asked for the chair of the governing body’s ­electoral commission, Bruno Chiomento, to step down due to concerns a",
-      "published": "Tue, 15 Dec 2026 20:52:32 GMT"
+      "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
+      "summary": "<p>Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible?</p><ul><li><p><a href=\"mailto:knowledge@theguardian.com\"><strong>Mail us</strong></a><strong> with all of your questions and answers</strong></p></li></ul><p><strong>“We all know about the <a ",
+      "published": "Wed, 16 Dec 2026 08:00:32 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Rui Pinto to lose safe house after Portuguese authorities confirm end of protected status",
-      "summary": "<ul><li><p>Whistleblower had appealed against initial decision</p></li><li><p>He exposed financial wrongdoing at Manchester City</p></li></ul><p>Rui Pinto is to lose the protection afforded to him by the Portuguese authorities after 31 January after confirmation of a decision taken in September. The withdrawal of his p",
-      "published": "Tue, 15 Dec 2026 17:54:46 GMT"
+      "title": "Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+      "summary": "<p>The three-time MVP has put forth another fantastic season in North America, but other figures in the league have him beat in some highly specific areas</p><p>While some of MLS’s year-end awards felt like open competitions, Lionel Messi’s case for a third MVP award in a row was remarkably robust.</p><p>Even after mis",
+      "published": "Wed, 16 Dec 2026 09:00:34 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
       "summary": "<ul><li><p>Prince of Wales ‘frustrated’ by impact on Aston Villa</p></li><li><p>Sale of Jacob Ramsey to Newcastle was ‘bitter pill’</p></li></ul><p>The Prince of Wales has said Premier League financial rules are “not fit for purpose” and admitted to feeling “frustrated” by Aston Villa’s restrictions in the transfer mar",
       "published": "Tue, 15 Dec 2026 22:37:01 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-      "summary": "<ul><li><p>Fans throw stones and break windows as bus travels to stadium</p></li><li><p>Spanish champions shrug off trouble to win 3-0 and advance</p></li></ul><p>Barcelona’s team bus was attacked before their Copa del Rey last 32 game away to Real Zaragoza on Tuesday, with rival fans smashing windows by pelting bottle",
-      "published": "Tue, 15 Dec 2026 23:32:39 GMT"
     }
   ],
   "verified_fixtures": [
