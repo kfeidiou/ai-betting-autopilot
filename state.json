@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-16T08:51:58.441585+00:00",
+    "last_refresh": "2026-12-16T09:47:19.339257+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -120,7 +120,7 @@
           "match": "FC Midtjylland vs Hajduk Split",
           "market": "FC Midtjylland Win (1)",
           "odds": 1.72,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -131,7 +131,7 @@
           "match": "Pafos vs Heart of Midlothian",
           "market": "Pafos Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -142,7 +142,7 @@
           "match": "Red Star Belgrade vs Trabzonspor",
           "market": "Red Star Belgrade Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -170,7 +170,7 @@
           "match": "FC Nordsjælland vs KuPS Kuopio",
           "market": "Over 2.5 Goals",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -181,7 +181,7 @@
           "match": "KAA Gent vs SK Brann",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -192,7 +192,7 @@
           "match": "Ajax Amsterdam vs Getafe",
           "market": "Ajax Amsterdam Draw No Bet (1 DNB)",
           "odds": 1.58,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -203,7 +203,7 @@
           "match": "FC Lugano vs Sint-Truidense",
           "market": "FC Lugano Draw No Bet (1 DNB)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
