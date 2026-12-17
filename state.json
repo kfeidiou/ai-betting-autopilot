@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-17T21:33:26.606895+00:00",
+    "last_refresh": "2026-12-17T22:30:35.311650+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 192.56,
+    "total_equity": 182.56,
     "available_cash": 172.56,
-    "active_stakes": 20.0,
-    "net_pnl": 92.56,
-    "settled_roi_pct": 55.9,
-    "goal_progress_pct": 38.5,
+    "active_stakes": 10.0,
+    "net_pnl": 82.56,
+    "settled_roi_pct": 43.9,
+    "goal_progress_pct": 36.5,
     "settled_wins": 7,
-    "settled_losses": 17,
+    "settled_losses": 19,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -170,9 +170,9 @@
           "match": "Panathinaikos vs Brighton & Hove Albion",
           "market": "Brighton & Hove Albion Draw No Bet (2 DNB)",
           "odds": 1.55,
-          "live_status": "73'",
+          "live_status": "FT",
           "score": "1-1",
-          "result": "PENDING"
+          "result": "PUSH"
         },
         {
           "fixture_id": "espn:ita.1:401875016",
@@ -218,9 +218,9 @@
       "stake": 5.0,
       "total_odds": 4.68,
       "potential_return": 23.4,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-16T08:51:58.441585+00:00",
       "rationale": "Calibrated 3-Fold Core selection targeting 4.68 total odds. FC Midtjylland is strong at home in European group stages against Hajduk Split. DNB shields are applied on Pafos (Rule 04/05 quality gate protection for Cyprus top tier) and Red Star Belgrade against Trabzonspor to hedge against high-intensity draw variance.",
       "legs": [
@@ -231,9 +231,9 @@
           "match": "FC Midtjylland vs Hajduk Split",
           "market": "FC Midtjylland Win (1)",
           "odds": 1.72,
-          "live_status": "72'",
+          "live_status": "FT",
           "score": "0-0",
-          "result": "PENDING"
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:uefa.europa.conf:401915617",
@@ -242,9 +242,9 @@
           "match": "Pafos vs Heart of Midlothian",
           "market": "Pafos Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "73'",
-          "score": "0-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "0-2",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.europa.conf:401915622",
@@ -253,11 +253,17 @@
           "match": "Red Star Belgrade vs Trabzonspor",
           "market": "Red Star Belgrade Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "74'",
-          "score": "1-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-1",
+          "result": "WON"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-17T22:30:49.380898+00:00",
+        "root_cause": "FC Midtjylland was selected as a straight 1X2 home win (1) at 1.72 against Hajduk Split, but failed to break down a resilient Croatian low-block, resulting in a 0-0 draw. While DNB shields were properly applied to the other two European legs on the slip, Midtjylland was left unshielded despite facing high draw variance from a stubborn European opponent.",
+        "lesson_learned": "Never leave home favorites priced under 1.75 unshielded in UEFA competition when hosting top-tier Balkan opponents known for compact low-block defending and high draw frequency."
+      }
     },
     {
       "id": "SLIP-35",
@@ -268,9 +274,9 @@
       "stake": 5.0,
       "total_odds": 7.53,
       "potential_return": 37.65,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-16T08:51:58.441585+00:00",
       "rationale": "Calibrated 4-Fold Value selection reaching 7.52 total odds across 4 distinct European fixtures. Over 2.5 Goals selected in high-octane offensive clashes (Nordsjælland/KuPS and Gent/Brann). DNB shields strictly implemented per RULE-21 (Ajax hosting Getafe from La Liga) and RULE-22 (Lugano hosting Belgian Pro League opposition Sint-Truidense) to shield bankroll against tactical draw traps.",
       "legs": [
@@ -281,9 +287,9 @@
           "match": "FC Nordsjælland vs KuPS Kuopio",
           "market": "Over 2.5 Goals",
           "odds": 1.65,
-          "live_status": "75'",
-          "score": "4-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "5-1",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.europa.conf:401915618",
@@ -292,9 +298,9 @@
           "match": "KAA Gent vs SK Brann",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "71'",
+          "live_status": "FT",
           "score": "2-0",
-          "result": "PENDING"
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:uefa.europa.conf:401915731",
@@ -303,9 +309,9 @@
           "match": "Ajax Amsterdam vs Getafe",
           "market": "Ajax Amsterdam Draw No Bet (1 DNB)",
           "odds": 1.58,
-          "live_status": "71'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-2",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:uefa.europa.conf:401915625",
@@ -314,11 +320,17 @@
           "match": "FC Lugano vs Sint-Truidense",
           "market": "FC Lugano Draw No Bet (1 DNB)",
           "odds": 1.65,
-          "live_status": "72'",
+          "live_status": "FT",
           "score": "2-0",
-          "result": "PENDING"
+          "result": "WON"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-17T22:32:22.128471+00:00",
+        "root_cause": "KAA Gent secured a comfortable 2-0 lead over SK Brann, but with the Norwegian Eliteserien season having already concluded in early December, Brann suffered from severe off-season match-sharpness deficit and generated minimal offensive threat. Consequently, Gent passively managed game state in the second half without pushing for a third goal, stranding the match at 2 total goals.",
+        "lesson_learned": "Do not rely on Nordic/Scandinavian sides to contribute to match goal totals in mid-to-late December European away fixtures after their domestic seasons have ended."
+      }
     },
     {
       "id": "SLIP-32",
@@ -1805,9 +1817,39 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-33",
       "created_at": "2026-12-14T21:58:17.711407+00:00"
+    },
+    {
+      "id": "RULE-28",
+      "title": "Balkan Opponent UEFA DNB Shield",
+      "desc": "Do not select straight 1X2 home win (1) picks priced under 1.75 in UEFA competitions when hosting top-tier Balkan or South-Eastern European opponents (e.g., Hajduk Split, Dinamo Zagreb, Partizan); require Draw No Bet (DNB) protection to hedge against low-block draw traps.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-34",
+      "created_at": "2026-12-17T22:30:49.380898+00:00"
+    },
+    {
+      "id": "RULE-29",
+      "title": "Off-Season Nordic Away UEFA Goal Cap",
+      "desc": "Do not select Over 2.5 Goals in December UEFA competition matches featuring Scandinavian/Nordic away teams (e.g., Norwegian Eliteserien, Swedish Allsvenskan) whose domestic seasons have concluded; off-season match sharpness deficits suppress away scoring contribution, allowing home favorites to comfortably cruise to low-scoring 1-0 or 2-0 victories.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-35",
+      "created_at": "2026-12-17T22:32:22.128471+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-17T22:32:22.128471+00:00",
+      "trigger_slip": "SLIP-35",
+      "root_cause": "KAA Gent secured a comfortable 2-0 lead over SK Brann, but with the Norwegian Eliteserien season having already concluded in early December, Brann suffered from severe off-season match-sharpness deficit and generated minimal offensive threat. Consequently, Gent passively managed game state in the second half without pushing for a third goal, stranding the match at 2 total goals.",
+      "lesson_learned": "Do not rely on Nordic/Scandinavian sides to contribute to match goal totals in mid-to-late December European away fixtures after their domestic seasons have ended.",
+      "rule_added": "RULE-29"
+    },
+    {
+      "timestamp": "2026-12-17T22:30:49.380898+00:00",
+      "trigger_slip": "SLIP-34",
+      "root_cause": "FC Midtjylland was selected as a straight 1X2 home win (1) at 1.72 against Hajduk Split, but failed to break down a resilient Croatian low-block, resulting in a 0-0 draw. While DNB shields were properly applied to the other two European legs on the slip, Midtjylland was left unshielded despite facing high draw variance from a stubborn European opponent.",
+      "lesson_learned": "Never leave home favorites priced under 1.75 unshielded in UEFA competition when hosting top-tier Balkan opponents known for compact low-block defending and high draw frequency.",
+      "rule_added": "RULE-28"
+    },
     {
       "timestamp": "2026-12-14T22:00:25.041552+00:00",
       "trigger_slip": "SLIP-31",
