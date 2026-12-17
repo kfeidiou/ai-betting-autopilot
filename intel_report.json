@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:36:02.453734+00:00",
+  "updated_at": "2026-12-17T00:50:16.659434+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,18 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+      "published": "Wed, 16 Dec 2026 23:56:54 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+      "published": "Thu, 17 Dec 2026 00:20:59 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Fifa to revamp Peace Prize after Trump controversy",
@@ -23,9 +35,21 @@
     },
     {
       "source": "BBC Sport",
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+      "published": "Wed, 16 Dec 2026 17:57:44 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
       "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
       "published": "Wed, 16 Dec 2026 19:05:54 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+      "published": "Wed, 16 Dec 2026 23:24:15 GMT"
     },
     {
       "source": "BBC Sport",
@@ -34,88 +58,70 @@
       "published": "Wed, 16 Dec 2026 17:59:05 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
-      "published": "Wed, 16 Dec 2026 17:57:44 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Arsenal agree deal to appoint Cushing as manager",
-      "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-      "published": "Wed, 16 Dec 2026 17:22:44 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Man City will still qualify for Europe if they win EFL Cup",
-      "summary": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-      "published": "Wed, 16 Dec 2026 13:25:47 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-      "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-      "published": "Wed, 16 Dec 2026 16:05:17 GMT"
+      "source": "SkySports | News",
+      "title": "Papers: Man Utd make Dortmund defender prime January target",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "published": "Wed, 16 Dec 2026 23:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "WCL LIVE! Arsenal make it three, Chelsea and Man City ahead",
+      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
+      "summary": "Victor Munoz scored twice as Liverpool&#8217;s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
+      "published": "Wed, 16 Dec 2026 21:57:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
+      "summary": "Crystal Palace secured back-to-back victories for the first time since September as Quinten Timber's stunning strike sealed a 1-0 win over Sunderland and a place in the Carabao Cup semi-finals.",
+      "published": "Wed, 16 Dec 2026 21:36:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Palace latest: Have Eagles gained edge over Sunderland in battle of strugglers?",
       "summary": "",
-      "published": "Wed, 16 Dec 2026 19:00:00 GMT"
+      "published": "Wed, 16 Dec 2026 21:40:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Timber fires Palace in front vs Sunderland LIVE!",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 18:13:00 GMT"
+      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
+      "summary": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
+      "published": "Wed, 16 Dec 2026 22:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Munyua crashes out, Barney in action before Humphries",
+      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+      "summary": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
+      "published": "Wed, 16 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
+      "summary": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
+      "published": "Wed, 16 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Barney deflated despite win: 'Fans deserve a better Van Barneveld'",
       "summary": "",
       "published": "Wed, 16 Dec 2026 17:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Liverpool vs Bournemouth still level LIVE!",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 09:31:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Rock stunned by Gawlas in shock Ally Pally exit",
-      "summary": "Josh Rock's torrid second half of the year continued after a shock 3-1 defeat to Adam Gawlas and first-round exit at the World Darts Championship.",
-      "published": "Wed, 16 Dec 2026 16:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'What took you so long?!' - Rory relives retaining green jacket at Masters",
-      "summary": "Rory McIlroy revisits how he won the Masters for the second straight year at Augusta.",
-      "published": "Wed, 16 Dec 2026 19:55:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Ferrari announce 2027 car launch date and name",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 17:41:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
-      "summary": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
-      "published": "Wed, 16 Dec 2026 16:20:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "summary": "<p>Frustrations that had built up over several weeks were vented in 22&nbsp;­minutes at Anfield <a href=\"https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live\">as Liverpool reached the League Cup semi-finals</a> for a 21st time. Andoni Iraola’s former club Bournemo",
+      "published": "Wed, 16 Dec 2026 21:58:46 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
-      "summary": "<p>⚽ Carabao Cup updates from 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola\">Ekitiké’s return delayed</a> | <a href=\"mailto:scott.murray@theguardian.com\">E",
-      "published": "Wed, 16 Dec 2026 20:24:57 GMT"
+      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+      "summary": "<p>Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals.</p><p>Goals ",
+      "published": "Wed, 16 Dec 2026 22:02:35 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
-      "summary": "<p>⚽ Updates from 8pm GMT games as league stage concludes<br />⚽ <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026\">Top 100 players in the world</a> | <a href=\"https://www.theguardian.com/football/women-s-champions-league/table\">Live table</a> | <",
-      "published": "Wed, 16 Dec 2026 20:24:18 GMT"
+      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+      "summary": "<p>This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the l",
+      "published": "Wed, 16 Dec 2026 21:41:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,33 +131,27 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
+      "summary": "<ul><li><p>Mikel Arteta’s side had 102 injuries – 31 more than any side</p></li><li><p>Chelsea (71 injuries) and Liverpool (65) made up top three</p></li></ul><p>Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found.</p><p>Mikel Arteta’s side had 102 inj",
+      "published": "Wed, 16 Dec 2026 15:00:42 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Some football clubs have looked to profit from associated charities, report claims",
       "summary": "<ul><li><p>Concerns over charges to charities and transparency</p></li><li><p>Calls for independent regulator to become involved</p></li></ul><p>Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity s",
       "published": "Wed, 16 Dec 2026 17:56:32 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha | Nick Ames",
-      "summary": "<p>Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future</p><p>On a stage in the outer reaches of Doha, Gianni&nbsp;Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time there was no <a href=\"https://www.",
-      "published": "Wed, 16 Dec 2026 20:00:11 GMT"
+      "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
+      "summary": "<ul><li><p>Project rests on planning permission and finance</p></li><li><p>PIF prepared to sell up to a 25% stake to new investors</p></li></ul><p>Newcastle United have announced that moving to a new purpose‑­built stadium just north of St&nbsp;James’&nbsp;Park is their “preferred direction of travel”.</p><p>The club b",
+      "published": "Wed, 16 Dec 2026 12:16:01 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
       "summary": "<ul><li><p>Old Trafford head coach becomes a racehorse part-owner </p></li><li><p>Ferguson fallout over horse began club’s precipitous slide</p></li></ul><p>Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as the club’s fans face up to the possibility that they will pr",
       "published": "Wed, 16 Dec 2026 17:11:03 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Prince William gets royal with it as Aston Villa’s financial woes test his patience",
-      "summary": "<p>British monarchs and members of the royal family have long been expected to remain above politics and commercial disputes to preserve constitutional impartiality but they have repeatedly stuck their nebs into contentious institutions, policies and public debates. There was that time George IV blew public funds on an",
-      "published": "Wed, 16 Dec 2026 15:19:21 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
-      "summary": "<ul><li><p>Fans will need extra subscription for Champions League</p></li><li><p>Skydance could show elite tournament on Channel 5</p></li></ul><p>TNT Sports will continue to broadcast the Premier League and Prem Rugby in the UK next season after <a href=\"https://www.theguardian.com/media/2026/jul/22/paramount-skydance",
-      "published": "Wed, 16 Dec 2026 15:36:32 GMT"
     }
   ],
   "verified_fixtures": [
@@ -348,6 +348,138 @@
       "kickoff_utc": "2026-12-17T20:00Z",
       "home": "Universitatea Craiova",
       "away": "F.C. København",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880078",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-18T20:00Z",
+      "home": "West Bromwich Albion",
+      "away": "Sheffield United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ger.1:401884700",
+      "league": "Bundesliga",
+      "kickoff_utc": "2026-12-18T19:30Z",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ger.2:401885015",
+      "league": "2. Bundesliga",
+      "kickoff_utc": "2026-12-18T17:30Z",
+      "home": "1. FC Nürnberg",
+      "away": "VfL Osnabruck",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ger.2:401885012",
+      "league": "2. Bundesliga",
+      "kickoff_utc": "2026-12-18T17:30Z",
+      "home": "Energie Cottbus",
+      "away": "Holstein Kiel",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875016",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-18T17:30Z",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401874996",
+      "league": "Serie A",
+      "kickoff_utc": "2026-12-18T19:45Z",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899484",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-18T19:30Z",
+      "home": "Hellas Verona",
+      "away": "Cremonese",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ned.1:401875503",
+      "league": "Eredivisie",
+      "kickoff_utc": "2026-12-18T19:00Z",
+      "home": "Telstar",
+      "away": "Willem II",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878914",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-18T19:45Z",
+      "home": "Antwerp",
+      "away": "OH Leuven",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888363",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-18T17:00Z",
+      "home": "Amed SFK",
+      "away": "Goztepe",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888219",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-18T17:00Z",
+      "home": "Kasimpasa",
+      "away": "Fenerbahce",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:usa.1:401938809",
+      "league": "MLS",
+      "kickoff_utc": "2026-12-19T02:00Z",
+      "home": "Vancouver Whitecaps",
+      "away": "New England Revolution",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
