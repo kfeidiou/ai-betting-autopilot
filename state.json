@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-17T08:47:13.171024+00:00",
+    "last_refresh": "2026-12-17T09:43:12.922120+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -120,7 +120,7 @@
           "match": "Antwerp vs OH Leuven",
           "market": "Antwerp Win (1)",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -131,7 +131,7 @@
           "match": "Lecce vs Internazionale",
           "market": "Internazionale Win (2)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -142,7 +142,7 @@
           "match": "Kasimpasa vs Fenerbahce",
           "market": "Fenerbahce Win (2)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -170,7 +170,7 @@
           "match": "Panathinaikos vs Brighton & Hove Albion",
           "market": "Brighton & Hove Albion Draw No Bet (2 DNB)",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -181,7 +181,7 @@
           "match": "Frosinone vs Lazio",
           "market": "Lazio Draw No Bet (2 DNB)",
           "odds": 1.52,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -192,7 +192,7 @@
           "match": "West Bromwich Albion vs Sheffield United",
           "market": "West Bromwich Albion Draw No Bet (1 DNB)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -203,7 +203,7 @@
           "match": "Telstar vs Willem II",
           "market": "Willem II Draw No Bet (2 DNB)",
           "odds": 1.98,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
