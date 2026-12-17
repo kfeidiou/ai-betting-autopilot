@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-17T19:37:58.030770+00:00",
+    "last_refresh": "2026-12-17T20:32:48.924849+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -170,8 +170,8 @@
           "match": "Panathinaikos vs Brighton & Hove Albion",
           "market": "Brighton & Hove Albion Draw No Bet (2 DNB)",
           "odds": 1.55,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "32'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -231,8 +231,8 @@
           "match": "FC Midtjylland vs Hajduk Split",
           "market": "FC Midtjylland Win (1)",
           "odds": 1.72,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "32'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -242,8 +242,8 @@
           "match": "Pafos vs Heart of Midlothian",
           "market": "Pafos Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "32'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
@@ -253,8 +253,8 @@
           "match": "Red Star Belgrade vs Trabzonspor",
           "market": "Red Star Belgrade Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "32'",
+          "score": "0-0",
           "result": "PENDING"
         }
       ]
@@ -281,8 +281,8 @@
           "match": "FC Nordsjælland vs KuPS Kuopio",
           "market": "Over 2.5 Goals",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "32'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -292,8 +292,8 @@
           "match": "KAA Gent vs SK Brann",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "32'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -303,8 +303,8 @@
           "match": "Ajax Amsterdam vs Getafe",
           "market": "Ajax Amsterdam Draw No Bet (1 DNB)",
           "odds": 1.58,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "32'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -314,8 +314,8 @@
           "match": "FC Lugano vs Sint-Truidense",
           "market": "FC Lugano Draw No Bet (1 DNB)",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "32'",
+          "score": "2-0",
           "result": "PENDING"
         }
       ]

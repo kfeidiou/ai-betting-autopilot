@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:37:51.558449+00:00",
+  "updated_at": "2026-12-17T20:32:43.160160+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,39 +11,27 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Will Sheikh Mansour be forced to sell Man City?",
-      "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
-      "published": "Thu, 17 Dec 2026 09:55:54 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
       "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
       "published": "Thu, 17 Dec 2026 16:29:22 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "England's World Cup group stage TV picks revealed",
-      "summary": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
-      "published": "Thu, 17 Dec 2026 13:00:10 GMT"
+      "title": "Will Sheikh Mansour be forced to sell Man City?",
+      "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
+      "published": "Thu, 17 Dec 2026 09:55:54 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Rangers' Neil out for two months after operation",
-      "summary": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
-      "published": "Thu, 17 Dec 2026 14:20:42 GMT"
+      "title": "Ex-England star Ince charged with assaulting police officer",
+      "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
+      "published": "Thu, 17 Dec 2026 15:31:35 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Belgian FA considers legal action against Fifa over Balogun",
-      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-      "published": "Thu, 17 Dec 2026 11:05:43 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
-      "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
-      "published": "Thu, 17 Dec 2026 06:24:11 GMT"
+      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "summary": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
+      "published": "Thu, 17 Dec 2026 19:24:16 GMT"
     },
     {
       "source": "BBC Sport",
@@ -53,354 +41,120 @@
     },
     {
       "source": "BBC Sport",
-      "title": "The evolution of Arsenal - what is the next step for Arteta?",
-      "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
-      "published": "Thu, 17 Dec 2026 08:43:19 GMT"
+      "title": "Earps saves five penalties in London City shootout win",
+      "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+      "published": "Thu, 17 Dec 2026 10:06:15 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "England's World Cup group stage TV picks revealed",
+      "summary": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
+      "published": "Thu, 17 Dec 2026 13:00:10 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "published": "Thu, 17 Dec 2026 17:35:39 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Bakole signs with Zuffa Boxing: 'I will take over heavyweight division'",
-      "summary": "Martin Bakole has signed a multi-fight promotional deal with Zuffa Boxing and will box on <em>Sky Sports</em>.",
-      "published": "Thu, 17 Dec 2026 16:00:00 GMT"
+      "title": "Ince charged with assaulting police officer and motoring offences",
+      "summary": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
+      "published": "Thu, 17 Dec 2026 20:08:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "England collapse against Nortje-inspired South Africa after brilliant start",
-      "summary": "Stephen Fleming's tenure as England Test coach began with a day of two halves in Johannesburg as his side raced to 173-0 before slumping to 342-9 against South Africa after a stirring fightback led by ferocious six-wicket seamer Anrich Nortje.",
-      "published": "Thu, 17 Dec 2026 15:30:00 GMT"
+      "title": "Morocco fail with latest attempt to be crowned AFCON champions",
+      "summary": "",
+      "published": "Thu, 17 Dec 2026 18:58:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Ferrari receive 'lots of offers' to replace Vasseur",
-      "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking for.",
-      "published": "Wed, 16 Dec 2026 18:15:00 GMT"
+      "title": "World Darts Championship: Wattimena in action with Price to come later LIVE!",
+      "summary": "",
+      "published": "Thu, 17 Dec 2026 18:35:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "'Oh my goodness...he was horizontal!' - Bavuma's OUTRAGEOUS catch dismisses Archer!",
-      "summary": "Take a look at this sensational catch from Temba Bavuma, as he dismissed Jofra Archer during South Africa's first Test against England.",
-      "published": "Thu, 17 Dec 2026 15:27:00 GMT"
+      "title": "Tribe 'loved every minute' of Test debut - and wants photo of first-ball bruise",
+      "summary": "Surprise England debutant Asa Tribe said he \"loved every minute\" of his Test bow against South Africa in Johannesburg as the visitors' new era under head coach Stephen Fleming had a mixed start.",
+      "published": "Thu, 17 Dec 2026 16:33:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
-      "summary": "Chelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.",
-      "published": "Thu, 17 Dec 2026 14:14:00 GMT"
+      "title": "Tarkowski gives Everton lead at Fleetwood LIVE!",
+      "summary": "",
+      "published": "Thu, 17 Dec 2026 18:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Man Utd make contact with Al Nassr over defender Simakan",
-      "summary": "Manchester United have made initial contact with Saudi Arabian club Al Nassr regarding centre-back Mohamed Simakan.",
-      "published": "Thu, 17 Dec 2026 13:42:00 GMT"
+      "title": "Fury's manager believes he'll fight on and eyes AJ rematch",
+      "summary": "Tyson Fury&#8217;s manager Spencer Brown believes the British heavyweight will fight on and that a rematch with Anthony Joshua could be possible at Wembley next summer.",
+      "published": "Thu, 17 Dec 2026 18:20:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Suljovic squares up to Ally Pally wasp!",
-      "summary": "The legendary Ally Wasp makes his second appearance of the 2027 World Darts Championship as the wasp appeared to be bothering Mensur Suljovic.",
-      "published": "Thu, 17 Dec 2026 13:15:00 GMT"
+      "title": "Panathinaikos and Brighton both pushing for opener LIVE!",
+      "summary": "",
+      "published": "Thu, 17 Dec 2026 18:51:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Koepka, Korda headline PNC Championship, as Woods skips team event",
-      "summary": "Nelly Korda and Brooks Koepka will headline the field at this year's PNC Championship but Tiger Woods is not set to feature. Here's all you need to know about the annual family team event...",
-      "published": "Thu, 17 Dec 2026 13:28:00 GMT"
+      "title": "Aston Villa latest: 'PL financial rules not fit for purpose,' says Prince of Wales",
+      "summary": "",
+      "published": "Thu, 17 Dec 2026 17:22:00 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
-      "summary": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
-      "published": "Thu, 17 Dec 2026 08:04:34 EST"
+      "source": "Football | The Guardian",
+      "title": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
+      "summary": "<p>⚽ Carabao Cup updates from the 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton\">Fleetwood hunt another giantkilling</a> | <a href=\"mailto:michael.butler@theguardian.com\">Email Michael</a><br />⚽ <a href=\"https://www.theguardian",
+      "published": "Thu, 17 Dec 2026 20:22:56 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "Sullivan makes USWNT return for January camp, Macario left out",
-      "summary": "Midfielder Andi Sullivan will return to the United States team for the first time in over three years in January as head coach Emma Hayes searches for options in midfield ahead of the 2027 World Cup.",
-      "published": "Thu, 17 Dec 2026 11:17:37 EST"
+      "source": "Football | The Guardian",
+      "title": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live",
+      "summary": "<p>⚽ Updates from the 18-game finale (8pm GMT kick-offs)<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026\">The Football Daily awards</a> | <a href=\"mailto:sarah.rendell@theguardian.com\">Email S",
+      "published": "Thu, 17 Dec 2026 20:24:06 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "Belgium consider legal action over Balogun's World Cup ban reprieve",
-      "summary": "Belgium's football association is seeking \"external legal expertise\" as it continues to push for answers from FIFA over the Folarin Balogun case.",
-      "published": "Thu, 17 Dec 2026 11:17:37 EST"
+      "source": "Football | The Guardian",
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "summary": "<ul><li><p>Mikel Arteta would like to add another attacker</p></li><li><p>Leipzig ‘will keep Antonio beyond winter window’</p></li></ul><p>Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the J",
+      "published": "Thu, 17 Dec 2026 20:14:44 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "Orlando City hires Club América icon André Jardin to coach through 2030",
-      "summary": "Three-time Liga MX champion manager André Jardine was hired to coach MLS club Orlando City through 2030 on Thursday.",
-      "published": "Thu, 17 Dec 2026 11:17:37 EST"
+      "source": "Football | The Guardian",
+      "title": "Police called after masked man invades Bayern Munich’s training ground",
+      "summary": "<ul><li><p>He is barefoot and demands to speak to Joshua Kimmich</p></li><li><p>He ‘had a firelighter in his hand’ according to reports</p></li></ul><p>Police, fire services and an ambulance were at Bayern Munich’s training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to J",
+      "published": "Thu, 17 Dec 2026 18:33:56 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "Scholes backs Rooney on underperforming Man United players: 'Well past their best'",
-      "summary": "Paul Scholes says several Manchester United players are \"well past their best\" but believes Mauricio Pochettino's under-pressure side will have enough to avoid relegation from the Premier League.",
-      "published": "Thu, 17 Dec 2026 11:17:38 EST"
+      "source": "Football | The Guardian",
+      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+      "summary": "<p>Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role</p><p>And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporti",
+      "published": "Thu, 17 Dec 2026 17:00:43 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "Müller: Criticism of MLS not about pro-rel, just wants every game to 'matter'",
-      "summary": "Vancouver Whitecaps attacker Thomas Müller said Wednesday his criticism of MLS had nothing to do with a lack of promotion and relegation, but that he wished that every game mattered throughout the season.",
-      "published": "Thu, 17 Dec 2026 11:17:37 EST"
+      "source": "Football | The Guardian",
+      "title": "Paul Ince charged with assaulting a police officer and motoring offences",
+      "summary": "<ul><li><p>Former England captain arrested early on Wednesday</p></li><li><p>59-year-old bailed to appear in court on 15 February</p></li></ul><p>The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stoppe",
+      "published": "Thu, 17 Dec 2026 16:47:36 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa",
-      "summary": "Scott McTominay was sent off and left with a bloody lip after a fight with Fiorentina's Viery at the end of Napoli's penalty shootout loss in the Coppa Italia.",
-      "published": "Thu, 17 Dec 2026 11:17:37 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
-      "summary": "New England Revolution goalkeeper Matt Turner said he's going into MLS Cup against the Vancouver Whitecaps on Dec. 18 with a chip on his shoulder following the disappointment of not playing for the United States at the World Cup.",
-      "published": "Thu, 17 Dec 2026 11:17:37 EST"
+      "source": "Football | The Guardian",
+      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+      "summary": "<ul><li><p>Pacy Frenchman open to initial loan move</p></li><li><p>United blocked in bid to sign Jean-Philippe Mateta</p></li></ul><p>Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look like being thwarted in their attempt t",
+      "published": "Thu, 17 Dec 2026 10:25:31 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
       "summary": "<p>Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners</p><p>The last 10 minutes of the game at Selhurst Park <a href=\"https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-repor",
       "published": "Thu, 17 Dec 2026 13:00:38 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-      "summary": "<ul><li><p>Pacy Frenchman open to initial loan move</p></li><li><p>United blocked in bid to sign Jean-Philippe Mateta</p></li></ul><p>Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look set to be thwarted in their attempt to",
-      "published": "Thu, 17 Dec 2026 10:25:31 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
-      "summary": "<ul><li><p>Chief of global development may reassess after election</p></li><li><p>Wenger condemned World Cup sell-off project</p></li></ul><p>Arsène Wenger has agreed to stay on as Fifa’s chief of global development, despite a break clause in his contract at the end of this month, after making strong criticisms of <a h",
-      "published": "Thu, 17 Dec 2026 11:00:40 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "The Football Daily Christmas Awards 2026",
-      "summary": "<p><a href=\"https://www.theguardian.com/info/2016/jan/05/the-fiver-email-sign-up\"><strong>Give the one you love something special: a free Football Daily subscription. The gift that never starts giving</strong></a></p><p><strong>Welcome to the fifth Football Daily Christmas Awards.</strong> This is the bit where, in our",
-      "published": "Thu, 17 Dec 2026 11:30:40 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
-      "summary": "<p>The England Under-23 forward opens up on the aftermath of her operation and the journey back to the pitch</p><p>Stubborn. That is the word used by Lenna Gunning-Williams when asked what she learned about herself while recovering from brain surgery this year. Stubborn, but in the best way.</p><p>It is a good trait to",
-      "published": "Thu, 17 Dec 2026 12:10:37 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ten years of VAR in football: which decisions angered or delighted you?",
-      "summary": "<p>The video technology made its controversial debut in 2016. Which interventions from the last decade stand out?</p><p>A lot of things changed in 2016. Donald Trump was elected, the people of the United Kingdom voted to leave the European Union, and football fans experienced VAR for the first time. The technology was ",
-      "published": "Thu, 17 Dec 2026 12:45:44 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
-      "summary": "<p>Greece striker has overcome disciplinary issues to help side to third in the Premier League – and on Thursday he takes on his boyhood club’s bitter rivals Panathinaikos</p><p>Adapting to life in a new country is never easy, especially when you are a teenage striker who has arrived in the Premier League with the expe",
-      "published": "Thu, 17 Dec 2026 08:00:07 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
-      "summary": "<p>Cod Army roared side on to conquer Arsenal but on Thursday comes another big fish: Everton in the last eight</p><p>Training is winding down at Poolfoot Farm, the shooting drills are over, so Fleetwood’s head coach, Matt Lawlor, has turned the mobile disco back on. An Olivia Dean remix blurts out while half the balls",
-      "published": "Thu, 17 Dec 2026 08:00:08 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915731",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Ajax Amsterdam",
-      "away": "Getafe",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915627",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "AS Monaco",
-      "away": "Lincoln Red Imps",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915626",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Atalanta",
-      "away": "Mjällby AIF",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915623",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Borac Banja Luka",
-      "away": "Riga FC",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915614",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Braga",
-      "away": "Egnatia",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915615",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "CSKA Sofia",
-      "away": "FC Thun",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915625",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "FC Lugano",
-      "away": "Sint-Truidense",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915730",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "FC Midtjylland",
-      "away": "Hajduk Split",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915729",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "FC Nordsjælland",
-      "away": "KuPS Kuopio",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915624",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "FC Twente",
-      "away": "Kairat Almaty",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915619",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Inter D'Escaldes",
-      "away": "AGF",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915621",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Jablonec",
-      "away": "Iberia 1999",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915618",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "KAA Gent",
-      "away": "SK Brann",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915620",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Kauno Zalgiris",
-      "away": "SC Freiburg",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915617",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Pafos",
-      "away": "Heart of Midlothian",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915616",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Panathinaikos",
-      "away": "Brighton & Hove Albion",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915622",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Red Star Belgrade",
-      "away": "Trabzonspor",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:uefa.europa.conf:401915613",
-      "league": "UEFA Conference League",
-      "kickoff_utc": "2026-12-17T20:00Z",
-      "home": "Universitatea Craiova",
-      "away": "F.C. København",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.2:401880078",
       "league": "EFL Championship",
