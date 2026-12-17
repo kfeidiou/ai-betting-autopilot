@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:47:13.171635+00:00",
+  "updated_at": "2026-12-17T12:43:19.273417+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,27 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Will Sheikh Mansour be forced to sell Man City?",
+      "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
+      "published": "Thu, 17 Dec 2026 09:55:54 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+      "published": "Thu, 17 Dec 2026 11:05:43 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "The evolution of Arsenal - what is the next step for Arteta?",
       "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
       "published": "Thu, 17 Dec 2026 08:43:19 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Fletcher has 'lot of potential' despite lack of United minutes",
+      "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
+      "published": "Thu, 17 Dec 2026 12:03:43 GMT"
     },
     {
       "source": "BBC Sport",
@@ -23,9 +41,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Why Arsenal & Man City enter play-offs without fear",
-      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-      "published": "Thu, 17 Dec 2026 00:20:59 GMT"
+      "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos",
+      "summary": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh visitors on Thursday.",
+      "published": "Thu, 17 Dec 2026 10:51:38 GMT"
     },
     {
       "source": "BBC Sport",
@@ -40,22 +58,40 @@
       "published": "Thu, 17 Dec 2026 07:13:29 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-      "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
-      "published": "Wed, 16 Dec 2026 17:52:08 GMT"
+      "source": "SkySports | News",
+      "title": "Darts great George reveals backstory as he sells off amputated toe",
+      "summary": "Darts legend Bobby George has revealed how he came to have his amputated toe preserved in vodka for 27 years, with the two-time major winner now auctioning the body part off for charity.",
+      "published": "Thu, 17 Dec 2026 11:16:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "The Spurs player who returned four months after brain surgery",
-      "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-      "published": "Thu, 17 Dec 2026 07:59:07 GMT"
+      "source": "SkySports | News",
+      "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
+      "summary": "On a personal level, it was undoubtedly the crowning night of Sydie Peck's career so far.&#160;",
+      "published": "Thu, 17 Dec 2026 12:00:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Thu, 17 Dec 2026 06:28:04 GMT"
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Van Duijvenbode, Bunting in action",
+      "summary": "",
+      "published": "Thu, 17 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Wells: I hit rock bottom last season - now I'm as good as ever",
+      "summary": "By traditional footballing standards, Nahki Wells should be starting to wind down his career.",
+      "published": "Thu, 17 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
+      "summary": "Manchester United face a crucial January transfer window - which could define their Premier League survival.",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "New Zealand in control until Starc strikes for Australia",
+      "summary": "Tom Latham and Devon Conway scored half-centuries to give New Zealand a confident start before Mitchell Starc took wickets in consecutive overs to claw back some momentum for Australia in the evening session on the first day of the second Test.",
+      "published": "Thu, 17 Dec 2026 09:30:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,51 +101,27 @@
     },
     {
       "source": "SkySports | News",
-      "title": "'REMARKABLE!'- Rory almost makes hole in one… with his putter off the tee!",
+      "title": "'REMARKABLE!' - Rory almost makes hole in one… with his putter off the tee!",
       "summary": "Rory McIlroy nearly made a hole-in-one from 150 yards using a  putter off the tee during the 14-Club Challenge.",
       "published": "Thu, 17 Dec 2026 08:25:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Duckett makes fast start as England bat first vs South Africa LIVE!",
-      "summary": "",
-      "published": "Thu, 17 Dec 2026 06:55:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Papers: Man Utd make Dortmund defender prime January target",
-      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
-      "published": "Wed, 16 Dec 2026 23:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
-      "summary": "Victor Munoz scored twice as Liverpool&#8217;s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
-      "published": "Wed, 16 Dec 2026 21:57:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
-      "summary": "Crystal Palace secured back-to-back victories for the first time since September as Quinten Timber's stunning strike sealed a 1-0 win over Sunderland and a place in the Carabao Cup semi-finals.",
-      "published": "Wed, 16 Dec 2026 21:36:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Palace latest: Have Eagles gained edge over Sunderland in battle of strugglers?",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 21:40:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
-      "summary": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
-      "published": "Wed, 16 Dec 2026 22:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "The Football Daily Christmas Awards 2026",
+      "summary": "<p><a href=\"https://www.theguardian.com/info/2016/jan/05/the-fiver-email-sign-up\"><strong>Give the one you love something special: a free Football Daily subscription. The gift that never starts giving</strong></a></p><p><strong>Welcome to the fifth Football Daily Christmas Awards.</strong> This is the bit where, in our",
+      "published": "Thu, 17 Dec 2026 11:30:40 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
-      "summary": "<p>Cod Army roared side on to conquer Arsenal but on Thursday comes another big fish: Everton in the last eight</p><p>Training is winding down at Poolfoot Farm, the shooting drills are over, so Fleetwood’s head coach, Matt Lawlor, has turned the mobile disco back on. An Olivia Dean remix blurts out while half the balls",
-      "published": "Thu, 17 Dec 2026 08:00:08 GMT"
+      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+      "summary": "<ul><li><p>Chief of global development may reassess after election</p></li><li><p>Wenger condemned World Cup sell-off project</p></li></ul><p>Arsène Wenger has agreed to stay on as Fifa’s chief of global development, despite a break clause in his contract at the end of this month, after making strong criticisms of <a h",
+      "published": "Thu, 17 Dec 2026 11:00:40 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+      "summary": "<ul><li><p>Pacy Frenchman open to initial loan move</p></li><li><p>United blocked in bid to sign Jean-Philippe Mateta</p></li></ul><p>Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look set to be thwarted in their attempt to",
+      "published": "Thu, 17 Dec 2026 10:25:31 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,15 +131,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "summary": "<p>Frustrations that had built up over several weeks were vented in 22 minutes at Anfield <a href=\"https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live\">as Liverpool reached the League Cup semi-finals</a> for a 21st time. Andoni Iraola’s former club Bournemouth pi",
-      "published": "Wed, 16 Dec 2026 21:58:46 GMT"
+      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
+      "summary": "<p>Cod Army roared side on to conquer Arsenal but on Thursday comes another big fish: Everton in the last eight</p><p>Training is winding down at Poolfoot Farm, the shooting drills are over, so Fleetwood’s head coach, Matt Lawlor, has turned the mobile disco back on. An Olivia Dean remix blurts out while half the balls",
+      "published": "Thu, 17 Dec 2026 08:00:08 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "summary": "<p>This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the l",
-      "published": "Wed, 16 Dec 2026 21:41:46 GMT"
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "summary": "<p>Frustrations that had built up over several weeks were vented in 22 minutes at Anfield <a href=\"https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live\">as Liverpool reached the League Cup semi-finals</a> for a 21st time. Andoni Iraola’s former club Bournemouth pi",
+      "published": "Wed, 16 Dec 2026 21:58:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -140,18 +152,6 @@
       "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
       "summary": "<p>Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals.</p><p>Goals ",
       "published": "Wed, 16 Dec 2026 22:02:35 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
-      "summary": "<ul><li><p>Project rests on planning permission and finance</p></li><li><p>PIF prepared to sell up to a 25% stake to new investors</p></li></ul><p>Newcastle United have announced that moving to a new purpose‑­built stadium just north of St&nbsp;James’&nbsp;Park is their “preferred direction of travel”.</p><p>The club b",
-      "published": "Wed, 16 Dec 2026 12:16:01 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Some football clubs have looked to profit from associated charities, report claims",
-      "summary": "<ul><li><p>Concerns over charges to charities and transparency</p></li><li><p>Calls for independent regulator to become involved</p></li></ul><p>Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity s",
-      "published": "Wed, 16 Dec 2026 17:56:32 GMT"
     }
   ],
   "verified_fixtures": [
