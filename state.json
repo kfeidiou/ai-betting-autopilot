@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-17T07:54:15.241497+00:00",
+    "last_refresh": "2026-12-17T08:47:13.171024+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 18,
+    "current_cycle": 19,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 192.56,
-    "available_cash": 182.56,
-    "active_stakes": 10.0,
+    "available_cash": 172.56,
+    "active_stakes": 20.0,
     "net_pnl": 92.56,
     "settled_roi_pct": 55.9,
     "goal_progress_pct": 38.5,
@@ -98,6 +98,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-36",
+      "code": "#S36-1712A",
+      "cycle": 19,
+      "eet_date": "2026-12-17",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.49,
+      "potential_return": 22.45,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-17T08:47:13.171024+00:00",
+      "rationale": "Core 3-Fold accumulator selecting high-probability, high-liquidity top-tier European fixtures. Antwerp at home in Belgian Pro League provide strong offensive leverage. Inter and Fenerbahce possess superior squad depth and tactical quality away from home, avoiding post-European traps and maintaining strict compliance with Rule 8, 12, 13, and 16.",
+      "legs": [
+        {
+          "fixture_id": "espn:bel.1:401878914",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-18T19:45Z",
+          "match": "Antwerp vs OH Leuven",
+          "market": "Antwerp Win (1)",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ita.1:401874996",
+          "league": "Serie A",
+          "kickoff": "2026-12-18T19:45Z",
+          "match": "Lecce vs Internazionale",
+          "market": "Internazionale Win (2)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:tur.1:401888219",
+          "league": "Turkish Süper Lig",
+          "kickoff": "2026-12-18T17:00Z",
+          "match": "Kasimpasa vs Fenerbahce",
+          "market": "Fenerbahce Win (2)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-37",
+      "code": "#S37-1712B",
+      "cycle": 19,
+      "eet_date": "2026-12-17",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.16,
+      "potential_return": 40.8,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-17T08:47:13.171024+00:00",
+      "rationale": "Value 4-Fold accumulator leveraging Draw No Bet (DNB) shields across high-variance away fixtures and second-tier league encounters. West Bromwich Albion in EFL Championship receives mandatory DNB protection under RULE-27. Brighton, Lazio, and Willem II away selections are fully shielded via DNB to negate draw risk in dense schedule windows.",
+      "legs": [
+        {
+          "fixture_id": "espn:uefa.europa.conf:401915616",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-17T20:00Z",
+          "match": "Panathinaikos vs Brighton & Hove Albion",
+          "market": "Brighton & Hove Albion Draw No Bet (2 DNB)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ita.1:401875016",
+          "league": "Serie A",
+          "kickoff": "2026-12-18T17:30Z",
+          "match": "Frosinone vs Lazio",
+          "market": "Lazio Draw No Bet (2 DNB)",
+          "odds": 1.52,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401880078",
+          "league": "EFL Championship",
+          "kickoff": "2026-12-18T20:00Z",
+          "match": "West Bromwich Albion vs Sheffield United",
+          "market": "West Bromwich Albion Draw No Bet (1 DNB)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ned.1:401875503",
+          "league": "Eredivisie",
+          "kickoff": "2026-12-18T19:00Z",
+          "match": "Telstar vs Willem II",
+          "market": "Willem II Draw No Bet (2 DNB)",
+          "odds": 1.98,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-34",
       "code": "#S34-1612A",

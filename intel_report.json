@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:40:33.550622+00:00",
+  "updated_at": "2026-12-17T08:47:13.171635+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,12 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "The evolution of Arsenal - what is the next step for Arteta?",
+      "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
+      "published": "Thu, 17 Dec 2026 08:43:19 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
@@ -23,39 +29,51 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Fifa to revamp Peace Prize after Trump controversy",
-      "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-      "published": "Wed, 16 Dec 2026 16:06:39 GMT"
+      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "published": "Thu, 17 Dec 2026 06:24:11 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Newcastle United announce plan to build new stadium",
-      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-      "published": "Wed, 16 Dec 2026 13:03:29 GMT"
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+      "published": "Thu, 17 Dec 2026 07:13:29 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
-      "published": "Wed, 16 Dec 2026 17:57:44 GMT"
+      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+      "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
+      "published": "Wed, 16 Dec 2026 17:52:08 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-      "published": "Wed, 16 Dec 2026 19:05:54 GMT"
+      "title": "The Spurs player who returned four months after brain surgery",
+      "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+      "published": "Thu, 17 Dec 2026 07:59:07 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-      "published": "Wed, 16 Dec 2026 23:24:15 GMT"
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Thu, 17 Dec 2026 06:28:04 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Watford owner Pozzo in talks to sell Championship club",
-      "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-      "published": "Wed, 16 Dec 2026 17:59:05 GMT"
+      "source": "SkySports | News",
+      "title": "Wright ready to prove doubters wrong vs Coates at Worlds",
+      "summary": "For many, Peter Wright enters his round-one match at the World Darts Championship against Henry Coates as the underdog, but 'Snakebite' will be more than happy to prove the doubters wrong.",
+      "published": "Thu, 17 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'REMARKABLE!'- Rory almost makes hole in one… with his putter off the tee!",
+      "summary": "Rory McIlroy nearly made a hole-in-one from 150 yards using a  putter off the tee during the 14-Club Challenge.",
+      "published": "Thu, 17 Dec 2026 08:25:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Duckett makes fast start as England bat first vs South Africa LIVE!",
+      "summary": "",
+      "published": "Thu, 17 Dec 2026 06:55:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -88,34 +106,22 @@
       "published": "Wed, 16 Dec 2026 22:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
-      "summary": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
-      "published": "Wed, 16 Dec 2026 22:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
+      "summary": "<p>Cod Army roared side on to conquer Arsenal but on Thursday comes another big fish: Everton in the last eight</p><p>Training is winding down at Poolfoot Farm, the shooting drills are over, so Fleetwood’s head coach, Matt Lawlor, has turned the mobile disco back on. An Olivia Dean remix blurts out while half the balls",
+      "published": "Thu, 17 Dec 2026 08:00:08 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
-      "summary": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
-      "published": "Wed, 16 Dec 2026 22:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Barney deflated despite win: 'Fans deserve a better Van Barneveld'",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 17:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
+      "summary": "<p>Greece striker has overcome disciplinary issues to help side to third in the Premier League – and on Thursday he takes on his boyhood club’s bitter rivals Panathinaikos</p><p>Adapting to life in a new country is never easy, especially when you are a teenage striker who has arrived in the Premier League with the expe",
+      "published": "Thu, 17 Dec 2026 08:00:07 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "summary": "<p>Frustrations that had built up over several weeks were vented in 22&nbsp;­minutes at Anfield <a href=\"https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live\">as Liverpool reached the League Cup semi-finals</a> for a 21st time. Andoni Iraola’s former club Bournemo",
+      "summary": "<p>Frustrations that had built up over several weeks were vented in 22 minutes at Anfield <a href=\"https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live\">as Liverpool reached the League Cup semi-finals</a> for a 21st time. Andoni Iraola’s former club Bournemouth pi",
       "published": "Wed, 16 Dec 2026 21:58:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-      "summary": "<p>Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals.</p><p>Goals ",
-      "published": "Wed, 16 Dec 2026 22:02:35 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,15 +137,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
-      "summary": "<ul><li><p>Mikel Arteta’s side had 102 injuries – 31 more than any side</p></li><li><p>Chelsea (71 injuries) and Liverpool (65) made up top three</p></li></ul><p>Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found.</p><p>Mikel Arteta’s side had 102 inj",
-      "published": "Wed, 16 Dec 2026 15:00:42 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Some football clubs have looked to profit from associated charities, report claims",
-      "summary": "<ul><li><p>Concerns over charges to charities and transparency</p></li><li><p>Calls for independent regulator to become involved</p></li></ul><p>Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity s",
-      "published": "Wed, 16 Dec 2026 17:56:32 GMT"
+      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+      "summary": "<p>Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals.</p><p>Goals ",
+      "published": "Wed, 16 Dec 2026 22:02:35 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -149,9 +149,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
-      "summary": "<ul><li><p>Old Trafford head coach becomes a racehorse part-owner </p></li><li><p>Ferguson fallout over horse began club’s precipitous slide</p></li></ul><p>Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as the club’s fans face up to the possibility that they will pr",
-      "published": "Wed, 16 Dec 2026 17:11:03 GMT"
+      "title": "Some football clubs have looked to profit from associated charities, report claims",
+      "summary": "<ul><li><p>Concerns over charges to charities and transparency</p></li><li><p>Calls for independent regulator to become involved</p></li></ul><p>Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity s",
+      "published": "Wed, 16 Dec 2026 17:56:32 GMT"
     }
   ],
   "verified_fixtures": [
