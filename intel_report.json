@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:48:44.292704+00:00",
+  "updated_at": "2026-12-18T12:44:39.787322+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -17,15 +17,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-      "published": "Thu, 17 Dec 2026 22:30:26 GMT"
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "published": "Fri, 18 Dec 2026 09:15:33 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Vrancken's Hearts keep believing to secure landmark win",
-      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
-      "published": "Thu, 17 Dec 2026 23:14:55 GMT"
+      "title": "Man Utd boss Pochettino happy with Rashford talks",
+      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "published": "Fri, 18 Dec 2026 11:52:33 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+      "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
+      "published": "Fri, 18 Dec 2026 10:22:59 GMT"
     },
     {
       "source": "BBC Sport",
@@ -41,75 +47,117 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Man Utd target defender Simakan - Friday's gossip",
-      "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
-      "published": "Thu, 17 Dec 2026 21:24:52 GMT"
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "published": "Thu, 17 Dec 2026 22:30:26 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-      "published": "Thu, 17 Dec 2026 16:29:22 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Fri, 18 Dec 2026 06:31:14 GMT"
+      "title": "Why the Scottish Premiership is Europe's most entertaining league",
+      "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+      "published": "Fri, 18 Dec 2026 10:04:51 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Sherrock: I'm more determined, motivated and confident ahead of Worlds",
-      "summary": "Fallon Sherrock says she is feeling \"more determined, motivated and confident\" ahead of her World Championship first-round clash with Keane Barry at Alexandra Palace on Friday.",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+      "title": "'The Man Utd of the NFL?' How Dallas prepared Durde for Super Bowl success",
+      "summary": "There are few fish bowls in world sport burdened with quite as much unyielding pressure, attention or expectation than that of the Dallas Cowboys. It can make or break careers. In the case of Aden Durde, it would shape Super Bowl glory.",
+      "published": "Fri, 18 Dec 2026 12:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "South Africa begin reply to England's 372 all out in first Test LIVE!",
+      "title": "Spurs latest: 'No regrets over Lankshear sale but reunion possible'",
       "summary": "",
-      "published": "Fri, 18 Dec 2026 07:30:00 GMT"
+      "published": "Fri, 18 Dec 2026 12:20:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "49ers @ Chargers - NFL highlights",
-      "summary": "Highlights of the San Francisco 49ers against the Los Angeles Chargers from Week 15 of the NFL season.",
-      "published": "Fri, 18 Dec 2026 06:06:00 GMT"
+      "title": "Play Super 6 this weekend to win £250,000!",
+      "summary": "",
+      "published": "Tue, 01 Dec 2026 13:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Fitzpatrick over Scheffler?! Have your say on golf's 2026 highlights",
-      "summary": "Golf has seen historic displays, comeback victories and some memorable storylines over the past 12 months, but what have the been the best moments of the year?",
-      "published": "Fri, 18 Dec 2026 06:00:00 GMT"
+      "title": "Palace latest: 'Impossible' to let Mateta leave, says Merson",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Mardle: Price will be 'livid' after shock defeat to Smith",
-      "summary": "<em>Sky Sports Darts</em>' Wayne Mardle says Gerwyn Price will be \"livid\" after his shock defeat to Raymond Smith in the first round of the World Championship.",
-      "published": "Fri, 18 Dec 2026 06:00:00 GMT"
+      "title": "World Darts Championship LIVE! Wright vs Coates headlines Friday afternoon",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-      "summary": "The top stories and transfer rumours from Friday's newspapers...",
-      "published": "Thu, 17 Dec 2026 23:52:00 GMT"
+      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season",
+      "summary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
-      "summary": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
+      "summary": "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year.",
+      "published": "Thu, 17 Dec 2026 12:23:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Price suffers SHOCK defeat to unseeded Smith!",
-      "summary": "Highlights of the first-round match between Gerwyn Price and Raymond Smith in the World Darts Championship.",
-      "published": "Thu, 17 Dec 2026 22:31:00 GMT"
+      "title": "Ferrari announce exit of second senior figure after Vasseur",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
+      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
+      "published": "Fri, 18 Dec 2026 03:50:02 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Pochettino: Transfers not 'the only way' to save Man United",
+      "summary": "Mauricio Pochettino has insisted that spending heavily in January is not the only way to save Manchester United from relegation.",
+      "published": "Fri, 18 Dec 2026 06:46:54 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+      "summary": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
+      "published": "Fri, 18 Dec 2026 06:46:53 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "After seeing NFL in Spain, LaLiga wants beer ban lifted at venues",
+      "summary": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
+      "published": "Fri, 18 Dec 2026 06:46:54 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Tevez: 'Special' Messi told me 'I'll be there' for farewell",
+      "summary": "Carlos Tevez is deeply touched that Lionel Messi wants to take part in his farewell match.",
+      "published": "Fri, 18 Dec 2026 06:46:53 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'",
+      "summary": "Endrick has confirmed that he wants to leave Real Madrid this January, with the young forward saying he wants \"to get minutes\" and has \"faith\" that his situation will be resolved in the upcoming transfer window.",
+      "published": "Fri, 18 Dec 2026 06:46:53 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "USWNT's Swanson signs 'landmark' high impact player deal with Chicago",
+      "summary": "Forward Mallory Swanson signed a new contract with the Chicago Stars FC through 2029 to become the team's first signing under the NWSL's High Impact Player rule.",
+      "published": "Fri, 18 Dec 2026 06:46:53 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
+      "summary": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
+      "published": "Fri, 18 Dec 2026 06:46:54 EST"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "<p>Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa</p><p>It might be instructive to hear the views of Newcastle’s away fans on the <a href=\"https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park\"",
-      "published": "Fri, 18 Dec 2026 00:01:51 GMT"
+      "title": "Women’s Champions League draw; Endrick wants to leave Madrid; Maresca on City transfer business: football – live",
+      "summary": "<p>⚽ News and previews heading into the weekend’s action<br />⚽ <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend\">Premier League: 10 things to look out for</a> | <a href=\"mailto:Barry.Glendenning@theguardian.com\">Mail Barry</a></p><p><strong>The Manchester ",
+      "published": "Fri, 18 Dec 2026 12:29:53 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,6 +179,18 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "<p>Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa</p><p>It might be instructive to hear the views of away fans on Newcastle’s <a href=\"https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park\">pro",
+      "published": "Fri, 18 Dec 2026 00:01:51 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+      "summary": "<p>The revitalized winger has been at the heart of the New England Revolution’s inspired run to their first MLS Cup final since 2014</p><p>Upon signing with the New England Revolution this summer, Jack Harrison stated his hopes to add the team to the Boston area’s stable of title-winners. Surely he couldn’t have expect",
+      "published": "Fri, 18 Dec 2026 09:00:03 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
       "summary": "<p>Brighton qualify for the last 16, while Hearts finish 24th to make the playoffs</p><p><strong>The Conference League</strong> is not the only bit of football happening this evening, Fleetwood Town are taking on Everton in an EFL Cup quarter-final. You can keep up to date:</p><p><strong>Kuopion Palloseura (KuPS)</stro",
       "published": "Thu, 17 Dec 2026 22:22:46 GMT"
@@ -140,18 +200,6 @@
       "title": "Paul Ince charged with assaulting a police officer and motoring offences",
       "summary": "<ul><li><p>Former England captain arrested early on Wednesday</p></li><li><p>59-year-old bailed to appear in court on 15 February</p></li></ul><p>The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stoppe",
       "published": "Thu, 17 Dec 2026 16:47:36 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "summary": "<ul><li><p>Mikel Arteta would like to add another attacker</p></li><li><p>Leipzig ‘will keep Antonio beyond winter window’</p></li></ul><p>Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the J",
-      "published": "Thu, 17 Dec 2026 20:14:44 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-      "summary": "<ul><li><p>Pacy Frenchman open to initial loan move</p></li><li><p>United blocked in bid to sign Jean-Philippe Mateta</p></li></ul><p>Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look like being thwarted in their attempt t",
-      "published": "Thu, 17 Dec 2026 10:25:31 GMT"
     }
   ],
   "verified_fixtures": [
