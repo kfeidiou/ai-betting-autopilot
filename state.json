@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-18T17:31:21.291265+00:00",
+    "last_refresh": "2026-12-18T18:39:57.176904+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -253,7 +253,7 @@
           "match": "Kasimpasa vs Fenerbahce",
           "market": "Fenerbahce Win (2)",
           "odds": 1.65,
-          "live_status": "29'",
+          "live_status": "81'",
           "score": "0-0",
           "result": "PENDING"
         }
@@ -292,8 +292,8 @@
           "match": "Frosinone vs Lazio",
           "market": "Lazio Draw No Bet (2 DNB)",
           "odds": 1.52,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "50'",
+          "score": "0-3",
           "result": "PENDING"
         },
         {
