@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-18T08:48:44.292197+00:00",
+    "last_refresh": "2026-12-18T09:42:44.959716+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -120,7 +120,7 @@
           "match": "AFC Bournemouth vs Coventry City",
           "market": "AFC Bournemouth Win (1)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -131,7 +131,7 @@
           "match": "Bayer Leverkusen vs Eintracht Frankfurt",
           "market": "Over 2.5 Goals",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -142,7 +142,7 @@
           "match": "FC Utrecht vs Heerenveen",
           "market": "FC Utrecht Win (1)",
           "odds": 1.72,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -170,7 +170,7 @@
           "match": "Sevilla vs Racing Santander",
           "market": "Sevilla Win (1)",
           "odds": 1.7,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -181,7 +181,7 @@
           "match": "RB Leipzig vs Borussia Dortmund",
           "market": "Over 2.5 Goals",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -192,7 +192,7 @@
           "match": "Leeds United vs Fulham",
           "market": "Leeds United Draw No Bet (1 DNB)",
           "odds": 1.7,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -203,7 +203,7 @@
           "match": "Barcelona vs Real Sociedad",
           "market": "Barcelona Win (1)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
