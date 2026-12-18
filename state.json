@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-18T18:39:57.176904+00:00",
+    "last_refresh": "2026-12-18T19:39:57.180128+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 182.56,
+    "total_equity": 177.56,
     "available_cash": 162.56,
-    "active_stakes": 20.0,
-    "net_pnl": 82.56,
-    "settled_roi_pct": 43.9,
-    "goal_progress_pct": 36.5,
+    "active_stakes": 15.0,
+    "net_pnl": 77.56,
+    "settled_roi_pct": 38.6,
+    "goal_progress_pct": 35.5,
     "settled_wins": 7,
-    "settled_losses": 19,
+    "settled_losses": 20,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -218,9 +218,9 @@
       "stake": 5.0,
       "total_odds": 4.49,
       "potential_return": 22.45,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-17T08:47:13.171024+00:00",
       "rationale": "Core 3-Fold accumulator selecting high-probability, high-liquidity top-tier European fixtures. Antwerp at home in Belgian Pro League provide strong offensive leverage. Inter and Fenerbahce possess superior squad depth and tactical quality away from home, avoiding post-European traps and maintaining strict compliance with Rule 8, 12, 13, and 16.",
       "legs": [
@@ -253,11 +253,17 @@
           "match": "Kasimpasa vs Fenerbahce",
           "market": "Fenerbahce Win (2)",
           "odds": 1.65,
-          "live_status": "81'",
+          "live_status": "FT",
           "score": "0-0",
-          "result": "PENDING"
+          "result": "LOST"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-18T19:40:03.009144+00:00",
+        "root_cause": "Fenerbahce dominated possession against Kasimpasa but was frustrated by a resolute defensive low-block in an Istanbul city matchup, ending in a 0-0 deadlock. Relying on a straight 1X2 Away Win (2) at 1.65 in the Turkish Süper Lig exposed the slip to severe draw variance inherent to away trips in volatile domestic leagues.",
+        "lesson_learned": "Avoid unhedged straight Away Win (2) selections on away favorites in high-draw, high-friction environments like the Turkish Süper Lig unless Draw No Bet (DNB) protection is applied."
+      }
     },
     {
       "id": "SLIP-37",
@@ -292,9 +298,9 @@
           "match": "Frosinone vs Lazio",
           "market": "Lazio Draw No Bet (2 DNB)",
           "odds": 1.52,
-          "live_status": "50'",
-          "score": "0-3",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-6",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.2:401880078",
@@ -314,8 +320,8 @@
           "match": "Telstar vs Willem II",
           "market": "Willem II Draw No Bet (2 DNB)",
           "odds": 1.98,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "39'",
+          "score": "2-0",
           "result": "PENDING"
         }
       ]
@@ -1944,9 +1950,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-35",
       "created_at": "2026-12-17T22:32:22.128471+00:00"
+    },
+    {
+      "id": "RULE-30",
+      "title": "Turkish Süper Lig Away Favorite DNB Shield",
+      "desc": "Do not select straight 1X2 away win (2) picks priced above 1.50 in Turkish Süper Lig fixtures; require Draw No Bet (DNB) or Double Chance protection to hedge against high-frequency defensive draws in volatile away environments.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-36",
+      "created_at": "2026-12-18T19:40:03.009144+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-18T19:40:03.009144+00:00",
+      "trigger_slip": "SLIP-36",
+      "root_cause": "Fenerbahce dominated possession against Kasimpasa but was frustrated by a resolute defensive low-block in an Istanbul city matchup, ending in a 0-0 deadlock. Relying on a straight 1X2 Away Win (2) at 1.65 in the Turkish Süper Lig exposed the slip to severe draw variance inherent to away trips in volatile domestic leagues.",
+      "lesson_learned": "Avoid unhedged straight Away Win (2) selections on away favorites in high-draw, high-friction environments like the Turkish Süper Lig unless Draw No Bet (DNB) protection is applied.",
+      "rule_added": "RULE-30"
+    },
     {
       "timestamp": "2026-12-17T22:32:22.128471+00:00",
       "trigger_slip": "SLIP-35",
