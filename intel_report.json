@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:44:39.787322+00:00",
+  "updated_at": "2026-12-18T16:32:02.719414+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-      "published": "Fri, 18 Dec 2026 08:13:49 GMT"
+      "title": "Man Utd boss Pochettino happy with Rashford talks",
+      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "published": "Fri, 18 Dec 2026 11:52:33 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Irritated & angry' - Frank rants about Palace's schedule",
+      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule and arrived at Friday's news conference armed with sheets of A4 paper to make his point.",
+      "published": "Fri, 18 Dec 2026 16:30:08 GMT"
     },
     {
       "source": "BBC Sport",
@@ -23,9 +29,27 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Man Utd boss Pochettino happy with Rashford talks",
-      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-      "published": "Fri, 18 Dec 2026 11:52:33 GMT"
+      "title": "Football regulator opens investigation into Hull City",
+      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "published": "Fri, 18 Dec 2026 16:13:06 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Arsenal to face PSG in Champions League play-off",
+      "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+      "published": "Fri, 18 Dec 2026 12:57:18 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Eustace wants openness and honesty around Derby takeover",
+      "summary": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
+      "published": "Fri, 18 Dec 2026 15:53:47 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+      "published": "Fri, 18 Dec 2026 08:13:49 GMT"
     },
     {
       "source": "BBC Sport",
@@ -34,28 +58,40 @@
       "published": "Fri, 18 Dec 2026 10:22:59 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-      "published": "Thu, 17 Dec 2026 17:35:39 GMT"
+      "source": "SkySports | News",
+      "title": "England build huge lead after pace attack rips through South Africa",
+      "summary": "An outstanding bowling display put England in a dominant position in the first Test against South Africa in Johannesburg, with the tourists building a huge 310-run lead by stumps on day two, with eight second-innings wickets remaining.",
+      "published": "Fri, 18 Dec 2026 15:51:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Brazil striker Endrick wants to leave Real Madrid",
-      "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
-      "published": "Fri, 18 Dec 2026 08:02:40 GMT"
+      "source": "SkySports | News",
+      "title": "England in control after South Africa bowled out for 150",
+      "summary": "Highlights from day two of the first test between South Africa and England.",
+      "published": "Fri, 18 Dec 2026 15:53:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-      "published": "Thu, 17 Dec 2026 22:30:26 GMT"
+      "source": "SkySports | News",
+      "title": "Everton latest: Hackney faces late fitness test before Forest trip",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 14:25:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Why the Scottish Premiership is Europe's most entertaining league",
-      "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-      "published": "Fri, 18 Dec 2026 10:04:51 GMT"
+      "source": "SkySports | News",
+      "title": "Usyk: Fury didn't box against AJ like he did against me. What happened?",
+      "summary": "Oleksandr Usyk has condemned Tyson Fury&#8217;s performance against Anthony Joshua, but has &#8220;no problem&#8221; fighting his old rival once again.",
+      "published": "Fri, 18 Dec 2026 15:15:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Arsenal latest: Man Utd too good to go down, says Arteta",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 13:55:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
+      "summary": "Arsenal will play PSG and Manchester City will face Benfica in the Women's Champions League knockout play-offs - with Andree Jeglertz's side potentially meeting Barcelona in the quarter-finals.",
+      "published": "Fri, 18 Dec 2026 12:35:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,105 +101,39 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Spurs latest: 'No regrets over Lankshear sale but reunion possible'",
-      "summary": "",
-      "published": "Fri, 18 Dec 2026 12:20:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Play Super 6 this weekend to win £250,000!",
-      "summary": "",
-      "published": "Tue, 01 Dec 2026 13:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Palace latest: 'Impossible' to let Mateta leave, says Merson",
-      "summary": "",
-      "published": "Fri, 18 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Wright vs Coates headlines Friday afternoon",
-      "summary": "",
-      "published": "Fri, 18 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season",
-      "summary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
-      "published": "Fri, 18 Dec 2026 11:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
-      "summary": "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year.",
-      "published": "Thu, 17 Dec 2026 12:23:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Ferrari announce exit of second senior figure after Vasseur",
-      "summary": "",
-      "published": "Fri, 18 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
-      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-      "published": "Fri, 18 Dec 2026 03:50:02 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Pochettino: Transfers not 'the only way' to save Man United",
-      "summary": "Mauricio Pochettino has insisted that spending heavily in January is not the only way to save Manchester United from relegation.",
-      "published": "Fri, 18 Dec 2026 06:46:54 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-      "summary": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
-      "published": "Fri, 18 Dec 2026 06:46:53 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "After seeing NFL in Spain, LaLiga wants beer ban lifted at venues",
-      "summary": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
-      "published": "Fri, 18 Dec 2026 06:46:54 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Tevez: 'Special' Messi told me 'I'll be there' for farewell",
-      "summary": "Carlos Tevez is deeply touched that Lionel Messi wants to take part in his farewell match.",
-      "published": "Fri, 18 Dec 2026 06:46:53 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'",
-      "summary": "Endrick has confirmed that he wants to leave Real Madrid this January, with the young forward saying he wants \"to get minutes\" and has \"faith\" that his situation will be resolved in the upcoming transfer window.",
-      "published": "Fri, 18 Dec 2026 06:46:53 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "USWNT's Swanson signs 'landmark' high impact player deal with Chicago",
-      "summary": "Forward Mallory Swanson signed a new contract with the Chicago Stars FC through 2029 to become the team's first signing under the NWSL's High Impact Player rule.",
-      "published": "Fri, 18 Dec 2026 06:46:53 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
-      "summary": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
-      "published": "Fri, 18 Dec 2026 06:46:54 EST"
+      "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
+      "summary": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
+      "published": "Fri, 18 Dec 2026 14:18:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Women’s Champions League draw; Endrick wants to leave Madrid; Maresca on City transfer business: football – live",
+      "title": "Frank rages at ‘14 matches in 45 days’; Endrick seeks Madrid exit; WCL draw: football – live",
       "summary": "<p>⚽ News and previews heading into the weekend’s action<br />⚽ <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend\">Premier League: 10 things to look out for</a> | <a href=\"mailto:Barry.Glendenning@theguardian.com\">Mail Barry</a></p><p><strong>The Manchester ",
-      "published": "Fri, 18 Dec 2026 12:29:53 GMT"
+      "published": "Fri, 18 Dec 2026 16:04:47 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
-      "summary": "<p>Bees are benefiting from 27-year-old’s creativity after his winding road from Arsenal’s academy to ups and downs between the top two tiers </p><p>Jaidon Anthony embodies perseverance. The Brentford winger spent a decade in Arsenal’s academy but was released at 16 because of his size. “I was too small and really stru",
-      "published": "Fri, 18 Dec 2026 08:00:02 GMT"
+      "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
+      "summary": "<p>Attraction opened on same day as the appeal against their guilty verdict for financial wrongdoing yet naturally highlights trophies won in the Mansour era</p><p>Walking through the new Manchester City museum in the week <a href=\"https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-con",
+      "published": "Fri, 18 Dec 2026 13:57:15 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+      "summary": "<ul><li><p>Arsenal host relegation-threatened rivals on Sunday</p></li><li><p>‘When they have to compete they’re going to do it’</p></li></ul><p>Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble and is wary of underestimating their threat before Sunday’s ",
+      "published": "Fri, 18 Dec 2026 15:51:22 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
+      "summary": "<ul><li><p>Mamdani among politicians to criticize TV rights deal</p></li><li><p>Streamer says matches will air for free in parks, bars</p></li></ul><p>Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite calls from US politicians to do so.</p><p>Fifa announced on Thursday that Netfli",
+      "published": "Fri, 18 Dec 2026 14:48:32 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "summary": "<p>Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’</p> <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city\">Continue reading...</a>",
+      "published": "Fri, 18 Dec 2026 13:14:59 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -173,33 +143,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
-      "summary": "<p>The neutral was left disappointed as Everton breezed into the Carabao Cup semi-finals at the expense of the League Two side Fleetwood. It was professionalism personified from the Premier League side as they ensured there would be no repeat of the Cod Army’s heroics when they <a href=\"https://www.theguardian.com/foot",
-      "published": "Thu, 17 Dec 2026 21:57:43 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "<p>Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa</p><p>It might be instructive to hear the views of away fans on Newcastle’s <a href=\"https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park\">pro",
       "published": "Fri, 18 Dec 2026 00:01:51 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
-      "summary": "<p>The revitalized winger has been at the heart of the New England Revolution’s inspired run to their first MLS Cup final since 2014</p><p>Upon signing with the New England Revolution this summer, Jack Harrison stated his hopes to add the team to the Boston area’s stable of title-winners. Surely he couldn’t have expect",
-      "published": "Fri, 18 Dec 2026 09:00:03 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
-      "summary": "<p>Brighton qualify for the last 16, while Hearts finish 24th to make the playoffs</p><p><strong>The Conference League</strong> is not the only bit of football happening this evening, Fleetwood Town are taking on Everton in an EFL Cup quarter-final. You can keep up to date:</p><p><strong>Kuopion Palloseura (KuPS)</stro",
-      "published": "Thu, 17 Dec 2026 22:22:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Paul Ince charged with assaulting a police officer and motoring offences",
-      "summary": "<ul><li><p>Former England captain arrested early on Wednesday</p></li><li><p>59-year-old bailed to appear in court on 15 February</p></li></ul><p>The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stoppe",
-      "published": "Thu, 17 Dec 2026 16:47:36 GMT"
+      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "summary": "<p>Bees are benefiting from 27-year-old’s creativity after his winding road from Arsenal’s academy to ups and downs between the top two tiers </p><p>Jaidon Anthony embodies perseverance. The Brentford winger spent a decade in Arsenal’s academy but was released at 16 because of his size. “I was too small and really stru",
+      "published": "Fri, 18 Dec 2026 08:00:02 GMT"
     }
   ],
   "verified_fixtures": [
