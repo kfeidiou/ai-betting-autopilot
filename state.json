@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-18T20:30:16.167281+00:00",
+    "last_refresh": "2026-12-18T21:29:51.366183+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -309,8 +309,8 @@
           "match": "West Bromwich Albion vs Sheffield United",
           "market": "West Bromwich Albion Draw No Bet (1 DNB)",
           "odds": 1.75,
-          "live_status": "28'",
-          "score": "1-0",
+          "live_status": "71'",
+          "score": "2-0",
           "result": "PENDING"
         },
         {
@@ -320,9 +320,9 @@
           "match": "Telstar vs Willem II",
           "market": "Willem II Draw No Bet (2 DNB)",
           "odds": 1.98,
-          "live_status": "73'",
+          "live_status": "FT",
           "score": "2-0",
-          "result": "PENDING"
+          "result": "WON"
         }
       ]
     },
