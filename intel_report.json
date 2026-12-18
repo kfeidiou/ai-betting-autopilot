@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:32:02.719414+00:00",
+  "updated_at": "2026-12-18T20:30:12.052310+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,14 +11,38 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Why Arsenal spent £850k to make Cushing head coach",
+      "summary": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+      "published": "Fri, 18 Dec 2026 17:00:07 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "published": "Fri, 18 Dec 2026 17:19:03 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "published": "Fri, 18 Dec 2026 20:14:31 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Football regulator opens investigation into Hull City",
+      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "published": "Fri, 18 Dec 2026 16:40:25 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Man Utd boss Pochettino happy with Rashford talks",
       "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
       "published": "Fri, 18 Dec 2026 11:52:33 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Irritated & angry' - Frank rants about Palace's schedule",
-      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule and arrived at Friday's news conference armed with sheets of A4 paper to make his point.",
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
       "published": "Fri, 18 Dec 2026 16:30:08 GMT"
     },
     {
@@ -29,33 +53,51 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Football regulator opens investigation into Hull City",
-      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-      "published": "Fri, 18 Dec 2026 16:13:06 GMT"
+      "title": "Why the Scottish Premiership is Europe's most entertaining league",
+      "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+      "published": "Fri, 18 Dec 2026 10:04:51 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Arsenal to face PSG in Champions League play-off",
-      "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
-      "published": "Fri, 18 Dec 2026 12:57:18 GMT"
+      "source": "SkySports | News",
+      "title": "World Darts Championship: Sherrock in action with Van Gerwen to come LIVE!",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 18:35:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Eustace wants openness and honesty around Derby takeover",
-      "summary": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
-      "published": "Fri, 18 Dec 2026 15:53:47 GMT"
+      "source": "SkySports | News",
+      "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
+      "summary": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
+      "published": "Sat, 01 Aug 2026 07:00:00 BST"
     },
     {
-      "source": "BBC Sport",
-      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-      "published": "Fri, 18 Dec 2026 08:13:49 GMT"
+      "source": "SkySports | News",
+      "title": "Hull City under investigation by Independent Football Regulator",
+      "summary": "The&#160;Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
+      "published": "Fri, 18 Dec 2026 17:27:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-      "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
-      "published": "Fri, 18 Dec 2026 10:22:59 GMT"
+      "source": "SkySports | News",
+      "title": "Arsenal Women appoint Cushing",
+      "summary": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
+      "published": "Fri, 18 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "England's £2m-man Baker backs up 'remarkable' IPL price tag",
+      "summary": "England bowler Sonny Baker has admitted he found his Indian Premier League price tag of &#163;2m \"absolutely remarkable\" after following up the record deal with a strong display in the first Test against South Africa.",
+      "published": "Fri, 18 Dec 2026 17:45:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
+      "summary": "Welcome to Dev's Digest, the agenda-setting Sky Sports column in which Dev Trehan delivers exclusive news and reflects on the major developments for British South Asians in football.",
+      "published": "Fri, 18 Dec 2026 16:35:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Coates, 20, knocks out two-time world champion Wright",
+      "summary": "Henry Coates put on a masterful performance to defeat two-time world champion Peter Wright 3-1 in the first round of the World Darts Championship.",
+      "published": "Fri, 18 Dec 2026 16:25:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -64,52 +106,76 @@
       "published": "Fri, 18 Dec 2026 15:51:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "England in control after South Africa bowled out for 150",
-      "summary": "Highlights from day two of the first test between South Africa and England.",
-      "published": "Fri, 18 Dec 2026 15:53:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
+      "summary": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
+      "published": "Fri, 18 Dec 2026 14:10:19 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Everton latest: Hackney faces late fitness test before Forest trip",
-      "summary": "",
-      "published": "Fri, 18 Dec 2026 14:25:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Sources: Martínez near deal to replace Pochettino as USMNT coach",
+      "summary": "The U.S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next USMNT coach.",
+      "published": "Fri, 18 Dec 2026 14:10:50 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Usyk: Fury didn't box against AJ like he did against me. What happened?",
-      "summary": "Oleksandr Usyk has condemned Tyson Fury&#8217;s performance against Anthony Joshua, but has &#8220;no problem&#8221; fighting his old rival once again.",
-      "published": "Fri, 18 Dec 2026 15:15:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Pochettino: Transfers not 'the only way' to save Man United",
+      "summary": "Mauricio Pochettino has insisted that spending heavily in January is not the only way to save Manchester United from relegation.",
+      "published": "Fri, 18 Dec 2026 14:10:50 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Arsenal latest: Man Utd too good to go down, says Arteta",
-      "summary": "",
-      "published": "Fri, 18 Dec 2026 13:55:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "After seeing NFL in Spain, LaLiga wants beer ban lifted at venues",
+      "summary": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
+      "published": "Fri, 18 Dec 2026 14:10:50 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
-      "summary": "Arsenal will play PSG and Manchester City will face Benfica in the Women's Champions League knockout play-offs - with Andree Jeglertz's side potentially meeting Barcelona in the quarter-finals.",
-      "published": "Fri, 18 Dec 2026 12:35:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Third wave of Women's World Cup ticket sales to start; final sells out",
+      "summary": "FIFA will open the third phase of ticket sales for the 2027 Women's World Cup on Monday after selling over one million tickets thus far.",
+      "published": "Fri, 18 Dec 2026 14:10:50 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "'The Man Utd of the NFL?' How Dallas prepared Durde for Super Bowl success",
-      "summary": "There are few fish bowls in world sport burdened with quite as much unyielding pressure, attention or expectation than that of the Dallas Cowboys. It can make or break careers. In the case of Aden Durde, it would shape Super Bowl glory.",
-      "published": "Fri, 18 Dec 2026 12:30:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "New York City FC hire Lee Johnson as new manager",
+      "summary": "New York City FC has hired Lee Johnson to be the team's manager ahead of the 2027 MLS Sprint Season.",
+      "published": "Fri, 18 Dec 2026 14:10:50 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
-      "summary": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
-      "published": "Fri, 18 Dec 2026 14:18:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Tevez: 'Special' Messi told me 'I'll be there' for farewell",
+      "summary": "Carlos Tevez is deeply touched that Lionel Messi wants to take part in his farewell match.",
+      "published": "Fri, 18 Dec 2026 14:10:50 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Flick: Barcelona hopeful Lamine Yamal can make January return from injury",
+      "summary": "Lamine Yamal should return for the Barcelona derby against Espanyol at the start of January but will have to work hard over the Christmas break.",
+      "published": "Fri, 18 Dec 2026 14:10:50 EST"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Frank rages at ‘14 matches in 45 days’; Endrick seeks Madrid exit; WCL draw: football – live",
-      "summary": "<p>⚽ News and previews heading into the weekend’s action<br />⚽ <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend\">Premier League: 10 things to look out for</a> | <a href=\"mailto:Barry.Glendenning@theguardian.com\">Mail Barry</a></p><p><strong>The Manchester ",
-      "published": "Fri, 18 Dec 2026 16:04:47 GMT"
+      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+      "summary": "<p>Honor Oak park has a new but old problem: the deceased are running out of space but the living need somewhere to play</p><p>“The great thing about the dead, they make space for you.” John Updike was good on life and death in the Rabbit books, a family saga filtered through the private thoughts of Harry Angstrom, bas",
+      "published": "Fri, 18 Dec 2026 18:39:40 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+      "summary": "<ul><li><p>Cushing signs contract until 2029 to lead Arsenal </p></li><li><p>‘We want to keep pushing and ultimately win trophies’</p></li></ul><p>Nick Cushing has outlined his ambition to win trophies with Arsenal after being appointed as the Women’s Super League club’s head coach on a contract until the summer of 202",
+      "published": "Fri, 18 Dec 2026 17:00:12 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "summary": "<p>Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on Sunday</p><p><strong>Saturday</strong> 12.30pm <em>TNT Sports 1 </em><strong>Venue</strong> Gtech Community Stadium</p> <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lin",
+      "published": "Fri, 18 Dec 2026 17:24:28 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+      "summary": "<ul><li><p>Spaniard has previously led Portugal, Belgium</p></li><li><p>Deal awaiting approval of US Soccer board</p></li><li><p>Mauricio Pochettino left job in November</p></li></ul><p>Roberto Martínez is expected to be named the next head coach of the US men’s national team, multiple sources confirmed to the Guardian",
+      "published": "Fri, 18 Dec 2026 16:20:13 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,163 +185,24 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-      "summary": "<ul><li><p>Arsenal host relegation-threatened rivals on Sunday</p></li><li><p>‘When they have to compete they’re going to do it’</p></li></ul><p>Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble and is wary of underestimating their threat before Sunday’s ",
-      "published": "Fri, 18 Dec 2026 15:51:22 GMT"
+      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
+      "summary": "<p>Teenage midfielder is increasingly an important part of Andoni Iraola’s side and well and truly shone in midweek</p><p>It was “the perfect goal” on a perfect night for Trey Nyoni, when an already burgeoning reputation went soaring. So perfect, in fact, that the 19-year-old’s importance to the Liverpool team increase",
+      "published": "Fri, 18 Dec 2026 17:03:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
-      "summary": "<ul><li><p>Mamdani among politicians to criticize TV rights deal</p></li><li><p>Streamer says matches will air for free in parks, bars</p></li></ul><p>Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite calls from US politicians to do so.</p><p>Fifa announced on Thursday that Netfli",
-      "published": "Fri, 18 Dec 2026 14:48:32 GMT"
+      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+      "summary": "<ul><li><p>Arsenal host relegation-threatened rivals on Sunday</p></li><li><p>‘When they have to compete they’re going to do it’</p></li></ul><p>Mikel Arteta has backed his old&nbsp;friend Mauricio Pochettino to steer&nbsp;­Manchester United away from relegation trouble and is wary of&nbsp;underestimating their threat ",
+      "published": "Fri, 18 Dec 2026 15:51:22 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
       "summary": "<p>Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’</p> <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city\">Continue reading...</a>",
       "published": "Fri, 18 Dec 2026 13:14:59 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
-      "summary": "<p>Incoming coach does not offer a sea-change in direction or style, but WSL honour roll is brimful of silverware</p><p>From the moment it became clear Arsenal were searching for a head coach, <a href=\"https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit\">Nick Cushing was",
-      "published": "Fri, 18 Dec 2026 08:00:04 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "<p>Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa</p><p>It might be instructive to hear the views of away fans on Newcastle’s <a href=\"https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park\">pro",
-      "published": "Fri, 18 Dec 2026 00:01:51 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
-      "summary": "<p>Bees are benefiting from 27-year-old’s creativity after his winding road from Arsenal’s academy to ups and downs between the top two tiers </p><p>Jaidon Anthony embodies perseverance. The Brentford winger spent a decade in Arsenal’s academy but was released at 16 because of his size. “I was too small and really stru",
-      "published": "Fri, 18 Dec 2026 08:00:02 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.2:401880078",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-18T20:00Z",
-      "home": "West Bromwich Albion",
-      "away": "Sheffield United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.1:401884700",
-      "league": "Bundesliga",
-      "kickoff_utc": "2026-12-18T19:30Z",
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885015",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-18T17:30Z",
-      "home": "1. FC Nürnberg",
-      "away": "VfL Osnabruck",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885012",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-18T17:30Z",
-      "home": "Energie Cottbus",
-      "away": "Holstein Kiel",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.1:401875016",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-18T17:30Z",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.1:401874996",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-18T19:45Z",
-      "home": "Lecce",
-      "away": "Internazionale",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899484",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-18T19:30Z",
-      "home": "Hellas Verona",
-      "away": "Cremonese",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ned.1:401875503",
-      "league": "Eredivisie",
-      "kickoff_utc": "2026-12-18T19:00Z",
-      "home": "Telstar",
-      "away": "Willem II",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:bel.1:401878914",
-      "league": "Belgian Pro League",
-      "kickoff_utc": "2026-12-18T19:45Z",
-      "home": "Antwerp",
-      "away": "OH Leuven",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:tur.1:401888363",
-      "league": "Turkish Süper Lig",
-      "kickoff_utc": "2026-12-18T17:00Z",
-      "home": "Amed SFK",
-      "away": "Goztepe",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:tur.1:401888219",
-      "league": "Turkish Süper Lig",
-      "kickoff_utc": "2026-12-18T17:00Z",
-      "home": "Kasimpasa",
-      "away": "Fenerbahce",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:usa.1:401938809",
       "league": "MLS",
