@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-18T21:29:51.366183+00:00",
+    "last_refresh": "2026-12-18T22:28:55.869798+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,13 +13,13 @@
     }
   },
   "metrics": {
-    "total_equity": 177.56,
-    "available_cash": 162.56,
-    "active_stakes": 15.0,
-    "net_pnl": 77.56,
-    "settled_roi_pct": 38.6,
-    "goal_progress_pct": 35.5,
-    "settled_wins": 7,
+    "total_equity": 198.89,
+    "available_cash": 188.89,
+    "active_stakes": 10.0,
+    "net_pnl": 98.89,
+    "settled_roi_pct": 52.5,
+    "goal_progress_pct": 39.8,
+    "settled_wins": 8,
     "settled_losses": 20,
     "sprint_challenge": {
       "target_wins": 3,
@@ -95,6 +95,10 @@
     {
       "cycle": "C17-SLIP-32",
       "equity": 192.56
+    },
+    {
+      "cycle": "C19-SLIP-37",
+      "equity": 188.89
     }
   ],
   "slips": [
@@ -273,10 +277,10 @@
       "type": "4-Fold Value",
       "stake": 5.0,
       "total_odds": 8.16,
-      "potential_return": 40.8,
-      "status": "LIVE",
+      "potential_return": 26.33,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 21.33,
       "created_at": "2026-12-17T08:47:13.171024+00:00",
       "rationale": "Value 4-Fold accumulator leveraging Draw No Bet (DNB) shields across high-variance away fixtures and second-tier league encounters. West Bromwich Albion in EFL Championship receives mandatory DNB protection under RULE-27. Brighton, Lazio, and Willem II away selections are fully shielded via DNB to negate draw risk in dense schedule windows.",
       "legs": [
@@ -309,9 +313,9 @@
           "match": "West Bromwich Albion vs Sheffield United",
           "market": "West Bromwich Albion Draw No Bet (1 DNB)",
           "odds": 1.75,
-          "live_status": "71'",
+          "live_status": "FT",
           "score": "2-0",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:ned.1:401875503",
