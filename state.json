@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-18T07:56:45.216700+00:00",
+    "last_refresh": "2026-12-18T08:48:44.292197+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 19,
+    "current_cycle": 20,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 182.56,
-    "available_cash": 172.56,
-    "active_stakes": 10.0,
+    "available_cash": 162.56,
+    "active_stakes": 20.0,
     "net_pnl": 82.56,
     "settled_roi_pct": 43.9,
     "goal_progress_pct": 36.5,
@@ -98,6 +98,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-38",
+      "code": "#S38-1812A",
+      "cycle": 20,
+      "eet_date": "2026-12-18",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.6,
+      "potential_return": 23.0,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-18T08:48:44.292197+00:00",
+      "rationale": "Calibrated 3-fold core accumulator focused on high-liquidity top domestic leagues. Bournemouth host Coventry in strong home form. Bayer Leverkusen and Eintracht Frankfurt feature two of the Bundesliga's most potent transition attacks, favoring high-scoring volume. FC Utrecht maintain strong home tactical dominance against Heerenveen. All legs respect odds floors, avoidance of non-elite post-European traps, and zero cross-slip fixture overlap.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401878740",
+          "league": "Premier League",
+          "kickoff": "2026-12-19T15:00Z",
+          "match": "AFC Bournemouth vs Coventry City",
+          "market": "AFC Bournemouth Win (1)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ger.1:401884698",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-19T14:30Z",
+          "match": "Bayer Leverkusen vs Eintracht Frankfurt",
+          "market": "Over 2.5 Goals",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ned.1:401875510",
+          "league": "Eredivisie",
+          "kickoff": "2026-12-19T20:00Z",
+          "match": "FC Utrecht vs Heerenveen",
+          "market": "FC Utrecht Win (1)",
+          "odds": 1.72,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-39",
+      "code": "#S39-1812B",
+      "cycle": 20,
+      "eet_date": "2026-12-18",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.5,
+      "potential_return": 42.5,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-18T08:48:44.292197+00:00",
+      "rationale": "High-multiplier 4-fold value accumulator calibrated between 7.50 and 9.20 odds. Sevilla face lower-tier opposition at home; RB Leipzig vs Borussia Dortmund brings heavy offensive firepower in a marquee Bundesliga clash; Leeds United are shielded via Draw No Bet against Fulham to mitigate draw variance; Barcelona host Real Sociedad backed by superior home metrics. Employs DNB defensive shields and strictly avoids 2nd-tier straight 1X2 volatility.",
+      "legs": [
+        {
+          "fixture_id": "espn:esp.1:401882758",
+          "league": "La Liga",
+          "kickoff": "2026-12-19T13:00Z",
+          "match": "Sevilla vs Racing Santander",
+          "market": "Sevilla Win (1)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ger.1:401884699",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-19T17:30Z",
+          "match": "RB Leipzig vs Borussia Dortmund",
+          "market": "Over 2.5 Goals",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879201",
+          "league": "Premier League",
+          "kickoff": "2026-12-19T15:00Z",
+          "match": "Leeds United vs Fulham",
+          "market": "Leeds United Draw No Bet (1 DNB)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.1:401882762",
+          "league": "La Liga",
+          "kickoff": "2026-12-19T20:00Z",
+          "match": "Barcelona vs Real Sociedad",
+          "market": "Barcelona Win (1)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-36",
       "code": "#S36-1712A",

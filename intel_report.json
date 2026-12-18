@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:42:45.739675+00:00",
+  "updated_at": "2026-12-18T08:48:44.292704+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,12 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+      "published": "Fri, 18 Dec 2026 08:13:49 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
@@ -23,39 +29,63 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-      "published": "Thu, 17 Dec 2026 16:29:22 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Will Sheikh Mansour be forced to sell Man City?",
-      "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
-      "published": "Thu, 17 Dec 2026 09:55:54 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Ex-England star Ince charged with assaulting police officer",
-      "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-      "published": "Thu, 17 Dec 2026 15:31:35 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-      "summary": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
-      "published": "Thu, 17 Dec 2026 19:24:16 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Sutton's predictions v Mr Blobby & The Wild Things",
       "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
       "published": "Thu, 17 Dec 2026 17:35:39 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
-      "published": "Thu, 17 Dec 2026 23:09:32 GMT"
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
+      "published": "Fri, 18 Dec 2026 08:02:40 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man Utd target defender Simakan - Friday's gossip",
+      "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
+      "published": "Thu, 17 Dec 2026 21:24:52 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "published": "Thu, 17 Dec 2026 16:29:22 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Fri, 18 Dec 2026 06:31:14 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Sherrock: I'm more determined, motivated and confident ahead of Worlds",
+      "summary": "Fallon Sherrock says she is feeling \"more determined, motivated and confident\" ahead of her World Championship first-round clash with Keane Barry at Alexandra Palace on Friday.",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "South Africa begin reply to England's 372 all out in first Test LIVE!",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 07:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "49ers @ Chargers - NFL highlights",
+      "summary": "Highlights of the San Francisco 49ers against the Los Angeles Chargers from Week 15 of the NFL season.",
+      "published": "Fri, 18 Dec 2026 06:06:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Fitzpatrick over Scheffler?! Have your say on golf's 2026 highlights",
+      "summary": "Golf has seen historic displays, comeback victories and some memorable storylines over the past 12 months, but what have the been the best moments of the year?",
+      "published": "Fri, 18 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Mardle: Price will be 'livid' after shock defeat to Smith",
+      "summary": "<em>Sky Sports Darts</em>' Wayne Mardle says Gerwyn Price will be \"livid\" after his shock defeat to Raymond Smith in the first round of the World Championship.",
+      "published": "Fri, 18 Dec 2026 06:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,51 +95,33 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
+      "summary": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Price suffers SHOCK defeat to unseeded Smith!",
       "summary": "Highlights of the first-round match between Gerwyn Price and Raymond Smith in the World Darts Championship.",
       "published": "Thu, 17 Dec 2026 22:31:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 22:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Price stunned by Smith in huge first-round shock at Worlds",
-      "summary": "Gerwyn Price was stunned by Raymond Smith in a shock 3-2 defeat for the Welshman in the first-round of the World Darts Championship.",
-      "published": "Thu, 17 Dec 2026 22:25:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
-      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-      "published": "Thu, 17 Dec 2026 22:21:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Ince charged with assaulting police officer and motoring offences",
-      "summary": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
-      "published": "Thu, 17 Dec 2026 20:08:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Morocco fail with latest attempt to be crowned AFCON champions",
-      "summary": "",
-      "published": "Thu, 17 Dec 2026 18:58:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Darts Championship schedule: Wright, Sherrock, MVG headline Friday",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace<em> on Sky Sports Darts</em>.",
-      "published": "Wed, 16 Dec 2026 16:20:00 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "<p>Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa</p><p>It might be instructive to hear the views of Newcastle’s away fans on the <a href=\"https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park\"",
       "published": "Fri, 18 Dec 2026 00:01:51 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "summary": "<p>Bees are benefiting from 27-year-old’s creativity after his winding road from Arsenal’s academy to ups and downs between the top two tiers </p><p>Jaidon Anthony embodies perseverance. The Brentford winger spent a decade in Arsenal’s academy but was released at 16 because of his size. “I was too small and really stru",
+      "published": "Fri, 18 Dec 2026 08:00:02 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "summary": "<p>Incoming coach does not offer a sea-change in direction or style, but WSL honour roll is brimful of silverware</p><p>From the moment it became clear Arsenal were searching for a head coach, <a href=\"https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit\">Nick Cushing was",
+      "published": "Fri, 18 Dec 2026 08:00:04 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,27 +137,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-      "summary": "<p>Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role</p><p>And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporti",
-      "published": "Thu, 17 Dec 2026 17:00:43 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "summary": "<ul><li><p>Mikel Arteta would like to add another attacker</p></li><li><p>Leipzig ‘will keep Antonio beyond winter window’</p></li></ul><p>Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the J",
-      "published": "Thu, 17 Dec 2026 20:14:44 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Paul Ince charged with assaulting a police officer and motoring offences",
       "summary": "<ul><li><p>Former England captain arrested early on Wednesday</p></li><li><p>59-year-old bailed to appear in court on 15 February</p></li></ul><p>The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stoppe",
       "published": "Thu, 17 Dec 2026 16:47:36 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Police called after masked man invades Bayern Munich’s training ground",
-      "summary": "<ul><li><p>He is barefoot and demands to speak to Joshua Kimmich</p></li><li><p>He ‘had a firelighter in his hand’ according to reports</p></li></ul><p>Police, fire services and an ambulance were at Bayern Munich’s training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to J",
-      "published": "Thu, 17 Dec 2026 18:33:56 GMT"
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "summary": "<ul><li><p>Mikel Arteta would like to add another attacker</p></li><li><p>Leipzig ‘will keep Antonio beyond winter window’</p></li></ul><p>Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the J",
+      "published": "Thu, 17 Dec 2026 20:14:44 GMT"
     },
     {
       "source": "Football | The Guardian",
