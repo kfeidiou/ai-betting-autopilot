@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:47:32.459313+00:00",
+  "updated_at": "2026-12-18T04:42:45.739675+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -65,6 +65,12 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Price suffers SHOCK defeat to unseeded Smith!",
+      "summary": "Highlights of the first-round match between Gerwyn Price and Raymond Smith in the World Darts Championship.",
+      "published": "Thu, 17 Dec 2026 22:31:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
       "summary": "",
       "published": "Wed, 16 Dec 2026 22:00:00 GMT"
@@ -98,12 +104,6 @@
       "title": "World Darts Championship schedule: Wright, Sherrock, MVG headline Friday",
       "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace<em> on Sky Sports Darts</em>.",
       "published": "Wed, 16 Dec 2026 16:20:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
-      "summary": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
-      "published": "Thu, 17 Dec 2026 21:55:00 GMT"
     },
     {
       "source": "Football | The Guardian",
