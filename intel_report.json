@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:35:00.613758+00:00",
+  "updated_at": "2026-12-19T12:38:22.111425+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,21 +11,21 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+      "published": "Sat, 19 Dec 2026 11:42:40 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Fernandez v Cherki - Man City's revolving door at number 10",
       "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
       "published": "Sat, 19 Dec 2026 07:39:44 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
-      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
-      "published": "Sat, 19 Dec 2026 07:34:41 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
-      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
-      "published": "Fri, 18 Dec 2026 16:30:08 GMT"
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "published": "Thu, 17 Dec 2026 17:35:39 GMT"
     },
     {
       "source": "BBC Sport",
@@ -41,9 +41,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "published": "Fri, 18 Dec 2026 20:14:31 GMT"
+      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+      "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
+      "published": "Sat, 19 Dec 2026 09:40:07 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
+      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "published": "Sat, 19 Dec 2026 10:38:08 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,64 +58,58 @@
       "published": "Sat, 19 Dec 2026 06:18:18 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "published": "Fri, 18 Dec 2026 17:19:03 GMT"
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Chisnall, Noppert headline the action at Ally Pally",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Miller wants AJ fight next: 'I'm ready to negotiate right now!'",
-      "summary": "Jarrell Miller is looking to translate his high ranking with the WBA into a shot at their newly crowned 'super' heavyweight champion Anthony Joshua.",
-      "published": "Sat, 19 Dec 2026 07:30:00 GMT"
+      "title": "Birmingham vs West Ham team news LIVE!",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 11:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "England lose Tribe early, looking to extend lead over South Africa LIVE!",
+      "title": "Brentford vs Newcastle LIVE!",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Root hits hundred, England eight down as lead over SA passes 500 LIVE!",
       "summary": "",
       "published": "Sat, 19 Dec 2026 07:35:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
-      "summary": "Michael van Gerwen says it is \"my destiny\" to win a fourth World Darts Championship but is taking \"nothing for granted\".",
-      "published": "Fri, 18 Dec 2026 23:40:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-      "published": "Fri, 18 Dec 2026 23:18:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
+      "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
       "summary": "",
-      "published": "Fri, 18 Dec 2026 22:34:00 GMT"
+      "published": "Sat, 19 Dec 2026 09:23:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
+      "title": "Brighton vs Chelsea team news LIVE!",
       "summary": "",
-      "published": "Fri, 18 Dec 2026 22:30:00 GMT"
+      "published": "Fri, 18 Dec 2026 12:10:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Barry regrets taunting fans after beating Sherrock at World Darts",
-      "summary": "",
-      "published": "Fri, 18 Dec 2026 18:35:00 GMT"
+      "title": "Head hits historic century with Australia-New Zealand second Test even",
+      "summary": "Australia opener Travis Head scored a historic century, his teammate Josh Inglis came agonizingly close with 99 and New Zealand all-rounder Nathan Smith took five wickets to leave the second Test extremely evenly poised after three days at the Adelaide Oval.",
+      "published": "Sat, 19 Dec 2026 08:50:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Eye-infected Van Gerwen into second round as Sherrock loses to Barry",
-      "summary": "An eye-infected Michael van Gerwen beat Portugal's Jose Marques 3-0 in the first round of the World Darts Championship while Fallon Sherrock lost 3-1 to Keane Barry.",
-      "published": "Fri, 18 Dec 2026 22:05:00 GMT"
+      "title": "Pietersen's take on Brook being caught behind on the charge",
+      "summary": "Harry Brook advances down the pitch before edging behind to Ryan Rickelton, giving Kagiso Rabada his first wicket of the Test.",
+      "published": "Sat, 19 Dec 2026 09:05:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Liverpoool take on Tottenham as football’s festive season kicks off – matchday live",
-      "summary": "<p>⚽ All the latest news before Saturday’s major action<br />⚽ <a href=\"https://www.theguardian.com/football/fixtures\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-bo",
-      "published": "Sat, 19 Dec 2026 08:21:49 GMT"
+      "title": "Brentford v Newcastle United: Premier League – live",
+      "summary": "<p>⚽ Latest updates from the 12.30pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | <a href=\"mailto:niall.mcveigh@theguardian.com\">Message Niall</a></p><p><em>Na, na na, na na na naaaaa … </em>“Hey Jude” rings ",
+      "published": "Sat, 19 Dec 2026 12:29:31 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -156,17 +156,6 @@
   ],
   "verified_fixtures": [
     {
-      "fixture_id": "espn:eng.1:401879203",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-19T12:30Z",
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:eng.1:401878740",
       "league": "Premier League",
       "kickoff_utc": "2026-12-19T15:00Z",
@@ -205,61 +194,6 @@
       "kickoff_utc": "2026-12-19T17:30Z",
       "home": "Liverpool",
       "away": "Tottenham Hotspur",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880088",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-19T12:30Z",
-      "home": "Birmingham City",
-      "away": "West Ham United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880087",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-19T12:30Z",
-      "home": "Bristol City",
-      "away": "Cardiff City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880083",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-19T12:30Z",
-      "home": "Millwall",
-      "away": "Charlton Athletic",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880080",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-19T12:30Z",
-      "home": "Swansea City",
-      "away": "Preston North End",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880079",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-19T12:30Z",
-      "home": "Watford",
-      "away": "Bolton Wanderers",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
@@ -480,39 +414,6 @@
       "kickoff_utc": "2026-12-19T17:30Z",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885013",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-19T12:00Z",
-      "home": "Karlsruher SC",
-      "away": "Dynamo Dresden",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885019",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-19T12:00Z",
-      "home": "St. Pauli",
-      "away": "Hertha Berlin",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885020",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-19T12:00Z",
-      "home": "VfL Wolfsburg",
-      "away": "Arminia Bielefeld",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
@@ -777,17 +678,6 @@
       "kickoff_utc": "2026-12-19T15:00Z",
       "home": "St Mirren",
       "away": "Falkirk",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:tur.1:401888217",
-      "league": "Turkish Süper Lig",
-      "kickoff_utc": "2026-12-19T10:30Z",
-      "home": "Konyaspor",
-      "away": "Eyupspor",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
