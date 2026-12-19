@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-19T12:38:25.681734+00:00",
+    "last_refresh": "2026-12-19T13:36:21.585461+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -124,8 +124,8 @@
           "match": "Brentford vs Newcastle United",
           "market": "Brentford Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "8'",
-          "score": "1-0",
+          "live_status": "46'",
+          "score": "1-1",
           "result": "PENDING"
         },
         {
@@ -285,8 +285,8 @@
           "match": "Sevilla vs Racing Santander",
           "market": "Sevilla Win (1)",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "35'",
+          "score": "2-0",
           "result": "PENDING"
         },
         {
