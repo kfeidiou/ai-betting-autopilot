@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-19T17:25:40.634840+00:00",
+    "last_refresh": "2026-12-19T18:31:50.916882+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -146,8 +146,8 @@
           "match": "Liverpool vs Tottenham Hotspur",
           "market": "BTTS Yes",
           "odds": 1.72,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-0",
           "result": "PENDING"
         }
       ]
@@ -302,8 +302,8 @@
           "match": "RB Leipzig vs Borussia Dortmund",
           "market": "Over 2.5 Goals",
           "odds": 1.68,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
