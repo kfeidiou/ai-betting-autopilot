@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-19T16:30:30.332716+00:00",
+    "last_refresh": "2026-12-19T17:25:40.634840+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 198.89,
+    "total_equity": 193.89,
     "available_cash": 178.89,
-    "active_stakes": 20.0,
-    "net_pnl": 98.89,
-    "settled_roi_pct": 52.5,
-    "goal_progress_pct": 39.8,
+    "active_stakes": 15.0,
+    "net_pnl": 93.89,
+    "settled_roi_pct": 47.2,
+    "goal_progress_pct": 38.8,
     "settled_wins": 8,
-    "settled_losses": 20,
+    "settled_losses": 21,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -135,9 +135,9 @@
           "match": "Manchester City vs Hull City",
           "market": "Over 2.5 Goals",
           "odds": 1.68,
-          "live_status": "67'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-1",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401879200",
@@ -222,9 +222,9 @@
       "stake": 5.0,
       "total_odds": 4.6,
       "potential_return": 23.0,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-18T08:48:44.292197+00:00",
       "rationale": "Calibrated 3-fold core accumulator focused on high-liquidity top domestic leagues. Bournemouth host Coventry in strong home form. Bayer Leverkusen and Eintracht Frankfurt feature two of the Bundesliga's most potent transition attacks, favoring high-scoring volume. FC Utrecht maintain strong home tactical dominance against Heerenveen. All legs respect odds floors, avoidance of non-elite post-European traps, and zero cross-slip fixture overlap.",
       "legs": [
@@ -235,9 +235,9 @@
           "match": "AFC Bournemouth vs Coventry City",
           "market": "AFC Bournemouth Win (1)",
           "odds": 1.65,
-          "live_status": "73'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-1",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:ger.1:401884698",
@@ -261,7 +261,13 @@
           "score": "NS",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-19T17:25:50.743863+00:00",
+        "root_cause": "AFC Bournemouth failed to secure a win, drawing 1-1 against Coventry City despite dominant possession, as Coventry's low-block defensive setup punished Bournemouth's lack of elite offensive breaking power on transition.",
+        "lesson_learned": "Mid-tier Premier League sides priced in the 1.60–1.75 range lack the tactical dominance of elite top-four clubs to consistently break down compact, physical low-block opponents, making straight 1X2 home wins high-risk draw traps."
+      }
     },
     {
       "id": "SLIP-39",
@@ -307,9 +313,9 @@
           "match": "Leeds United vs Fulham",
           "market": "Leeds United Draw No Bet (1 DNB)",
           "odds": 1.7,
-          "live_status": "67'",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:esp.1:401882762",
@@ -2073,9 +2079,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-36",
       "created_at": "2026-12-18T19:40:03.009144+00:00"
+    },
+    {
+      "id": "RULE-31",
+      "title": "Premier League Mid-Tier Home Favorite DNB Shield",
+      "desc": "Do not select straight 1X2 home win (1) picks priced between 1.60 and 1.75 for mid-tier top-flight clubs hosting lower-table or newly promoted opponents; mandate Draw No Bet (DNB) or Double Chance protection to hedge against low-block defensive draw traps.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-38",
+      "created_at": "2026-12-19T17:25:50.743863+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-19T17:25:50.743863+00:00",
+      "trigger_slip": "SLIP-38",
+      "root_cause": "AFC Bournemouth failed to secure a win, drawing 1-1 against Coventry City despite dominant possession, as Coventry's low-block defensive setup punished Bournemouth's lack of elite offensive breaking power on transition.",
+      "lesson_learned": "Mid-tier Premier League sides priced in the 1.60–1.75 range lack the tactical dominance of elite top-four clubs to consistently break down compact, physical low-block opponents, making straight 1X2 home wins high-risk draw traps.",
+      "rule_added": "RULE-31"
+    },
     {
       "timestamp": "2026-12-18T19:40:03.009144+00:00",
       "trigger_slip": "SLIP-36",
