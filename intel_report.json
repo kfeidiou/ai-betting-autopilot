@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:35:29.932685+00:00",
+  "updated_at": "2026-12-19T08:35:00.613758+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,33 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Why Arsenal spent £850k to make Cushing head coach",
-      "summary": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
-      "published": "Fri, 18 Dec 2026 17:00:07 GMT"
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "published": "Sat, 19 Dec 2026 07:39:44 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "published": "Fri, 18 Dec 2026 17:19:03 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "published": "Fri, 18 Dec 2026 20:14:31 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Football regulator opens investigation into Hull City",
-      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-      "published": "Fri, 18 Dec 2026 16:40:25 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Man Utd boss Pochettino happy with Rashford talks",
-      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-      "published": "Fri, 18 Dec 2026 11:52:33 GMT"
+      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "published": "Sat, 19 Dec 2026 07:34:41 GMT"
     },
     {
       "source": "BBC Sport",
@@ -47,15 +29,45 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
-      "published": "Fri, 18 Dec 2026 09:15:33 GMT"
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+      "published": "Fri, 18 Dec 2026 20:53:24 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Why the Scottish Premiership is Europe's most entertaining league",
-      "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-      "published": "Fri, 18 Dec 2026 10:04:51 GMT"
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Sat, 19 Dec 2026 06:30:52 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "published": "Fri, 18 Dec 2026 20:14:31 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The people in football with a mission to save lives",
+      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "published": "Sat, 19 Dec 2026 06:18:18 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "published": "Fri, 18 Dec 2026 17:19:03 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Miller wants AJ fight next: 'I'm ready to negotiate right now!'",
+      "summary": "Jarrell Miller is looking to translate his high ranking with the WBA into a shot at their newly crowned 'super' heavyweight champion Anthony Joshua.",
+      "published": "Sat, 19 Dec 2026 07:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "England lose Tribe early, looking to extend lead over South Africa LIVE!",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 07:35:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -94,22 +106,28 @@
       "published": "Fri, 18 Dec 2026 22:05:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "West Brom beat lacklustre Sheff Utd to go third",
-      "summary": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves with a 2-0 win over lacklustre Sheffield United at the Hawthorns.",
-      "published": "Fri, 18 Dec 2026 22:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'The Green Machine says go go go!' MVG hits THREE ton-plus finishes in first-round win!",
-      "summary": "Michael van Gerwen hit three ton-plus finishes on his way to victory over Jose Marques in the first round of the World Darts Championship at Alexandra Palace.",
-      "published": "Fri, 18 Dec 2026 21:53:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Liverpoool take on Tottenham as football’s festive season kicks off – matchday live",
+      "summary": "<p>⚽ All the latest news before Saturday’s major action<br />⚽ <a href=\"https://www.theguardian.com/football/fixtures\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-bo",
+      "published": "Sat, 19 Dec 2026 08:21:49 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
-      "summary": "<ul><li><p><a href=\"https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors\">How young defenders and wide areas will define MLS Cup</a></p></li><li><p><a href=\"https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation\">In Vancouver, history honored – and hopefu",
-      "published": "Sat, 19 Dec 2026 04:28:21 GMT"
+      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+      "summary": "<p>Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach</p><p>Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingha",
+      "published": "Sat, 19 Dec 2026 08:00:32 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+      "summary": "<p>Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday</p><p>It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of the last Scottish football season came alongside no shortage of head-sh",
+      "published": "Sat, 19 Dec 2026 08:00:31 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+      "summary": "<ul><li><p>Mathías Laborda scores winner after coming on as sub</p></li><li><p>Future of Whitecaps in Vancouver remains uncertain</p></li><li><p>Revolution lose sixth championship game, tying record</p></li></ul><p>You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,620 fans singing in full ",
+      "published": "Sat, 19 Dec 2026 04:21:53 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,27 +149,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-      "summary": "<p>Teenage midfielder is increasingly an important part of Andoni Iraola’s side and well and truly shone in midweek</p><p>It was “the perfect goal” on a perfect night for Trey Nyoni, when an already burgeoning reputation went soaring. So perfect, in fact, that the 19-year-old’s importance to the Liverpool team increase",
-      "published": "Fri, 18 Dec 2026 17:03:00 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
       "summary": "<ul><li><p>Arsenal host relegation-threatened rivals on Sunday</p></li><li><p>‘When they have to compete they’re going to do it’</p></li></ul><p>Mikel Arteta has backed his old&nbsp;friend Mauricio Pochettino to steer&nbsp;­Manchester United away from relegation trouble and is wary of&nbsp;underestimating their threat ",
       "published": "Fri, 18 Dec 2026 15:51:22 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-      "summary": "<p>Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’</p> <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city\">Continue reading...</a>",
-      "published": "Fri, 18 Dec 2026 22:42:02 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Premier League team news: predicted lineups for the weekend action",
-      "summary": "<p>Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on Sunday</p><p><strong>Saturday</strong> 12.30pm <em>TNT Sports 1 </em><strong>Venue</strong> Gtech Community Stadium</p> <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lin",
-      "published": "Fri, 18 Dec 2026 17:24:28 GMT"
     }
   ],
   "verified_fixtures": [

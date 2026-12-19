@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-19T07:43:17.041764+00:00",
+    "last_refresh": "2026-12-19T08:35:00.613074+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 20,
+    "current_cycle": 21,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 198.89,
-    "available_cash": 188.89,
-    "active_stakes": 10.0,
+    "available_cash": 178.89,
+    "active_stakes": 20.0,
     "net_pnl": 98.89,
     "settled_roi_pct": 52.5,
     "goal_progress_pct": 39.8,
@@ -102,6 +102,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-40",
+      "code": "#S40-1912A",
+      "cycle": 21,
+      "eet_date": "2026-12-19",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.68,
+      "potential_return": 23.4,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-19T08:35:00.613074+00:00",
+      "rationale": "Quant Engine 3-Fold Core on verified ESPN fixtures with DNB protection & goal markets (RULE-13/14).",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401879203",
+          "league": "Premier League",
+          "kickoff": "2026-12-19T12:30Z",
+          "match": "Brentford vs Newcastle United",
+          "market": "Brentford Draw No Bet (1 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879199",
+          "league": "Premier League",
+          "kickoff": "2026-12-19T15:00Z",
+          "match": "Manchester City vs Hull City",
+          "market": "Over 2.5 Goals",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879200",
+          "league": "Premier League",
+          "kickoff": "2026-12-19T17:30Z",
+          "match": "Liverpool vs Tottenham Hotspur",
+          "market": "BTTS Yes",
+          "odds": 1.72,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-41",
+      "code": "#S41-1912B",
+      "cycle": 21,
+      "eet_date": "2026-12-19",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.44,
+      "potential_return": 42.2,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-19T08:35:00.613074+00:00",
+      "rationale": "Quant Engine 4-Fold Value across 4 distinct verified fixtures balancing home edge & goal volume (RULE-14/16).",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401878739",
+          "league": "Premier League",
+          "kickoff": "2026-12-20T14:00Z",
+          "match": "Brighton & Hove Albion vs Ipswich Town",
+          "market": "Brighton & Hove Albion Win (1)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879198",
+          "league": "Premier League",
+          "kickoff": "2026-12-20T14:00Z",
+          "match": "Nottingham Forest vs Everton",
+          "market": "Over 2.5 Goals",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401878738",
+          "league": "Premier League",
+          "kickoff": "2026-12-20T14:00Z",
+          "match": "Sunderland vs Crystal Palace",
+          "market": "BTTS Yes",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879204",
+          "league": "Premier League",
+          "kickoff": "2026-12-20T16:30Z",
+          "match": "Arsenal vs Manchester United",
+          "market": "Arsenal Draw No Bet (1 DNB)",
+          "odds": 1.72,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-38",
       "code": "#S38-1812A",
