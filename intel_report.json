@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:30:27.184186+00:00",
+  "updated_at": "2026-12-19T20:28:29.849085+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,111 +11,117 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-      "published": "Sat, 19 Dec 2026 07:39:44 GMT"
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly-contested fixture, to move up to third in the Premier League.",
+      "published": "Sat, 19 Dec 2026 20:17:15 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-      "published": "Sat, 19 Dec 2026 11:42:40 GMT"
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+      "published": "Sat, 19 Dec 2026 20:00:18 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-      "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
-      "published": "Sat, 19 Dec 2026 09:40:07 GMT"
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "published": "Sat, 19 Dec 2026 20:00:34 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-      "published": "Fri, 18 Dec 2026 20:53:24 GMT"
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+      "published": "Sat, 19 Dec 2026 20:00:31 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "The people in football with a mission to save lives",
-      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-      "published": "Sat, 19 Dec 2026 06:18:18 GMT"
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+      "published": "Sat, 19 Dec 2026 20:00:40 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "published": "Fri, 18 Dec 2026 20:14:31 GMT"
+      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+      "published": "Sat, 19 Dec 2026 19:24:58 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-      "summary": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
-      "published": "Fri, 18 Dec 2026 21:46:09 GMT"
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "published": "Sat, 19 Dec 2026 18:46:10 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Irritated and angry' -  Frank's notes reveal player welfare worries",
-      "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
-      "published": "Fri, 18 Dec 2026 16:35:49 GMT"
+      "title": "Rotherham sack Bruce and put McClaren in interim charge",
+      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+      "published": "Sat, 19 Dec 2026 20:12:50 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Liverpool vs Tottenham: Szoboszlai at RB, Fernandes starts LIVE!",
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+      "published": "Sat, 19 Dec 2026 19:25:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Gakpo double sees Liverpool jump to third in PL table",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
+      "published": "Sat, 19 Dec 2026 19:39:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship schedule: Littler and Greaves headline Sunday",
+      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace<em> on Sky Sports Darts</em>.",
+      "published": "Fri, 18 Dec 2026 10:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship: Kumar beats De Decker with Aspinall to come LIVE!",
       "summary": "",
-      "published": "Sat, 19 Dec 2026 15:30:00 GMT"
+      "published": "Sat, 19 Dec 2026 18:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Wade Out springs a surprise in the Long Walk Hurdle!",
-      "summary": "The outsider of seven, Wade Out proved too hot to handle on the front end in the Grade One Long Walk Hurdle",
-      "published": "Sat, 19 Dec 2026 14:43:00 GMT"
+      "title": "Falkirk comeback earns draw at St Mirren",
+      "summary": "Falkirk substitutes Ross MacIver and Ethan Laidlaw struck to secure manager John McGlynn a thrilling comeback 2-2 draw at St Mirren on his 65th birthday.",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Root scores sublime century as England on top despite Ackerman fireworks",
-      "summary": "Joe Root scored a magnificent and poignant 42nd Test century before a brief injury scare as England drove home their advantage on day three of the series opener against South Africa despite Marques Ackerman's riotous 86-ball hundred.",
-      "published": "Sat, 19 Dec 2026 15:30:00 GMT"
+      "title": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
+      "summary": "Cheick Diabate earned St Johnstone a point in stoppage time as the visitors produced a stunning fightback to leave Hibernian shell-shocked.",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
-      "summary": "Harvey Barnes&#8217; double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kelleher&#8217;s red card.",
-      "published": "Sat, 19 Dec 2026 14:20:00 GMT"
+      "title": "'England's greatest batter and bloke' - Anderson backs Root to pass Tendulkar",
+      "summary": "James Anderson has backed his former team-mate Joe Root to pass Sachin Tendulkar as the leading Test run-scorer of all time after the England captain reached another milestone with a superb century against South Africa.",
+      "published": "Sat, 19 Dec 2026 18:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Dubois rematch in AJ's sights as team eyes undisputed title dream",
-      "summary": "Anthony Joshua could still pursue his dream of fighting for the undisputed heavyweight championship of the world.",
-      "published": "Sat, 19 Dec 2026 13:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Breakthrough! Middlesbrough take the lead against Portsmouth LIVE!",
-      "summary": "",
-      "published": "Sat, 19 Dec 2026 11:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Calvert-Lewin goes close vs 10-man Fulham LIVE!",
-      "summary": "",
-      "published": "Sat, 19 Dec 2026 13:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Silva's header gives Bournemouth lead vs Coventry LIVE!",
-      "summary": "",
-      "published": "Sat, 19 Dec 2026 14:48:00 GMT"
+      "title": "Haaland sees off Hull despite scare after Donnarumma error",
+      "summary": "Erling Haaland scored to help Manchester City beat Hull City 2-1 at the Etihad Stadium despite a nervy finale thanks to Gianluigi Donnarumma&#8217;s awful error.",
+      "published": "Sat, 19 Dec 2026 17:00:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
-      "summary": "<p>⚽ Updates from Saturday’s big 3pm kick-offs<br />⚽ <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend\">Ten things to look for</a> | <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/tables\">",
-      "published": "Sat, 19 Dec 2026 16:14:14 GMT"
+      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+      "summary": "<p>Cody Gakpo showed Tottenham – and Dominic Solanke in particular – what they lack in front of goal with two clinical finishes to push Liverpool up to third, at least overnight, with a hard-fought win at Anfield. Spurs tried several times to sign Gakpo in the summer, but Liverpool have reaped the benefits of the Nethe",
+      "published": "Sat, 19 Dec 2026 19:46:49 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Liverpool v Tottenham: Premier League – live",
-      "summary": "<p>⚽ Premier League updates from the 5.30pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"mailto:scott.murray@theguardian.com\">Message Scott</a></p><p><strong>Three months is an awfully long time in football.</strong> Back in September, Roberto De Zerbi’s new-look To",
-      "published": "Sat, 19 Dec 2026 16:00:40 GMT"
+      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
+      "summary": "<p>Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory against an insipid Hull.</p><p>The Tigers arrived in buoyant form but proved more of the paper variety than the big cat. Erling Haaland’s double came in mi",
+      "published": "Sat, 19 Dec 2026 17:07:16 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
+      "summary": "<p>As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic Calvert-Lewin even missed a penalty, but none of it mattered.</p><p",
+      "published": "Sat, 19 Dec 2026 17:34:56 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,251 +131,36 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
-      "summary": "<ul><li><p>Birmingham suffer only second home defeat of season</p></li><li><p>Strugglers Watford cling on for first win since 3 November</p></li></ul><p><strong>West Ham</strong> put their recent away-day blues behind them to beat <strong>Birmingham</strong> 2-0 at St Andrew’s. Konstantinos Mavropanos’s eighth league g",
-      "published": "Sat, 19 Dec 2026 14:50:40 GMT"
+      "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+      "summary": "<p>There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday</p><p>On Valentine’s Day 1891, Newton Heath LYR (Lancashire &amp; Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of",
+      "published": "Sat, 19 Dec 2026 20:00:45 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-      "summary": "<ul><li><p>Earps saves sixth penalty in four days</p></li><li><p>Chelsea extend lead at top after beating Brighton</p></li></ul><p>Former England goalkeeper Mary Earps saved her sixth penalty in four days as <strong>London City Lionesses</strong> secured a 1-0 win at <strong>Aston Villa</strong>. Earps recorded an extr",
-      "published": "Sat, 19 Dec 2026 15:36:58 GMT"
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+      "summary": "<p>Bournemouth’s wild fluctuations continue. Bookending an 11-game winning run, two winless sequences, the latest stretching to six matches. Dogged Coventry dug out their late leveller of António Silva’s header via Tatsuhiro Sakamoto, an unlikely candidate to nod in a corner even if the Japanese winger does has a habit",
+      "published": "Sat, 19 Dec 2026 17:57:40 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
-      "summary": "<p>Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday</p><p>It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of the last Scottish football season came alongside no shortage of head-sh",
-      "published": "Sat, 19 Dec 2026 08:00:31 GMT"
+      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
+      "summary": "<ul><li><p>Ramazani leveller seals 3-3 draw for Burnley</p></li><li><p>Norwich win 3-1; Middlesbrough 1-0 Portsmouth</p></li></ul><p><strong>Burnley</strong> twice came from behind to rescue a point at Turf Moor in a compelling 3-3 Championship draw with <strong>Stoke</strong>.</p><p>Mark Robins’ side dominated the fir",
+      "published": "Sat, 19 Dec 2026 17:37:07 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
-      "summary": "<p>To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes</p><p>Throughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any ferocity – locals would rightly bristle at accusations of this varying from the region’s seasonal ",
-      "published": "Sat, 19 Dec 2026 15:32:04 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-      "summary": "<p>Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach</p><p>Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingha",
-      "published": "Sat, 19 Dec 2026 08:00:32 GMT"
+      "title": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
+      "summary": "<ul><li><p>Leverkusen cruise to 4-1 win over 10-man Frankfurt</p></li><li><p>Milan seven points adrift of Lazio heading into break</p></li></ul><p>Hosts <strong>Bayer Leverkusen</strong> eased past 10-man <strong>Eintracht Frankfurt</strong> 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking u",
+      "published": "Sat, 19 Dec 2026 20:12:14 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401879200",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-19T17:30Z",
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.1:401882760",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-19T17:30Z",
-      "home": "Osasuna",
-      "away": "Villarreal",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.1:401882762",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-19T20:00Z",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401883084",
-      "league": "La Liga 2",
-      "kickoff_utc": "2026-12-19T17:30Z",
-      "home": "Burgos",
-      "away": "Girona",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401882285",
-      "league": "La Liga 2",
-      "kickoff_utc": "2026-12-19T17:30Z",
-      "home": "Real Sociedad II",
-      "away": "Córdoba",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401883086",
-      "league": "La Liga 2",
-      "kickoff_utc": "2026-12-19T20:00Z",
-      "home": "Almería",
-      "away": "Real Valladolid",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.1:401884699",
-      "league": "Bundesliga",
-      "kickoff_utc": "2026-12-19T17:30Z",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ger.2:401885014",
-      "league": "2. Bundesliga",
-      "kickoff_utc": "2026-12-19T19:30Z",
-      "home": "VfL Bochum",
-      "away": "1. FC Magdeburg",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.1:401875044",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-19T17:00Z",
-      "home": "AC Milan",
-      "away": "Como",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.1:401874813",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-19T19:45Z",
-      "home": "AS Roma",
-      "away": "Juventus",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899489",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-19T18:30Z",
-      "home": "Ascoli",
-      "away": "Modena",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ned.1:401875508",
-      "league": "Eredivisie",
-      "kickoff_utc": "2026-12-19T17:45Z",
-      "home": "Fortuna Sittard",
-      "away": "Sparta Rotterdam",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ned.1:401875510",
-      "league": "Eredivisie",
-      "kickoff_utc": "2026-12-19T20:00Z",
-      "home": "FC Utrecht",
-      "away": "Heerenveen",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:por.1:401885366",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-19T18:00Z",
-      "home": "Alverca",
-      "away": "Gil Vicente",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:por.1:401885364",
       "league": "Primeira Liga",
       "kickoff_utc": "2026-12-19T20:30Z",
       "home": "Arouca",
       "away": "Casa Pia",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:bel.1:401878913",
-      "league": "Belgian Pro League",
-      "kickoff_utc": "2026-12-19T17:15Z",
-      "home": "Cercle Brugge KSV",
-      "away": "Zulte-Waregem",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:bel.1:401878911",
-      "league": "Belgian Pro League",
-      "kickoff_utc": "2026-12-19T19:45Z",
-      "home": "Lommel SK",
-      "away": "RAAL La Louvière",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:bel.1:401878912",
-      "league": "Belgian Pro League",
-      "kickoff_utc": "2026-12-19T19:45Z",
-      "home": "Royal Charleroi SC",
-      "away": "Racing Genk",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:gre.1:401896708",
-      "league": "Greek Super League",
-      "kickoff_utc": "2026-12-19T17:30Z",
-      "home": "Asteras Tripoli",
-      "away": "PAOK",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:gre.1:401896705",
-      "league": "Greek Super League",
-      "kickoff_utc": "2026-12-19T18:00Z",
-      "home": "Kifisia",
-      "away": "Atromitos",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
