@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-19T15:28:33.212568+00:00",
+    "last_refresh": "2026-12-19T16:30:30.332716+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -135,8 +135,8 @@
           "match": "Manchester City vs Hull City",
           "market": "Over 2.5 Goals",
           "odds": 1.68,
-          "live_status": "27'",
-          "score": "0-0",
+          "live_status": "67'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -235,8 +235,8 @@
           "match": "AFC Bournemouth vs Coventry City",
           "market": "AFC Bournemouth Win (1)",
           "odds": 1.65,
-          "live_status": "28'",
-          "score": "0-0",
+          "live_status": "73'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -246,9 +246,9 @@
           "match": "Bayer Leverkusen vs Eintracht Frankfurt",
           "market": "Over 2.5 Goals",
           "odds": 1.62,
-          "live_status": "HT",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "4-1",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:ned.1:401875510",
@@ -307,7 +307,7 @@
           "match": "Leeds United vs Fulham",
           "market": "Leeds United Draw No Bet (1 DNB)",
           "odds": 1.7,
-          "live_status": "28'",
+          "live_status": "67'",
           "score": "0-0",
           "result": "PENDING"
         },
