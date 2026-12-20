@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-20T15:32:20.028728+00:00",
+    "last_refresh": "2026-12-20T16:50:40.807017+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -178,9 +178,9 @@
           "match": "SC Freiburg vs VfB Stuttgart",
           "market": "Over 2.5 Goals",
           "odds": 1.7,
-          "live_status": "HT",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-1",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401879202",
@@ -289,9 +289,9 @@
           "match": "Brighton & Hove Albion vs Ipswich Town",
           "market": "Brighton & Hove Albion Win (1)",
           "odds": 1.75,
-          "live_status": "73'",
-          "score": "3-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "4-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401879198",
@@ -300,9 +300,9 @@
           "match": "Nottingham Forest vs Everton",
           "market": "Over 2.5 Goals",
           "odds": 1.65,
-          "live_status": "68'",
-          "score": "2-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-1",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401878738",
@@ -311,9 +311,9 @@
           "match": "Sunderland vs Crystal Palace",
           "market": "BTTS Yes",
           "odds": 1.7,
-          "live_status": "72'",
-          "score": "1-2",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-2",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401879204",
@@ -322,8 +322,8 @@
           "match": "Arsenal vs Manchester United",
           "market": "Arsenal Draw No Bet (1 DNB)",
           "odds": 1.72,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "20'",
+          "score": "1-0",
           "result": "PENDING"
         }
       ]
