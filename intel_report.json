@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:28:29.849085+00:00",
+  "updated_at": "2026-12-20T00:41:41.638023+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -12,7 +12,7 @@
     {
       "source": "BBC Sport",
       "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly-contested fixture, to move up to third in the Premier League.",
+      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
       "published": "Sat, 19 Dec 2026 20:17:15 GMT"
     },
     {
@@ -41,21 +41,33 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-      "published": "Sat, 19 Dec 2026 19:24:58 GMT"
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "published": "Sat, 19 Dec 2026 22:30:48 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "published": "Sat, 19 Dec 2026 21:58:13 GMT"
     },
     {
       "source": "BBC Sport",
       "title": "Donnarumma slips up again to leave questions over Man City keeper",
       "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-      "published": "Sat, 19 Dec 2026 18:46:10 GMT"
+      "published": "Sun, 20 Dec 2026 00:01:36 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Rotherham sack Bruce and put McClaren in interim charge",
-      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
-      "published": "Sat, 19 Dec 2026 20:12:50 GMT"
+      "source": "SkySports | News",
+      "title": "Littler: I need to get winning feeling back",
+      "summary": "Luke Littler has admitted he needs to \"get the winning feeling back\" to defend his World Darts Championship title after a difficult three months.",
+      "published": "Sat, 19 Dec 2026 23:50:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Impressive Aspinall overcomes early scare as Kumar also wins",
+      "summary": "Nathan Aspinall overcame an early scare to produce the second highest average of the World Darts Championship so far to beat Jimmy van Schie 3-1 in the first round.",
+      "published": "Sat, 19 Dec 2026 22:45:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -77,9 +89,9 @@
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Kumar beats De Decker with Aspinall to come LIVE!",
+      "title": "Aspinall: I want to win the World Championship for my grandad",
       "summary": "",
-      "published": "Sat, 19 Dec 2026 18:30:00 GMT"
+      "published": "Sat, 19 Dec 2026 23:45:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -94,22 +106,16 @@
       "published": "Sat, 19 Dec 2026 17:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "'England's greatest batter and bloke' - Anderson backs Root to pass Tendulkar",
-      "summary": "James Anderson has backed his former team-mate Joe Root to pass Sachin Tendulkar as the leading Test run-scorer of all time after the England captain reached another milestone with a superb century against South Africa.",
-      "published": "Sat, 19 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Haaland sees off Hull despite scare after Donnarumma error",
-      "summary": "Erling Haaland scored to help Manchester City beat Hull City 2-1 at the Etihad Stadium despite a nervy finale thanks to Gianluigi Donnarumma&#8217;s awful error.",
-      "published": "Sat, 19 Dec 2026 17:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "summary": "<ul><li><p>Head coach confronts referee after the match</p></li><li><p>Italian backs Solanke who missed two good chances</p></li></ul><p>Roberto De Zerbi claimed Tottenham were denied a clear penalty at Anfield where <a href=\"https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-repo",
+      "published": "Sat, 19 Dec 2026 21:47:37 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "summary": "<p>Cody Gakpo showed Tottenham – and Dominic Solanke in particular – what they lack in front of goal with two clinical finishes to push Liverpool up to third, at least overnight, with a hard-fought win at Anfield. Spurs tried several times to sign Gakpo in the summer, but Liverpool have reaped the benefits of the Nethe",
-      "published": "Sat, 19 Dec 2026 19:46:49 GMT"
+      "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+      "summary": "<p>There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday</p><p>On Valentine’s Day 1891, Newton Heath LYR (Lancashire &amp; Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of",
+      "published": "Sat, 19 Dec 2026 20:00:45 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,47 +131,30 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "summary": "<ul><li><p>Rotherham turn to McClaren after sacking Alex Bruce</p></li><li><p>65-year-old manager is club’s head of football</p></li></ul><p>Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety.</p><p>McClare",
+      "published": "Sat, 19 Dec 2026 21:28:20 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
       "summary": "<p>The rule is simple: if Brentford get to half-time with 11 men, they do not lose. But they did not, with Caoimhín Kelleher sent off after 31 minutes, and so they did. Newcastle inflicted on Keith Andrews’s side their third defeat of the season and pulled level on points with them. They have won four of their past fiv",
       "published": "Sat, 19 Dec 2026 14:37:51 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-      "summary": "<p>There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday</p><p>On Valentine’s Day 1891, Newton Heath LYR (Lancashire &amp; Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of",
-      "published": "Sat, 19 Dec 2026 20:00:45 GMT"
+      "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+      "summary": "<p>Sunday against Manchester United will be exactly seven years since he arrived, but the Basque still has plenty left in the tank</p><p>Over the past couple of years, Mikel Arteta has developed an early-morning habit to help provide some clarity before his day begins. “Today I woke up at 5.30am, no alarm. I was fresh,",
+      "published": "Sat, 19 Dec 2026 22:30:48 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
       "summary": "<p>Bournemouth’s wild fluctuations continue. Bookending an 11-game winning run, two winless sequences, the latest stretching to six matches. Dogged Coventry dug out their late leveller of António Silva’s header via Tatsuhiro Sakamoto, an unlikely candidate to nod in a corner even if the Japanese winger does has a habit",
       "published": "Sat, 19 Dec 2026 17:57:40 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
-      "summary": "<ul><li><p>Ramazani leveller seals 3-3 draw for Burnley</p></li><li><p>Norwich win 3-1; Middlesbrough 1-0 Portsmouth</p></li></ul><p><strong>Burnley</strong> twice came from behind to rescue a point at Turf Moor in a compelling 3-3 Championship draw with <strong>Stoke</strong>.</p><p>Mark Robins’ side dominated the fir",
-      "published": "Sat, 19 Dec 2026 17:37:07 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
-      "summary": "<ul><li><p>Leverkusen cruise to 4-1 win over 10-man Frankfurt</p></li><li><p>Milan seven points adrift of Lazio heading into break</p></li></ul><p>Hosts <strong>Bayer Leverkusen</strong> eased past 10-man <strong>Eintracht Frankfurt</strong> 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking u",
-      "published": "Sat, 19 Dec 2026 20:12:14 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:por.1:401885364",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-19T20:30Z",
-      "home": "Arouca",
-      "away": "Casa Pia",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401878739",
       "league": "Premier League",
@@ -689,6 +678,72 @@
       "kickoff_utc": "2026-12-20T17:30Z",
       "home": "Aris",
       "away": "AEK Athens",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879202",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-21T20:00Z",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882765",
+      "league": "La Liga",
+      "kickoff_utc": "2026-12-21T20:00Z",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883300",
+      "league": "La Liga 2",
+      "kickoff_utc": "2026-12-21T19:30Z",
+      "home": "RC Celta Fortuna",
+      "away": "Eldense",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885360",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-21T18:45Z",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885362",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-21T20:45Z",
+      "home": "FC Famalicao",
+      "away": "FC Porto",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:tur.1:401888220",
+      "league": "Turkish Süper Lig",
+      "kickoff_utc": "2026-12-21T17:00Z",
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
