@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-20T07:45:54.611419+00:00",
+    "last_refresh": "2026-12-20T08:38:40.735973+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 21,
+    "current_cycle": 22,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 207.3,
-    "available_cash": 202.3,
-    "active_stakes": 5.0,
+    "available_cash": 192.3,
+    "active_stakes": 15.0,
     "net_pnl": 107.3,
     "settled_roi_pct": 52.8,
     "goal_progress_pct": 41.5,
@@ -106,6 +106,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-42",
+      "code": "#S42-2012A",
+      "cycle": 22,
+      "eet_date": "2026-12-20",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.49,
+      "potential_return": 22.45,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-20T08:38:40.735973+00:00",
+      "rationale": "SLIP-42 leverages high-hit-rate market telemetry (DNB 93.3% historical accuracy). PSV vs PEC Zwolle provides a high-efficiency Over 2.5 Goals leg given PSV's relentless domestic offensive output. Atalanta vs Napoli applies RULE-26 compliance by deploying Draw No Bet (1 DNB) protection for December Serie A fixtures. Real Madrid Win (2) away at Deportivo offers solid value without violating synthetic surface or off-season constraints. Combined odds of 4.49 hit the 4.20–5.10 target window.",
+      "legs": [
+        {
+          "fixture_id": "espn:ned.1:401875505",
+          "league": "Eredivisie",
+          "kickoff": "2026-12-20T19:00Z",
+          "match": "PSV Eindhoven vs PEC Zwolle",
+          "market": "Over 2.5 Goals",
+          "odds": 1.42,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ita.1:401874777",
+          "league": "Serie A",
+          "kickoff": "2026-12-20T19:45Z",
+          "match": "Atalanta vs Napoli",
+          "market": "Atalanta Draw No Bet (1 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.1:401882763",
+          "league": "La Liga",
+          "kickoff": "2026-12-20T20:00Z",
+          "match": "Deportivo vs Real Madrid",
+          "market": "Real Madrid Win (2)",
+          "odds": 1.95,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-43",
+      "code": "#S43-2012B",
+      "cycle": 22,
+      "eet_date": "2026-12-20",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 7.95,
+      "potential_return": 39.75,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-20T08:38:40.735973+00:00",
+      "rationale": "SLIP-43 targets high-value multiplier potential while adhering to strict governance filters across top European domestic leagues. Freiburg vs Stuttgart and Chelsea vs Aston Villa feature strong attacking profiles for Over 2.5 Goals. DNB shields are deployed on high-variance away trips for AEK Athens in Greece and KAA Gent in Belgium to guard against home low-block draw traps. Combined odds of 7.95 comfortably fall within the mandated 7.50–9.20 sprint range.",
+      "legs": [
+        {
+          "fixture_id": "espn:ger.1:401884697",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-20T14:30Z",
+          "match": "SC Freiburg vs VfB Stuttgart",
+          "market": "Over 2.5 Goals",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879202",
+          "league": "Premier League",
+          "kickoff": "2026-12-21T20:00Z",
+          "match": "Chelsea vs Aston Villa",
+          "market": "Over 2.5 Goals",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:gre.1:401896707",
+          "league": "Greek Super League",
+          "kickoff": "2026-12-20T17:30Z",
+          "match": "Aris vs AEK Athens",
+          "market": "AEK Athens Draw No Bet (2 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:bel.1:401878907",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-20T18:15Z",
+          "match": "KVC Westerlo vs KAA Gent",
+          "market": "KAA Gent Draw No Bet (2 DNB)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-40",
       "code": "#S40-1912A",
