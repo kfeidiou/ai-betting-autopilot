@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-20T20:46:57.160510+00:00",
+    "last_refresh": "2026-12-20T21:43:40.295279+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 244.52,
+    "total_equity": 239.52,
     "available_cash": 234.52,
-    "active_stakes": 10.0,
-    "net_pnl": 144.52,
-    "settled_roi_pct": 74.4,
-    "goal_progress_pct": 48.9,
+    "active_stakes": 5.0,
+    "net_pnl": 139.52,
+    "settled_roi_pct": 69.1,
+    "goal_progress_pct": 47.9,
     "settled_wins": 10,
-    "settled_losses": 22,
+    "settled_losses": 23,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -119,9 +119,9 @@
       "stake": 5.0,
       "total_odds": 4.49,
       "potential_return": 22.45,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-20T08:38:40.735973+00:00",
       "rationale": "SLIP-42 leverages high-hit-rate market telemetry (DNB 93.3% historical accuracy). PSV vs PEC Zwolle provides a high-efficiency Over 2.5 Goals leg given PSV's relentless domestic offensive output. Atalanta vs Napoli applies RULE-26 compliance by deploying Draw No Bet (1 DNB) protection for December Serie A fixtures. Real Madrid Win (2) away at Deportivo offers solid value without violating synthetic surface or off-season constraints. Combined odds of 4.49 hit the 4.20–5.10 target window.",
       "legs": [
@@ -132,9 +132,9 @@
           "match": "PSV Eindhoven vs PEC Zwolle",
           "market": "Over 2.5 Goals",
           "odds": 1.42,
-          "live_status": "87'",
+          "live_status": "FT",
           "score": "1-0",
-          "result": "PENDING"
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:ita.1:401874777",
@@ -143,9 +143,9 @@
           "match": "Atalanta vs Napoli",
           "market": "Atalanta Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "HT",
-          "score": "1-2",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-2",
+          "result": "PUSH"
         },
         {
           "fixture_id": "espn:esp.1:401882763",
@@ -154,11 +154,17 @@
           "match": "Deportivo vs Real Madrid",
           "market": "Real Madrid Win (2)",
           "odds": 1.95,
-          "live_status": "HT",
-          "score": "0-1",
+          "live_status": "85'",
+          "score": "0-3",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-20T21:43:44.712519+00:00",
+        "root_cause": "PSV Eindhoven took a 1-0 lead against PEC Zwolle but transitioned into conservative game management to conserve energy in the final Eredivisie matchday prior to the winter break. Faced with Zwolle's ultra-defensive low block, PSV prioritized clean-sheet control over aggressive offensive risk-taking, resulting in an uncharacteristic 1-0 under-performance.",
+        "lesson_learned": "Avoid high-dependency Over 2.5 Goals selections on heavy domestic favorites during pre-winter break fixture windows when physical fatigue and strategic conservation suppress high-margin scoring."
+      }
     },
     {
       "id": "SLIP-43",
@@ -2220,9 +2226,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-39",
       "created_at": "2026-12-19T19:30:32.609961+00:00"
+    },
+    {
+      "id": "RULE-33",
+      "title": "Pre-Winter Break Favorite Goal Cap",
+      "desc": "Do not select Over 2.5 Goals in domestic league fixtures involving heavy home favorites during the final fixture week prior to the mid-season/winter break; favorites prioritize low-risk game management, rotation, and physical conservation over high-volume goal scoring against low-block opponents.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-42",
+      "created_at": "2026-12-20T21:43:44.712519+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-20T21:43:44.712519+00:00",
+      "trigger_slip": "SLIP-42",
+      "root_cause": "PSV Eindhoven took a 1-0 lead against PEC Zwolle but transitioned into conservative game management to conserve energy in the final Eredivisie matchday prior to the winter break. Faced with Zwolle's ultra-defensive low block, PSV prioritized clean-sheet control over aggressive offensive risk-taking, resulting in an uncharacteristic 1-0 under-performance.",
+      "lesson_learned": "Avoid high-dependency Over 2.5 Goals selections on heavy domestic favorites during pre-winter break fixture windows when physical fatigue and strategic conservation suppress high-margin scoring.",
+      "rule_added": "RULE-33"
+    },
     {
       "timestamp": "2026-12-19T19:30:32.609961+00:00",
       "trigger_slip": "SLIP-39",
