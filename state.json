@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-20T16:50:40.807017+00:00",
+    "last_refresh": "2026-12-20T17:47:13.916146+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -200,8 +200,8 @@
           "match": "Aris vs AEK Athens",
           "market": "AEK Athens Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "16'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -322,8 +322,8 @@
           "match": "Arsenal vs Manchester United",
           "market": "Arsenal Draw No Bet (1 DNB)",
           "odds": 1.72,
-          "live_status": "20'",
-          "score": "1-0",
+          "live_status": "57'",
+          "score": "3-2",
           "result": "PENDING"
         }
       ]
