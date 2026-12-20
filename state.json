@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-20T19:36:17.713527+00:00",
+    "last_refresh": "2026-12-20T20:46:57.160510+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -132,8 +132,8 @@
           "match": "PSV Eindhoven vs PEC Zwolle",
           "market": "Over 2.5 Goals",
           "odds": 1.42,
-          "live_status": "34'",
-          "score": "0-0",
+          "live_status": "87'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -143,8 +143,8 @@
           "match": "Atalanta vs Napoli",
           "market": "Atalanta Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-2",
           "result": "PENDING"
         },
         {
@@ -154,8 +154,8 @@
           "match": "Deportivo vs Real Madrid",
           "market": "Real Madrid Win (2)",
           "odds": 1.95,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "0-1",
           "result": "PENDING"
         }
       ]
@@ -215,9 +215,9 @@
           "match": "KVC Westerlo vs KAA Gent",
           "market": "KAA Gent Draw No Bet (2 DNB)",
           "odds": 1.65,
-          "live_status": "61'",
-          "score": "2-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-2",
+          "result": "WON"
         }
       ]
     },
