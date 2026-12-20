@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-20T18:42:31.337326+00:00",
+    "last_refresh": "2026-12-20T19:36:17.713527+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -132,8 +132,8 @@
           "match": "PSV Eindhoven vs PEC Zwolle",
           "market": "Over 2.5 Goals",
           "odds": 1.42,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "34'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -204,9 +204,9 @@
           "match": "Aris vs AEK Athens",
           "market": "AEK Athens Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "51'",
+          "live_status": "FT",
           "score": "0-0",
-          "result": "PENDING"
+          "result": "PUSH"
         },
         {
           "fixture_id": "espn:bel.1:401878907",
@@ -215,8 +215,8 @@
           "match": "KVC Westerlo vs KAA Gent",
           "market": "KAA Gent Draw No Bet (2 DNB)",
           "odds": 1.65,
-          "live_status": "26'",
-          "score": "1-0",
+          "live_status": "61'",
+          "score": "2-0",
           "result": "PENDING"
         }
       ]
