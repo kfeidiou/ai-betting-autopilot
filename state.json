@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-20T13:48:56.549670+00:00",
+    "last_refresh": "2026-12-20T14:43:59.672959+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -178,8 +178,8 @@
           "match": "SC Freiburg vs VfB Stuttgart",
           "market": "Over 2.5 Goals",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "14'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -289,8 +289,8 @@
           "match": "Brighton & Hove Albion vs Ipswich Town",
           "market": "Brighton & Hove Albion Win (1)",
           "odds": 1.75,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "44'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -300,8 +300,8 @@
           "match": "Nottingham Forest vs Everton",
           "market": "Over 2.5 Goals",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "44'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -311,8 +311,8 @@
           "match": "Sunderland vs Crystal Palace",
           "market": "BTTS Yes",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "44'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
