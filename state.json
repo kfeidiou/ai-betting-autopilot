@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-20T17:47:13.916146+00:00",
+    "last_refresh": "2026-12-20T18:42:31.337326+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,13 +13,13 @@
     }
   },
   "metrics": {
-    "total_equity": 207.3,
-    "available_cash": 192.3,
-    "active_stakes": 15.0,
-    "net_pnl": 107.3,
-    "settled_roi_pct": 52.8,
-    "goal_progress_pct": 41.5,
-    "settled_wins": 9,
+    "total_equity": 244.52,
+    "available_cash": 234.52,
+    "active_stakes": 10.0,
+    "net_pnl": 144.52,
+    "settled_roi_pct": 74.4,
+    "goal_progress_pct": 48.9,
+    "settled_wins": 10,
     "settled_losses": 22,
     "sprint_challenge": {
       "target_wins": 3,
@@ -103,6 +103,10 @@
     {
       "cycle": "C21-SLIP-40",
       "equity": 202.3
+    },
+    {
+      "cycle": "C21-SLIP-41",
+      "equity": 234.52
     }
   ],
   "slips": [
@@ -200,7 +204,7 @@
           "match": "Aris vs AEK Athens",
           "market": "AEK Athens Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "16'",
+          "live_status": "51'",
           "score": "0-0",
           "result": "PENDING"
         },
@@ -211,8 +215,8 @@
           "match": "KVC Westerlo vs KAA Gent",
           "market": "KAA Gent Draw No Bet (2 DNB)",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "26'",
+          "score": "1-0",
           "result": "PENDING"
         }
       ]
@@ -275,10 +279,10 @@
       "type": "4-Fold Value",
       "stake": 5.0,
       "total_odds": 8.44,
-      "potential_return": 42.2,
-      "status": "LIVE",
+      "potential_return": 42.22,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 37.22,
       "created_at": "2026-12-19T08:35:00.613074+00:00",
       "rationale": "Quant Engine 4-Fold Value across 4 distinct verified fixtures balancing home edge & goal volume (RULE-14/16).",
       "legs": [
@@ -322,9 +326,9 @@
           "match": "Arsenal vs Manchester United",
           "market": "Arsenal Draw No Bet (1 DNB)",
           "odds": 1.72,
-          "live_status": "57'",
+          "live_status": "FT",
           "score": "3-2",
-          "result": "PENDING"
+          "result": "WON"
         }
       ]
     },
