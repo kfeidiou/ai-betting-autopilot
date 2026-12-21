@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:51:54.575547+00:00",
+  "updated_at": "2026-12-21T16:42:28.198821+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,21 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
-      "published": "Sun, 20 Dec 2026 18:53:52 GMT"
+      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+      "published": "Mon, 21 Dec 2026 14:14:15 GMT"
     },
     {
       "source": "BBC Sport",
       "title": "England assistant Barry on Ipswich job shortlist",
       "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
       "published": "Mon, 21 Dec 2026 12:35:27 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Martinez confirmed as new USA manager",
+      "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
+      "published": "Mon, 21 Dec 2026 14:52:15 GMT"
     },
     {
       "source": "BBC Sport",
@@ -47,63 +53,57 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Ipswich sack manager O'Neil after just six months",
-      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "published": "Sun, 20 Dec 2026 22:54:58 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
-      "published": "Sun, 20 Dec 2026 22:48:41 GMT"
+      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+      "summary": "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
+      "published": "Mon, 21 Dec 2026 04:24:23 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "NFL star loses two front teeth in Packers victory - \"That's all he wants for Christmas\"",
-      "summary": "Green Bay Packers linebacker Ty'Ron Hopper suffered a freak injury during his team's game vs the Miami Dolphins on Sunday.",
+      "title": "Berlanga to fight Northern Ireland's Coyle on January 29 live on Sky",
+      "summary": "Edgar Berlanga will fight Derry&#8217;s unbeaten Connor Coyle in Las Vegas on Friday January 29, live on Sky Sports.",
+      "published": "Mon, 21 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Did the NFL's 'Bambi' just spark new era in Vegas?",
+      "summary": "Fernando Mendoza kept running. And running. And running. On his way to the end zone, and to a new nickname.",
+      "published": "Mon, 21 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Indian football chief 'fully supports' British players wanting call-up",
+      "summary": "All India Football Federation (AIFF) president Praful Patel \"fully supports\" the five British Indians playing in England who have written to authorities declaring their interest in representing the national team.",
+      "published": "Mon, 21 Dec 2026 15:05:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Stick or twist? The selection headaches facing England for second Test",
+      "summary": "After England's superb first Test victory over South Africa left Joe Root and Stephen Fleming with a selection dilemma, Sky Sports Cricket's Michael Atherton and Sir James Anderson reveal who they would pick for the Boxing Day Test at Centurion.",
+      "published": "Mon, 21 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Price withdraws from 2027 Premier League Darts",
+      "summary": "Gerwyn Price has ruled himself out of selection for the 2027 Premier League Darts.",
+      "published": "Mon, 21 Dec 2026 16:31:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+      "summary": "Ben Stokes has been named captain of the Kolkata Knight Riders for the 2027 Indian Premier League (IPL) season.",
+      "published": "Mon, 21 Dec 2026 15:58:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Ex-team boss Cowell leaves Aston Martin",
+      "summary": "",
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Rodgers may be gone but Steelers fallout continues",
+      "summary": "The Aaron Rodgers saga may have passed in Pittsburgh. But did it ever really go away?&#160;",
       "published": "Mon, 21 Dec 2026 12:02:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Mardle: 'World class' Greaves belongs on darts' biggest stages",
-      "summary": "Wayne Mardle says Beau Greaves belongs on the \"biggest stages\" in darts, with her comeback win over Gabriel Clemens underlining why he believes she will eventually be ranked among the world's top 16 players.",
-      "published": "Mon, 21 Dec 2026 10:32:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "From Irish league to Championship star: The rise of Jack Moylan",
-      "summary": "Jack Moylan still has to pinch himself on occasion at how far he has come in such a short time.",
-      "published": "Mon, 21 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
-      "summary": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
-      "published": "Mon, 21 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! O'Connor in action with Manby, Cross to come",
-      "summary": "",
-      "published": "Mon, 21 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
-      "summary": "",
-      "published": "Mon, 21 Dec 2026 11:21:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Ref Watch: Maguire incident not a penalty as Sherwood warns over 'reputation'",
-      "summary": "",
-      "published": "Mon, 21 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Why 'good guy' Cushing is the perfect tactical fit for Arsenal",
-      "summary": "<em>Sky Sports columnist Laura Hunter analyses the big talking points from the sixth round of Women's Super League matches, bringing you closer to the key stories at the heart of the women's game.</em>",
-      "published": "Mon, 21 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,45 +113,45 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+      "summary": "<p>Arsenal have developed a habit of doing things the hard way – they must now rediscover their suffocating control</p><p>When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. There were 49 minutes on the Emirates Stadium clock a",
+      "published": "Mon, 21 Dec 2026 15:43:54 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
+      "summary": "<ul><li><p>Striker currently on a deal worth £280,000 per week</p></li><li><p>Arsenal believed to retain an interest in England man</p></li></ul><p>Ollie Watkins is a target for Manchester United in January though there is recognition at the club that a deal for the Al-Hilal striker may prove difficult to conclude.</p>",
+      "published": "Mon, 21 Dec 2026 15:44:46 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
+      "summary": "<p>The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas</p><p>Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried a new sporting director and a new coach – two of t",
+      "published": "Mon, 21 Dec 2026 16:08:19 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+      "summary": "<ul><li><p>Vision for team: ‘Be arrogant and take risks’</p></li><li><p>US Soccer spoke to 15 candidates to replace Pochettino</p></li><li><p>Ex-Portugal boss will relocate to Georgia for role</p></li></ul><p>Roberto Martínez is back in international management, announced Monday morning as the new coach of the US men’s",
+      "published": "Mon, 21 Dec 2026 14:01:54 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+      "summary": "<p>Club’s film-producer owner lets rip on social media post and in TV phone-in after another disappointing Serie A result</p><p>Twas the last round before Christmas, but Serie A showed no signs of calming down. Lazio, whose year began with fans accusing their owner of <a href=\"https://www.theguardian.com/football/2026/",
+      "published": "Mon, 21 Dec 2026 13:43:56 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
+      "summary": "<p>The 2023-24 champions’ late flurry took down Eintracht Frankfurt but coach Carles Martínez was not happy</p><p>And just like that, Bayer Leverkusen have returned to the top of the Bundesliga. It was rather less expected than the last time they occupied first place, on the final day of that glorious, unbeaten 2023-24",
+      "published": "Mon, 21 Dec 2026 12:46:16 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
       "summary": "<ul><li><p>Australia striker is club’s joint all-time top goalscorer</p></li><li><p>Gotham likely to demand large fee for 33-year-old</p></li></ul><p>Chelsea are exploring the possibility of re-signing Sam Kerr in the January transfer window, the Guardian can reveal.</p><p>The 33-year-old Australia striker left Chelsea",
       "published": "Mon, 21 Dec 2026 11:08:29 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "summary": "<p>England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again</p><p>“Mentality monsters” was the nickname given to Emma Hayes’s all-conquering Chelsea team over the many years she was in the Women’s Super League. Some of that aura started to dissipate last season but S",
-      "published": "Mon, 21 Dec 2026 11:23:09 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "<p>Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-gold",
-      "published": "Mon, 21 Dec 2026 06:00:30 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-      "summary": "<p>Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned</p><p>This was a strange game between two strange teams. Then again, we are now at the midwinter point of a genuinely strange Premier League season and this was an afternoon at the Emirates Stadiu",
-      "published": "Sun, 20 Dec 2026 22:10:03 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-      "summary": "<ul><li><p>Brazil forward has been out in cold since start of season</p></li><li><p>Deal to Turkish club would include €2m in add-ons</p></li></ul><p>Tottenham have agreed a deal with Trabzonspor for the sale of Richarlison in January for €10m plus €2m in add-ons.</p><p>Spurs are keen for the Brazil forward to accept t",
-      "published": "Mon, 21 Dec 2026 11:23:21 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
-      "summary": "<p>Senegal striker is thriving again under the direction of Unai Emery after a challenging spell on Chelsea’s books</p><p>Nicolas Jackson had not long left the pitch cradling the match ball, but Unai Emery was typically restrained and refused to heap praise on the striker. Jackson’s hat-trick in last Sunday’s <a href=\"",
-      "published": "Mon, 21 Dec 2026 08:00:29 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
-      "summary": "<ul><li><p>Ipswich’s hammered 4-0 by Brighton proves final straw</p></li><li><p>Garcia, Pereira and Corberán among contenders for job</p></li></ul><p>Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games.</p><p>O’N",
-      "published": "Sun, 20 Dec 2026 20:03:00 GMT"
     }
   ],
   "verified_fixtures": [
