@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-21T17:37:49.543359+00:00",
+    "last_refresh": "2026-12-21T18:41:19.569547+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -204,7 +204,7 @@
           "match": "Trabzonspor vs Kocaelispor",
           "market": "Trabzonspor Win (1)",
           "odds": 1.75,
-          "live_status": "37'",
+          "live_status": "84'",
           "score": "0-0",
           "result": "PENDING"
         },
