@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:55:23.761731+00:00",
+  "updated_at": "2026-12-21T08:54:44.977203+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -35,9 +35,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-      "summary": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-      "published": "Sun, 20 Dec 2026 18:28:51 GMT"
+      "title": "'I felt I was representing all girls' - life as a female Premier League official",
+      "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+      "published": "Mon, 21 Dec 2026 06:49:31 GMT"
     },
     {
       "source": "BBC Sport",
@@ -47,15 +47,57 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Mon, 21 Dec 2026 07:18:55 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
       "summary": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
       "published": "Sun, 20 Dec 2026 18:43:07 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
-      "published": "Sun, 20 Dec 2026 22:48:41 GMT"
+      "source": "SkySports | News",
+      "title": "New Zealand beat Australia in Test for first time in 15 years after tense finish",
+      "summary": "New Zealand won their first Test match against Australia for 15 years after a famous victory in Adelaide.",
+      "published": "Mon, 21 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Ref Watch LIVE! Send in your questions for Dermot",
+      "summary": "",
+      "published": "Mon, 21 Dec 2026 08:25:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Young matches Brady feat as Sanders struggles - NFL Sunday Review",
+      "summary": "Bryce Young just put Joe Burrow, MVP favourite for the majority of the NFL season, and his Super Bowl-contending Cincinnati Bengals to the sword. In devastating fashion, too.",
+      "published": "Mon, 14 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "England player ratings vs SA: Root earns top marks, Tribe shines on debut",
+      "summary": "England produced a near faultless performance in Johannesburg to topple the top-ranked Test team in the world as Joe Root's side won by 218 runs to take a 1-0 lead in the three-match series. As well as the captain himself, who else impressed?",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Broncos seal dramatic late victory at Raiders!",
+      "summary": "Highlights from the Week 15 matchup between the Denver Broncos and the Las Vegas Raiders during the 2026 NFL season.",
+      "published": "Mon, 21 Dec 2026 06:51:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Merson: The next six games will decide Chelsea's season",
+      "summary": "Paul Merson believes that Chelsea could put themselves in position to become Arsenal's nearest challengers with a good run over their next Premier League games, but could equally find themselves falling out of top-four contention.",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Who are pundits' F1 driver and team boss of the year?",
+      "summary": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -64,112 +106,34 @@
       "published": "Sun, 20 Dec 2026 22:45:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Ipswich latest: Three candidates in running for manager's job",
-      "summary": "",
-      "published": "Sun, 20 Dec 2026 20:09:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
-      "summary": "Mauricio Pochettino has said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
-      "published": "Sun, 20 Dec 2026 19:49:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Palace latest: Frank says Sunderland draw tough to take  - 'We must learn'",
-      "summary": "",
-      "published": "Sun, 20 Dec 2026 18:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Ipswich sack manager O'Neil",
-      "summary": "Gary O'Neil has been sacked as Ipswich manager in the wake of Sunday&#8217;s 4-0 loss to Brighton.",
-      "published": "Sat, 12 Dec 2026 17:23:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Arsenal edge thriller to leave Man Utd bottom at Christmas",
-      "summary": "Arsenal left Manchester United bottom of the table at Christmas for the first time since 1936 with a 3-2 win at the Emirates Stadium.",
-      "published": "Sun, 20 Dec 2026 18:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Sutton: Rangers the team to beat in title race",
-      "summary": "\"Today was as strong a performance as I've seen from them but we're not even halfway through the season.\"",
-      "published": "Sun, 20 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Sunderland snatch late point as Palace sacrifice another lead",
-      "summary": "Kevin Danso headed in a last-gasp equaliser for Sunderland as Crystal Palace failed to hold on to another 2-0 lead.",
-      "published": "Sun, 20 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
-      "summary": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
-      "published": "Sun, 20 Dec 2026 17:50:08 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "VAR review: Man United fortunate to get penalty decision",
-      "summary": "null",
-      "published": "Sun, 20 Dec 2026 17:50:08 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-      "summary": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
-      "published": "Sun, 20 Dec 2026 21:57:50 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Pochettino: Bottom three a 'disaster' but Man United will survive",
-      "summary": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
-      "published": "Sun, 20 Dec 2026 21:57:50 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "'It hurts my heart': Mourinho defends Vinícius Jr. benching in Madrid's win",
-      "summary": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
-      "published": "Sun, 20 Dec 2026 21:57:50 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Carlos Tevez scores four, Lionel Messi three in emotional farewell match at La Bombonera",
-      "summary": "Carlos Tevez scored four times and Lionel Messi bagged a hattrick as Tevez' 'Apache XI' defeated a Boca Juniors All Stars team 7-5 at La Bombonera.",
-      "published": "Sun, 20 Dec 2026 21:57:50 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Cristiano Ronaldo fails to edge closer to 1,000 goals, but notches crucial assist",
-      "summary": "Cristiano Ronaldo failed to add to his goal tally as he approaches number 1,000 for his career, but he still notched an assist in Al Nassr's 2-0 victory over Al Kholood.",
-      "published": "Sun, 20 Dec 2026 21:57:50 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Sundowns' Arthur has emergency surgery after head injury in training",
-      "summary": "Mamelodi Sundowns have confirmed striker Arthur Sales was hospitalised with a serious head injury following a collision in Saturday training, leading to the postponement of Sunday's South African Premiership clash with Stellenbosch FC.",
-      "published": "Sun, 20 Dec 2026 21:57:50 EST"
+      "source": "Football | The Guardian",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
+      "summary": "<p>Johan Manzambi, Cape Verde’s World Cup hero Vozinha and Aleksandar Pavlovic are among the first 30 names on our annual countdown</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theguardian.",
+      "published": "Mon, 21 Dec 2026 08:00:36 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
-      "summary": "<p></p><p>Manchester United will be bottom of the table on Christmas Day and history shows that only four teams during the Premier League era have avoided relegation from this desperate position. Yet anybody who watched their second-half performance here will know there remains hope for them.</p><p>United trailed 3-1 f",
-      "published": "Sun, 20 Dec 2026 18:46:41 GMT"
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "summary": "<p>Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-gold",
+      "published": "Mon, 21 Dec 2026 06:00:30 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+      "summary": "<p>Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned</p><p>This was a strange game between two strange teams. Then again, we are now at the midwinter point of a genuinely strange Premier League season and this was an afternoon at the Emirates Stadiu",
+      "published": "Sun, 20 Dec 2026 22:10:03 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+      "summary": "<p>Senegal striker is thriving again under the direction of Unai Emery after a challenging spell on Chelsea’s books</p><p>Nicolas Jackson had not long left the pitch cradling the match ball, but Unai Emery was typically restrained and refused to heap praise on the striker. Jackson’s hat-trick in last Sunday’s <a href=\"",
+      "published": "Mon, 21 Dec 2026 08:00:29 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
-      "summary": "<ul><li><p>Ipswich without a win in 10 matches</p></li><li><p>Garcia, Pereira and Corberán among contenders</p></li></ul><p>Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games.</p><p>O’Neil departs after a spell ",
+      "summary": "<ul><li><p>Ipswich’s hammered 4-0 by Brighton proves final straw</p></li><li><p>Garcia, Pereira and Corberán among contenders for job</p></li></ul><p>Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games.</p><p>O’N",
       "published": "Sun, 20 Dec 2026 20:03:00 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
-      "summary": "<ul><li><p> Chelsea not ready to end winger’s troubled loan spell</p></li><li><p>Emery expected to keep leaving Argentinian out of squad</p></li></ul><p>Chelsea have no plans to help Alejandro Garnacho out of his Aston Villa misery during the mid-season transfer window, with Xabi Alonso saying it was “not something tha",
-      "published": "Sun, 20 Dec 2026 22:30:17 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -188,18 +152,6 @@
       "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
       "summary": "<p>For David Moyes, a 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended an alarming run to six league matches without a win and Everton’s manager could only drag his fingers down his cheeks when, in the final minute of normal time, Thierno Barry failed to feast ",
       "published": "Sun, 20 Dec 2026 16:12:41 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
-      "summary": "<ul><li><p>Match against Manchester City paused for 10 minutes</p></li><li><p>Manchester United’s unbeaten run ends against Spurs</p></li></ul><p>Hikaru Kitagawa was taken to hospital for tests on a neck injury sustained during the second half of <strong>Everton’s</strong> 5-1 defeat at <strong>Manchester City</strong>",
-      "published": "Sun, 20 Dec 2026 21:38:38 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
-      "summary": "<p>Albeit nobody was willing to admit it, this was the result that ends Hearts’ hopes of ending a four-decade wait for a non‑Old Firm side to be crowned champions of Scotland. For this season, at least. Derek McInnes is presiding over a relentless, powerful Rangers side who are now the legitimate favourites for the tit",
-      "published": "Sun, 20 Dec 2026 16:37:22 GMT"
     }
   ],
   "verified_fixtures": [

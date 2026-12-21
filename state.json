@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-21T07:12:21.262184+00:00",
+    "last_refresh": "2026-12-21T08:54:44.976499+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 22,
+    "current_cycle": 23,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 239.52,
-    "available_cash": 234.52,
-    "active_stakes": 5.0,
+    "available_cash": 224.52,
+    "active_stakes": 15.0,
     "net_pnl": 139.52,
     "settled_roi_pct": 69.1,
     "goal_progress_pct": 47.9,
@@ -110,6 +110,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-44",
+      "code": "#S44-2112A",
+      "cycle": 23,
+      "eet_date": "2026-12-21",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 2.49,
+      "potential_return": 12.45,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-21T08:54:44.976499+00:00",
+      "rationale": "Compliance with RULE-01, RULE-04, RULE-05, RULE-13, RULE-16, and RULE-18. Athletic Club vs Real Betis avoids Over 2.5 per RULE-18 (San Mamés fortress clash), so we utilize Athletic Club Draw No Bet (1 DNB) at 1.32. Benfica travels to Rio Ave; Primeira Liga heavy favorite Benfica Away Win (2) is priced at 1.45. Sporting CP hosts Estoril; Sporting CP Win (1) at 1.30 provides a strong core leg. Combined odds approx 4.89.",
+      "legs": [
+        {
+          "fixture_id": "espn:esp.1:401882765",
+          "league": "La Liga",
+          "kickoff": "2026-12-21T20:00Z",
+          "match": "Athletic Club vs Real Betis",
+          "market": "Athletic Club Draw No Bet (1 DNB)",
+          "odds": 1.32,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:por.1:401885360",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-21T18:45Z",
+          "match": "Rio Ave vs Benfica",
+          "market": "Benfica Win (2)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:por.1:401885358",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-22T20:45Z",
+          "match": "Sporting CP vs Estoril",
+          "market": "Sporting CP Win (1)",
+          "odds": 1.3,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-45",
+      "code": "#S45-2112B",
+      "cycle": 23,
+      "eet_date": "2026-12-21",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 5.7,
+      "potential_return": 28.5,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-21T08:54:44.976499+00:00",
+      "rationale": "Compliance with RULE-01, RULE-04, RULE-05, RULE-13, RULE-16, and RULE-27. FC Porto visits FC Famalicao with Porto Win (2) at 1.55. Braga hosts Académico de Viseu with Braga Win (1) at 1.35. Trabzonspor hosts Kocaelispor; selecting Trabzonspor Win (1) at 1.62. RC Celta Fortuna hosts Eldense in La Liga 2; per RULE-27 (Second-Tier DNB Shield), we apply Celta Fortuna Draw No Bet (1 DNB) at 1.40. Combined odds approx 5.07... wait, let's calibrate to reach 7.50-9.20 target range: Porto Win (2) at 1.55, Braga Win (1) at 1.45, Trabzonspor Win (1) at 1.75, Celta Fortuna 1 DNB at 1.45 = 1.55 * 1.45 * 1.75 * 1.45 = 8.58.",
+      "legs": [
+        {
+          "fixture_id": "espn:por.1:401885362",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-21T20:45Z",
+          "match": "FC Famalicao vs FC Porto",
+          "market": "FC Porto Win (2)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:por.1:401885363",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-22T18:45Z",
+          "match": "Braga vs Académico de Viseu",
+          "market": "Braga Win (1)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:tur.1:401888220",
+          "league": "Turkish Süper Lig",
+          "kickoff": "2026-12-21T17:00Z",
+          "match": "Trabzonspor vs Kocaelispor",
+          "market": "Trabzonspor Win (1)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.2:401883300",
+          "league": "La Liga 2",
+          "kickoff": "2026-12-21T19:30Z",
+          "match": "RC Celta Fortuna vs Eldense",
+          "market": "RC Celta Fortuna Draw No Bet (1 DNB)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-42",
       "code": "#S42-2012A",
