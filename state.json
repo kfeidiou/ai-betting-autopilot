@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-21T08:54:44.976499+00:00",
+    "last_refresh": "2026-12-21T09:53:09.478674+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -132,7 +132,7 @@
           "match": "Athletic Club vs Real Betis",
           "market": "Athletic Club Draw No Bet (1 DNB)",
           "odds": 1.32,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -143,7 +143,7 @@
           "match": "Rio Ave vs Benfica",
           "market": "Benfica Win (2)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -154,7 +154,7 @@
           "match": "Sporting CP vs Estoril",
           "market": "Sporting CP Win (1)",
           "odds": 1.3,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -182,7 +182,7 @@
           "match": "FC Famalicao vs FC Porto",
           "market": "FC Porto Win (2)",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -193,7 +193,7 @@
           "match": "Braga vs Académico de Viseu",
           "market": "Braga Win (1)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -204,7 +204,7 @@
           "match": "Trabzonspor vs Kocaelispor",
           "market": "Trabzonspor Win (1)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -215,7 +215,7 @@
           "match": "RC Celta Fortuna vs Eldense",
           "market": "RC Celta Fortuna Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
