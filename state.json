@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-21T18:41:19.569547+00:00",
+    "last_refresh": "2026-12-21T19:40:24.591332+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 239.52,
+    "total_equity": 234.52,
     "available_cash": 224.52,
-    "active_stakes": 15.0,
-    "net_pnl": 139.52,
-    "settled_roi_pct": 69.1,
-    "goal_progress_pct": 47.9,
+    "active_stakes": 10.0,
+    "net_pnl": 134.52,
+    "settled_roi_pct": 64.2,
+    "goal_progress_pct": 46.9,
     "settled_wins": 10,
-    "settled_losses": 23,
+    "settled_losses": 24,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -143,8 +143,8 @@
           "match": "Rio Ave vs Benfica",
           "market": "Benfica Win (2)",
           "odds": 1.45,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-2",
           "result": "PENDING"
         },
         {
@@ -169,9 +169,9 @@
       "stake": 5.0,
       "total_odds": 5.7,
       "potential_return": 28.5,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-21T08:54:44.976499+00:00",
       "rationale": "Compliance with RULE-01, RULE-04, RULE-05, RULE-13, RULE-16, and RULE-27. FC Porto visits FC Famalicao with Porto Win (2) at 1.55. Braga hosts Académico de Viseu with Braga Win (1) at 1.35. Trabzonspor hosts Kocaelispor; selecting Trabzonspor Win (1) at 1.62. RC Celta Fortuna hosts Eldense in La Liga 2; per RULE-27 (Second-Tier DNB Shield), we apply Celta Fortuna Draw No Bet (1 DNB) at 1.40. Combined odds approx 5.07... wait, let's calibrate to reach 7.50-9.20 target range: Porto Win (2) at 1.55, Braga Win (1) at 1.45, Trabzonspor Win (1) at 1.75, Celta Fortuna 1 DNB at 1.45 = 1.55 * 1.45 * 1.75 * 1.45 = 8.58.",
       "legs": [
@@ -204,9 +204,9 @@
           "match": "Trabzonspor vs Kocaelispor",
           "market": "Trabzonspor Win (1)",
           "odds": 1.75,
-          "live_status": "84'",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "0-1",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:esp.2:401883300",
@@ -215,11 +215,17 @@
           "match": "RC Celta Fortuna vs Eldense",
           "market": "RC Celta Fortuna Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "9'",
+          "score": "0-0",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-21T19:40:30.043361+00:00",
+        "root_cause": "Trabzonspor hosted Kocaelispor in the Turkish Süper Lig and suffered a shock 0-1 home defeat despite being priced as clear favorites at 1.75. The hosts failed to break down a resilient low block, ultimately conceding on a counter-attack while demonstrating finishing variance and vulnerability in high-frequency domestic environments.",
+        "lesson_learned": "Straight home win (1) selections on mid-to-high priced favorites in the Turkish Süper Lig carry high volatility due to disciplined defensive visitors and counter-attacking efficiency. Such legs require Draw No Bet (DNB) or Double Chance protection rather than naked moneyline exposure."
+      }
     },
     {
       "id": "SLIP-42",
@@ -2345,9 +2351,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-42",
       "created_at": "2026-12-20T21:43:44.712519+00:00"
+    },
+    {
+      "id": "RULE-34",
+      "title": "Turkish Süper Lig Home Favorite DNB Shield",
+      "desc": "Do not select straight 1X2 home win (1) picks priced between 1.50 and 1.80 in Turkish Süper Lig fixtures; mandate Draw No Bet (DNB) or Double Chance protection to hedge against low-block counter-attacking upset vulnerabilities.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-45",
+      "created_at": "2026-12-21T19:40:30.043361+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-21T19:40:30.043361+00:00",
+      "trigger_slip": "SLIP-45",
+      "root_cause": "Trabzonspor hosted Kocaelispor in the Turkish Süper Lig and suffered a shock 0-1 home defeat despite being priced as clear favorites at 1.75. The hosts failed to break down a resilient low block, ultimately conceding on a counter-attack while demonstrating finishing variance and vulnerability in high-frequency domestic environments.",
+      "lesson_learned": "Straight home win (1) selections on mid-to-high priced favorites in the Turkish Süper Lig carry high volatility due to disciplined defensive visitors and counter-attacking efficiency. Such legs require Draw No Bet (DNB) or Double Chance protection rather than naked moneyline exposure.",
+      "rule_added": "RULE-34"
+    },
     {
       "timestamp": "2026-12-20T21:43:44.712519+00:00",
       "trigger_slip": "SLIP-42",
