@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-21T21:35:35.200284+00:00",
+    "last_refresh": "2026-12-21T22:36:03.531610+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 234.52,
+    "total_equity": 229.52,
     "available_cash": 224.52,
-    "active_stakes": 10.0,
-    "net_pnl": 134.52,
-    "settled_roi_pct": 64.2,
-    "goal_progress_pct": 46.9,
+    "active_stakes": 5.0,
+    "net_pnl": 129.52,
+    "settled_roi_pct": 59.5,
+    "goal_progress_pct": 45.9,
     "settled_wins": 10,
-    "settled_losses": 24,
+    "settled_losses": 25,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -132,9 +132,9 @@
           "match": "Athletic Club vs Real Betis",
           "market": "Athletic Club Draw No Bet (1 DNB)",
           "odds": 1.32,
-          "live_status": "72'",
+          "live_status": "FT",
           "score": "2-1",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:por.1:401885360",
@@ -292,9 +292,9 @@
       "stake": 5.0,
       "total_odds": 7.95,
       "potential_return": 39.75,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-20T08:38:40.735973+00:00",
       "rationale": "SLIP-43 targets high-value multiplier potential while adhering to strict governance filters across top European domestic leagues. Freiburg vs Stuttgart and Chelsea vs Aston Villa feature strong attacking profiles for Over 2.5 Goals. DNB shields are deployed on high-variance away trips for AEK Athens in Greece and KAA Gent in Belgium to guard against home low-block draw traps. Combined odds of 7.95 comfortably fall within the mandated 7.50–9.20 sprint range.",
       "legs": [
@@ -316,9 +316,9 @@
           "match": "Chelsea vs Aston Villa",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "77'",
+          "live_status": "FT",
           "score": "0-2",
-          "result": "PENDING"
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:gre.1:401896707",
@@ -342,7 +342,13 @@
           "score": "3-2",
           "result": "WON"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-21T22:36:08.720331+00:00",
+        "root_cause": "Slip SLIP-43 failed due to the Chelsea vs Aston Villa Over 2.5 Goals leg, which settled as LOST after Aston Villa secured a clean 2-0 away victory. Chelsea's stagnant attacking execution and failure to break down Unai Emery's disciplined low block resulted in an under-match rather than the expected high-scoring profile.",
+        "lesson_learned": "When selecting Over 2.5 Goals in Premier League fixtures involving top-six contenders with elite tactical managers known for defensive pragmatism in away fixtures, standard offensive metrics can be neutralized by low-block mastery."
+      }
     },
     {
       "id": "SLIP-40",
@@ -2359,9 +2365,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-45",
       "created_at": "2026-12-21T19:40:30.043361+00:00"
+    },
+    {
+      "id": "RULE-35",
+      "title": "Top-Six Premier League Tactical Low-Block Goal Cap",
+      "desc": "Do not select Over 2.5 Goals in Premier League clashes between traditional top-six clubs and tactically disciplined away sides managed by defensive specialists (e.g., Unai Emery); mandate team total alternatives or avoid match goal markets entirely to protect against low-scoring tactical stalemates.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-43",
+      "created_at": "2026-12-21T22:36:08.720331+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-21T22:36:08.720331+00:00",
+      "trigger_slip": "SLIP-43",
+      "root_cause": "Slip SLIP-43 failed due to the Chelsea vs Aston Villa Over 2.5 Goals leg, which settled as LOST after Aston Villa secured a clean 2-0 away victory. Chelsea's stagnant attacking execution and failure to break down Unai Emery's disciplined low block resulted in an under-match rather than the expected high-scoring profile.",
+      "lesson_learned": "When selecting Over 2.5 Goals in Premier League fixtures involving top-six contenders with elite tactical managers known for defensive pragmatism in away fixtures, standard offensive metrics can be neutralized by low-block mastery.",
+      "rule_added": "RULE-35"
+    },
     {
       "timestamp": "2026-12-21T19:40:30.043361+00:00",
       "trigger_slip": "SLIP-45",
