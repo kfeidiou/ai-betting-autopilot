@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-21T19:40:24.591332+00:00",
+    "last_refresh": "2026-12-21T20:35:28.343905+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -132,8 +132,8 @@
           "match": "Athletic Club vs Real Betis",
           "market": "Athletic Club Draw No Bet (1 DNB)",
           "odds": 1.32,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "34'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
@@ -143,8 +143,8 @@
           "match": "Rio Ave vs Benfica",
           "market": "Benfica Win (2)",
           "odds": 1.45,
-          "live_status": "HT",
-          "score": "1-2",
+          "live_status": "90'+1'",
+          "score": "2-5",
           "result": "PENDING"
         },
         {
@@ -316,8 +316,8 @@
           "match": "Chelsea vs Aston Villa",
           "market": "Over 2.5 Goals",
           "odds": 1.75,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "36'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
