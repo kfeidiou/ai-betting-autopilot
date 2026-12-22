@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:36:18.856533+00:00",
+  "updated_at": "2026-12-22T23:31:09.778302+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -89,21 +89,21 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "published": "Tue, 22 Dec 2026 22:51:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Anderson vows to 'give it everything' after statement Ally Pally victory",
+      "summary": "",
+      "published": "Tue, 22 Dec 2026 23:15:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "'Unbelievable...an honour' - Athers reveals unexpected meeting with Mandela",
       "summary": "Speaking on the Sky Sports Cricket Podcast, Michael Atherton opens up on his unexpected meeting with Nelson Mandela, during a previous trip to South Africa.",
       "published": "Tue, 22 Dec 2026 18:40:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Howard to start as Steelers make latest quarterback change",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 15:40:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 14:45:00 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,21 +113,33 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "summary": "<p>Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide</p><p>A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020.</p><p>Three def",
-      "published": "Tue, 22 Dec 2026 15:57:53 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "England assistant Anthony Barry in talks to become Ipswich manager",
       "summary": "<ul><li><p>Barry closes in on first senior managerial role</p></li><li><p>Gary O’Neil was sacked after 4-0 loss by Brighton</p></li></ul><p>Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage their faltering Prem",
       "published": "Tue, 22 Dec 2026 20:58:10 GMT"
     },
     {
       "source": "Football | The Guardian",
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "summary": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents</p><p>There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between",
+      "published": "Tue, 22 Dec 2026 19:00:11 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "summary": "<p>Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide</p><p>A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020.</p><p>Three def",
+      "published": "Tue, 22 Dec 2026 15:57:53 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
       "summary": "<ul><li><p>‘I made the best memories of my career here,’ striker says</p></li><li><p>Australia forward signs three-and-a-half-year contract</p></li></ul><p>Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side.</p><p>It was revealed ",
       "published": "Tue, 22 Dec 2026 16:32:04 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "summary": "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup fin",
+      "published": "Tue, 22 Dec 2026 15:47:35 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -138,20 +150,8 @@
     {
       "source": "Football | The Guardian",
       "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
-      "summary": "<ul><li><p>Inter 1-2 Lazio</p></li><li><p>Djed Spence scored late on to set up tense finish</p></li></ul><p>The Serie A leaders, Lazio, survived a late Inter onslaught to clinch a ⁠thrilling victory in the Italian Supercoppa thanks to Gustav Isaksen’s double and Christos Mandas’ string ⁠of stunning saves at ⁠San ​Siro.",
+      "summary": "<ul><li><p>Inter 1-2 Lazio (Spence 76; Isaksen 29, 56)</p></li><li><p>Djed Spence scores late on to set up tense finish</p></li></ul><p>The Serie A leaders, Lazio, survived a late Inter onslaught to clinch a ⁠thrilling victory in the Italian Supercoppa thanks to Gustav Isaksen’s double and Christos Mandas’ string ⁠of s",
       "published": "Tue, 22 Dec 2026 22:27:36 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "summary": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents</p><p>There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between",
-      "published": "Tue, 22 Dec 2026 19:00:11 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "summary": "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup fin",
-      "published": "Tue, 22 Dec 2026 15:47:35 GMT"
     }
   ],
   "verified_fixtures": [
