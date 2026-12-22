@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:35:21.812592+00:00",
+  "updated_at": "2026-12-22T00:49:37.418459+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,33 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "published": "Tue, 22 Dec 2026 00:06:14 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+      "published": "Tue, 22 Dec 2026 00:07:19 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+      "published": "Mon, 21 Dec 2026 21:09:37 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
       "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
       "published": "Mon, 21 Dec 2026 14:14:15 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "published": "Mon, 21 Dec 2026 23:59:48 GMT"
     },
     {
       "source": "BBC Sport",
@@ -34,28 +58,40 @@
       "published": "Mon, 21 Dec 2026 10:44:59 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "'I felt I was representing all girls' - life as a female Premier League official",
-      "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
-      "published": "Mon, 21 Dec 2026 06:49:31 GMT"
+      "source": "SkySports | News",
+      "title": "Mardle: How teenager Self is 'Littler-like'",
+      "summary": "<em>Sky Sports Darts</em>' Wayne Mardle believes teenager Archie Self's composure is \"Luke Littler-like\" after the 17-year-old battled through to the third round of the World Darts Championship.",
+      "published": "Mon, 21 Dec 2026 23:45:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Martinez confirmed as new USA manager",
-      "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
-      "published": "Mon, 21 Dec 2026 14:52:15 GMT"
+      "source": "SkySports | News",
+      "title": "17-year-old Self sets Worlds alight again with Aspinall latest seed to fall",
+      "summary": "Seventeen-year-old prodigy Archie Self came up with a tie-break 3-2 victory over Joe Hunt to book his spot in the last 32 at the World Darts Championship as Nathan Aspinall suffered a shock 3-1 defeat to Callan Rydz.",
+      "published": "Mon, 21 Dec 2026 22:10:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Pocognoli - from humble beginnings to Scotland job",
-      "summary": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
-      "published": "Mon, 21 Dec 2026 09:20:06 GMT"
+      "source": "SkySports | News",
+      "title": "'A star is born!' - Ally Pally erupts as Self seals epic win with RIDICULOUS final leg!",
+      "summary": "Take a look as Archie Self sealed an epic comeback victory against Joe Hunt, with a brilliant 13-dart finish",
+      "published": "Mon, 21 Dec 2026 21:30:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "I block critics on social media - Kerkez",
-      "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
-      "published": "Mon, 21 Dec 2026 12:01:07 GMT"
+      "source": "SkySports | News",
+      "title": "Humphries happy to be 'drama-free' but with room for improvement after another 3-0 win",
+      "summary": "",
+      "published": "Mon, 21 Dec 2026 18:34:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'That's an upset!' - DRAMA as Aspinall's darts collide before Rydz seals win",
+      "summary": "Take a look at the late drama during Nathan Aspinall's clash against Callan Rydz, as The Asp's darts collided, before he ultimately exited the tournament.",
+      "published": "Mon, 21 Dec 2026 22:59:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
+      "summary": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
+      "published": "Mon, 21 Dec 2026 22:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,69 +101,15 @@
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Teenager Self in action with Humphries to come LIVE!",
-      "summary": "",
-      "published": "Mon, 21 Dec 2026 18:34:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
       "title": "Price withdraws from 2027 Premier League Darts",
       "summary": "Gerwyn Price has withdrawn from the 2027 Premier League Darts.",
       "published": "Mon, 21 Dec 2026 16:31:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Berlanga to fight Northern Ireland's Coyle on January 29 live on Sky",
-      "summary": "Edgar Berlanga will fight Derry&#8217;s unbeaten Connor Coyle in Las Vegas on Friday January 29, live on Sky Sports.",
-      "published": "Mon, 21 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Did the NFL's 'Bambi' just spark new era in Vegas?",
-      "summary": "Fernando Mendoza kept running. And running. And running. On his way to the end zone, and to a new nickname.",
-      "published": "Mon, 21 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Indian football chief 'fully supports' British players wanting call-up",
-      "summary": "All India Football Federation (AIFF) president Praful Patel \"fully supports\" the five British Indians playing in England who have written to authorities declaring their interest in representing the national team.",
-      "published": "Mon, 21 Dec 2026 15:05:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Stick or twist? The selection headaches facing England for second Test",
-      "summary": "After England's superb first Test victory over South Africa left Joe Root and Stephen Fleming with a selection dilemma, Sky Sports Cricket's Michael Atherton and Sir James Anderson reveal who they would pick for the Boxing Day Test at Centurion.",
-      "published": "Mon, 21 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Mayer explains Cameron feud: 'I was surprised at how angry she got'",
-      "summary": "Mikaela Mayer rematches Chantelle Cameron on Christmas Eve in Dubai after losing their unified super-welterweight world title fight earlier this year.",
-      "published": "Mon, 21 Dec 2026 17:30:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
-      "title": "Chelsea v Aston Villa: Premier League – live",
-      "summary": "<p>⚽️ Premier League updates from the 8pm GMT kick-off<br />⚽️ <a href=\"https://www.theguardian.com/football/premierleague/table\">How they stand</a> | <a href=\"https://www.instagram.com/guardian_sport/\">Follow us on Instagram</a> | <a href=\"mailto:scott.murray@theguardian.com\">Mail Scott</a></p><p><strong>Unai Emery ta",
-      "published": "Mon, 21 Dec 2026 20:29:33 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-      "summary": "<ul><li><p>Fifa’s chief financial officer among those not informed</p></li><li><p>Project intended to start in Gaza still not off the ground</p></li></ul><p>Gianni Infantino sidelined the Fifa council and other key committees when pledging that the world governing body would spearhead a <a href=\"https://www.theguardian",
-      "published": "Mon, 21 Dec 2026 17:30:40 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "summary": "<ul><li><p>United saw striker as option to help fight to avoid drop</p></li><li><p>Watkins: ‘I made this step for a reason. I am very happy’</p></li></ul><p>Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to ­Mauricio Poche",
-      "published": "Mon, 21 Dec 2026 19:10:44 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
-      "summary": "<p>The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas</p><p>Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried a new sporting director and a new coach – two of t",
-      "published": "Mon, 21 Dec 2026 16:08:19 GMT"
+      "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+      "summary": "<p>Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red ca",
+      "published": "Mon, 21 Dec 2026 22:00:56 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,35 +119,42 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-      "summary": "<ul><li><p>Vision for team: ‘Be arrogant and take risks’</p></li><li><p>US Soccer spoke to 15 candidates to replace Pochettino</p></li><li><p>Ex-Portugal boss will relocate to Georgia for role</p></li></ul><p>Roberto Martínez is back in international management, announced Monday morning as the new coach of the US men’s",
-      "published": "Mon, 21 Dec 2026 14:01:54 GMT"
+      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+      "summary": "<ul><li><p>Fifa’s chief financial officer among those not informed</p></li><li><p>Project intended to start in Gaza still not off the ground</p></li></ul><p>Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a <a href=\"https://www.theguardi",
+      "published": "Mon, 21 Dec 2026 17:30:40 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-      "summary": "<ul><li><p>Australia striker is club’s joint all-time top goalscorer</p></li><li><p>Gotham likely to demand large fee for 33-year-old</p></li></ul><p>Chelsea are exploring the possibility of re-signing Sam Kerr in January, the Guardian can reveal.</p><p>The 33-year-old Australia forward left Chelsea at the end of last ",
-      "published": "Mon, 21 Dec 2026 11:08:29 GMT"
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "summary": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by Christmas period</p></li></ul><p>Manchester City’s appeal against <a href=\"https://www.theguardian.com/football/2026/sep/29/manchester-city-found-guilty-all-premier-league-charges-rule-breaches\">a ruling ",
+      "published": "Mon, 21 Dec 2026 22:40:58 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-      "summary": "<p>Club’s film-producer owner lets rip on social media and in a TV phone-in after another disappointing Serie A result</p><p>Twas the last round before Christmas, but Serie A showed no signs of calming down. Lazio, whose year began with fans accusing their owner of <a href=\"https://www.theguardian.com/football/2026/sep",
-      "published": "Mon, 21 Dec 2026 13:43:56 GMT"
+      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "summary": "<ul><li><p>United saw striker as an option to ease relegation fears</p></li><li><p>Watkins: ‘I made this step for a reason. I am very happy’</p></li></ul><p>Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to ­Mauricio Poche",
+      "published": "Mon, 21 Dec 2026 19:10:44 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+      "summary": "<p>Champions have developed a habit of doing things the hard way – they must now rediscover their suffocating control</p><p>When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. There were 49 minutes on the Emirates Stadium clock",
+      "published": "Mon, 21 Dec 2026 15:43:54 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+      "summary": "<p>The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides</p><p>Before wading through <a href=\"https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job\">the hand-wringing</a> about the ambition ",
+      "published": "Mon, 21 Dec 2026 17:20:40 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
+      "summary": "<p>The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas</p><p>Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried a new sporting director and a new coach – two of t",
+      "published": "Mon, 21 Dec 2026 16:08:19 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:por.1:401885362",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-21T20:45Z",
-      "home": "FC Famalicao",
-      "away": "FC Porto",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:por.1:401885363",
       "league": "Primeira Liga",
@@ -183,6 +172,17 @@
       "kickoff_utc": "2026-12-22T20:45Z",
       "home": "Sporting CP",
       "away": "Estoril",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:gre.1:401896717",
+      "league": "Greek Super League",
+      "kickoff_utc": "2026-12-23T18:00Z",
+      "home": "Olympiacos",
+      "away": "AEK Athens",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
