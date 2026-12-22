@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:54:58.621817+00:00",
+  "updated_at": "2026-12-22T09:46:37.202165+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -41,6 +41,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+      "published": "Tue, 22 Dec 2026 09:37:14 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Who has made Troy's Premier League team of the week?",
       "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
       "published": "Mon, 21 Dec 2026 23:59:48 GMT"
@@ -52,15 +58,9 @@
       "published": "Tue, 22 Dec 2026 08:33:12 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Neymar extends contract with Santos",
-      "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
-      "published": "Tue, 22 Dec 2026 08:34:53 GMT"
-    },
-    {
       "source": "SkySports | News",
       "title": "Draper set to return in Australian Open qualifying",
-      "summary": "Jack Draper has been included in the qualifying entry list for the Australian Open with the former British No 1 set to make his return after injury.",
+      "summary": "Jack Draper has been included in the qualifying entry list for the Australian Open with the British player set to make his return after injury.",
       "published": "Tue, 22 Dec 2026 08:06:00 GMT"
     },
     {
