@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:56:26.362931+00:00",
+  "updated_at": "2026-12-22T14:47:38.585362+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -12,7 +12,7 @@
     {
       "source": "BBC Sport",
       "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+      "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
       "published": "Tue, 22 Dec 2026 10:12:36 GMT"
     },
     {
@@ -35,6 +35,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+      "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+      "published": "Tue, 22 Dec 2026 14:26:55 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Who has made Troy's Premier League team of the week?",
       "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
       "published": "Mon, 21 Dec 2026 23:59:48 GMT"
@@ -52,14 +58,8 @@
       "published": "Tue, 22 Dec 2026 00:07:19 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
-      "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
-      "published": "Mon, 21 Dec 2026 20:47:06 GMT"
-    },
-    {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Suljovic-Gurney into deciding set with Hood, Bunting to come LIVE!",
+      "title": "World Darts Championship: Gurney fights back to beat Suljovic with Hood to come LIVE!",
       "summary": "",
       "published": "Tue, 22 Dec 2026 12:00:00 GMT"
     },
@@ -106,6 +106,54 @@
       "published": "Tue, 22 Dec 2026 10:24:00 GMT"
     },
     {
+      "source": "www.espn.com - SOCCER",
+      "title": "Welcome to the world's smallest soccer league, where the same two teams play every single week",
+      "summary": "The Isles of Scilly, 30 miles off England's southwest coast, is proudly home to a league comprising two teams that play each other 24 times a season.",
+      "published": "Tue, 22 Dec 2026 05:41:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Neymar 'stays home,' signs contract extension with Santos through 2027",
+      "summary": "Neymar has extended his contract with Santos through 2027, keeping the 34-year-old star at his boyhood club.",
+      "published": "Tue, 22 Dec 2026 09:33:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
+      "summary": "Former Belgium and Portugal manager Roberto Martínez was appointed USMNT head coach on Monday for the 2030 World Cup cycle.",
+      "published": "Tue, 22 Dec 2026 09:33:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Man City appeal hearing ends, club awaits Premier League rule breaches verdict",
+      "summary": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
+      "published": "Tue, 22 Dec 2026 09:33:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Sources: Phil Neville among contenders for Columbus Flight coach job in NWSL",
+      "summary": "Former England women's manager Phil Neville is on the shortlist of names in consideration to become the first head coach of 2028 NWSL expansion team Columbus Flight, multiple sources confirmed to ESPN.",
+      "published": "Tue, 22 Dec 2026 09:33:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Yamal opts for Boca Juniors shirt while on holiday in Dubai",
+      "summary": "Lamine Yamal is continuing his recovery from a hamstring injury in Dubai, where he has swapped Barcelona's colours for a Boca Juniors shirt.",
+      "published": "Tue, 22 Dec 2026 09:33:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Spain Supreme Court upholds Rubiales conviction for unsolicited kiss on Hermoso",
+      "summary": "Spain's Supreme Court dismissed Luis Rubiales' appeal to overturn a sexual assault conviction for an unsolicited kiss on national team player Jenni Hermoso.",
+      "published": "Tue, 22 Dec 2026 09:33:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Sources: Richarlison verbally agrees to leave Tottenham for Trabzonspor",
+      "summary": "Richarlison has verbally agreed to join Trabzonspor as Tottenham finalise a deal worth around €12million, sources have told ESPN.",
+      "published": "Tue, 22 Dec 2026 09:33:26 EST"
+    },
+    {
       "source": "Football | The Guardian",
       "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
       "summary": "<p>Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.",
@@ -119,15 +167,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
-      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
+      "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+      "summary": "<p>The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through</p><p>By <a href=\"https://twitter.com/playing_shadows\">Playing in the Shadows</a></p><p>Ipswich knew what to expect when they were promoted to the Premier League this season, but it was a shock w",
+      "published": "Tue, 22 Dec 2026 14:00:04 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-      "summary": "<ul><li><p>Chelsea pay for errors from Acheampong and Estêvão</p></li><li><p>Emery feels festive cheer: ‘This is my Christmas today’</p></li></ul><p>Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to <a href=\"https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premie",
-      "published": "Mon, 21 Dec 2026 23:43:10 GMT"
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
+      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -143,9 +191,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
-      "summary": "<p><a href=\"https://x.com/FayeCarruthers\">Faye Carruthers</a> is joined by <a href=\"https://x.com/Soph_Downey\">Sophie Downey</a> and <a href=\"https://x.com/AyishaGulati\">Ayisha Gulati</a> to discuss Nick Cushing’s Arsenal arrival and the final weekend of WSL action this year</p><p><a href=\"https://www.theguardian.com/f",
-      "published": "Tue, 22 Dec 2026 11:54:45 GMT"
+      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+      "summary": "<ul><li><p>Chelsea pay for errors from Acheampong and Estêvão</p></li><li><p>Emery feels festive cheer: ‘This is my Christmas today’</p></li></ul><p>Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to <a href=\"https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premie",
+      "published": "Mon, 21 Dec 2026 23:43:10 GMT"
     },
     {
       "source": "Football | The Guardian",
