@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:43:44.359059+00:00",
+  "updated_at": "2026-12-22T11:39:01.011733+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -17,15 +17,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
-      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-      "published": "Tue, 22 Dec 2026 00:06:14 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "The teenager capped by three countries and tipped to replace Kane",
       "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
       "published": "Tue, 22 Dec 2026 07:31:03 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man City appeal hearing concludes - this is what happens now",
+      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+      "published": "Tue, 22 Dec 2026 10:39:11 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "published": "Tue, 22 Dec 2026 00:06:14 GMT"
     },
     {
       "source": "BBC Sport",
@@ -47,15 +53,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Rooney to star in new BBC football quiz show",
-      "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
-      "published": "Tue, 22 Dec 2026 08:00:07 GMT"
+      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+      "published": "Tue, 22 Dec 2026 09:37:14 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "After appeal hearing finishes, what next in Man City case?",
-      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
-      "published": "Tue, 22 Dec 2026 10:39:11 GMT"
+      "source": "SkySports | News",
+      "title": "Lyon snubbed again despite Australia injury crisis deepening",
+      "summary": "Australia have bolstered their injury-hit squad ahead of the third Test against New Zealand in Melbourne, although Nathan Lyon has once again been overlooked for a recall.",
+      "published": "Tue, 22 Dec 2026 10:02:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -71,9 +77,15 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Motor City set up New York final in WTGL after last-gasp LA win",
-      "summary": "Motor City Golf Club set up a clash against New York Golf Club in the inaugural WTGL Finals after Brooke Henderson sunk the winning putt on the last hole to beat Los Angeles Golf Club 8-4 in the second semi-final.",
-      "published": "Tue, 22 Dec 2026 06:09:00 GMT"
+      "title": "Does Brook need to change approach to rediscover best form?",
+      "summary": "After Harry Brook missed out on runs during <a href=\"https://www.skysports.com/cricket/news/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series\">England's stunning first-Test victory</a> over South Africa, Sir James Anderson analyses what the world's No 1-",
+      "published": "Tue, 22 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Damar Thomas could be the future of the heavyweight division",
+      "summary": "The heavyweight division in Britain has had a glorious past, with Anthony Joshua and Tyson Fury holding every major championship between them at their primes.",
+      "published": "Tue, 22 Dec 2026 10:24:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -83,27 +95,15 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Motor City set up New York final in WTGL after last-gasp LA win",
+      "summary": "Motor City Golf Club set up a clash against New York Golf Club in the inaugural WTGL Finals after Brooke Henderson sunk the winning putt on the last hole to beat Los Angeles Golf Club 8-4 in the second semi-final.",
+      "published": "Tue, 22 Dec 2026 06:09:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "17-year-old Self sets Worlds alight again with Aspinall latest seed to fall",
       "summary": "Seventeen-year-old prodigy Archie Self came up with a tie-break 3-2 victory over Joe Hunt to book his spot in the last 32 at the World Darts Championship as Nathan Aspinall suffered a shock 3-1 defeat to Callan Rydz.",
       "published": "Mon, 21 Dec 2026 22:10:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'A star is born!' - Ally Pally erupts as Self seals epic win with RIDICULOUS final leg!",
-      "summary": "Take a look as Archie Self sealed an epic comeback victory against Joe Hunt, with a brilliant 13-dart finish",
-      "published": "Mon, 21 Dec 2026 21:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Smith eyes another world title tilt: 'I'm bored of watching Littler winning’",
-      "summary": "Former world darts champion Michael Smith said he got \"bored of watching Luke Littler winning things\" as his form suffered amid an ongoing battle with arthritis in his right hand.",
-      "published": "Tue, 22 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Humphries happy to be 'drama-free' but with room for improvement after another 3-0 win",
-      "summary": "",
-      "published": "Mon, 21 Dec 2026 18:34:00 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,9 +113,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-      "summary": "<ul><li><p>Chelsea pay for errors from Acheampong and Estêvão</p></li><li><p>Emery feels festive cheer: ‘This is my Christmas today’</p></li></ul><p>Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to <a href=\"https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premie",
-      "published": "Mon, 21 Dec 2026 23:43:10 GMT"
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
+      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,9 +131,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
-      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
+      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+      "summary": "<ul><li><p>Chelsea pay for errors from Acheampong and Estêvão</p></li><li><p>Emery feels festive cheer: ‘This is my Christmas today’</p></li></ul><p>Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to <a href=\"https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premie",
+      "published": "Mon, 21 Dec 2026 23:43:10 GMT"
     },
     {
       "source": "Football | The Guardian",
