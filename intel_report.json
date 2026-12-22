@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:38:31.974050+00:00",
+  "updated_at": "2026-12-22T21:30:21.024188+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -47,15 +47,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Court upholds Rubiales conviction over World Cup kiss",
-      "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
-      "published": "Tue, 22 Dec 2026 16:41:08 GMT"
+      "title": "Sunderland want Amad return - Wednesday's gossip",
+      "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
+      "published": "Tue, 22 Dec 2026 21:18:22 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Ruiz leaves Brighton after only four months",
-      "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-      "published": "Tue, 22 Dec 2026 18:54:36 GMT"
+      "title": "Court upholds Rubiales conviction over World Cup kiss",
+      "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
+      "published": "Tue, 22 Dec 2026 16:41:08 GMT"
     },
     {
       "source": "SkySports | News",
@@ -107,9 +107,21 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+      "summary": "<ul><li><p>Barry closes in on first senior managerial role</p></li><li><p>Gary O’Neil was sacked after 4-0 loss by Brighton</p></li></ul><p>Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage their faltering Prem",
+      "published": "Tue, 22 Dec 2026 20:58:10 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
       "summary": "<p>Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide</p><p>A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020.</p><p>Three def",
       "published": "Tue, 22 Dec 2026 15:57:53 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "summary": "<ul><li><p>‘I made the best memories of my career here,’ striker says</p></li><li><p>Australia forward signs three-and-a-half-year contract</p></li></ul><p>Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side.</p><p>It was revealed ",
+      "published": "Tue, 22 Dec 2026 16:32:04 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,9 +137,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-      "summary": "<ul><li><p>‘I made the best memories of my career here,’ striker says</p></li><li><p>Australia forward signs three-and-a-half-year contract</p></li></ul><p>Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side.</p><p>It was revealed ",
-      "published": "Tue, 22 Dec 2026 16:32:04 GMT"
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "summary": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents</p><p>There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between",
+      "published": "Tue, 22 Dec 2026 19:00:11 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,35 +149,12 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "summary": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents</p><p>There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between",
-      "published": "Tue, 22 Dec 2026 19:00:11 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
-      "summary": "<ul><li><p>Middlesbrough fined £5,000 after mass confrontation</p></li><li><p>Goal celebration risked ‘provoking crowd violence’</p></li></ul><p>Southampton have been hit with an £80,000 fine by the Football Association after <a href=\"https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championsh",
-      "published": "Tue, 22 Dec 2026 15:14:24 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "David Squires on … Santa Haaland bringing joy to the football world",
       "summary": "<p>Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires/products/products-2026-12-22-12-46-27-david-squires-on-santa-haaland-bringing-joy-to-the-football-world\"><strong>Buy a copy of this c",
       "published": "Tue, 22 Dec 2026 11:38:31 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:por.1:401885358",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-22T20:45Z",
-      "home": "Sporting CP",
-      "away": "Estoril",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:gre.1:401896717",
       "league": "Greek Super League",
