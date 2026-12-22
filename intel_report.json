@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:47:38.585362+00:00",
+  "updated_at": "2026-12-22T15:43:17.629228+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -35,6 +35,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Bellingham takes nan as he is honoured by hometown",
+      "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+      "published": "Tue, 22 Dec 2026 15:38:48 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
       "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
       "published": "Tue, 22 Dec 2026 14:26:55 GMT"
@@ -52,14 +58,14 @@
       "published": "Tue, 22 Dec 2026 13:27:14 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-      "published": "Tue, 22 Dec 2026 00:07:19 GMT"
+      "source": "SkySports | News",
+      "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
+      "summary": "",
+      "published": "Tue, 22 Dec 2026 14:45:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Gurney fights back to beat Suljovic with Hood to come LIVE!",
+      "title": "World Darts Championship: Noppert vs Hood with Bunting to come LIVE!",
       "summary": "",
       "published": "Tue, 22 Dec 2026 12:00:00 GMT"
     },
@@ -98,12 +104,6 @@
       "title": "Does Brook need to change approach to rediscover best form?",
       "summary": "After Harry Brook missed out on runs during <a href=\"https://www.skysports.com/cricket/news/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series\">England's stunning first-Test victory</a> over South Africa, Sir James Anderson analyses what the world's No 1-",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Damar Thomas could be the future of the heavyweight division",
-      "summary": "The heavyweight division in Britain has had a glorious past, with Anthony Joshua and Tyson Fury holding every major championship between them at their primes.",
-      "published": "Tue, 22 Dec 2026 10:24:00 GMT"
     },
     {
       "source": "www.espn.com - SOCCER",
@@ -161,6 +161,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
+      "summary": "<ul><li><p>Middlesbrough fined £5,000 after mass confrontation</p></li><li><p>Goal celebration risked ‘provoking crowd violence’</p></li></ul><p>Southampton have been hit with an £80,000 fine by the Football Association after <a href=\"https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championsh",
+      "published": "Tue, 22 Dec 2026 15:14:24 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "David Squires on … Santa Haaland bringing joy to the football world",
       "summary": "<p>Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires/products/products-2026-12-16-12-05-07-david-squires-on-a-football-journeyman-serving-up-a-christmas-classic\"><strong>Buy a copy of th",
       "published": "Tue, 22 Dec 2026 11:38:31 GMT"
@@ -179,27 +185,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
-      "summary": "<p>Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion</p><p>“I ran my idea by a few people and they were like: ‘Fashion and football!?’ But, it just made so much sense to me,” says the founder and editor-in-chief of Season zine, Felicia Pennant.</p><p>Conceiv",
-      "published": "Tue, 22 Dec 2026 12:25:34 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
       "summary": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by Christmas period</p></li></ul><p>Manchester City’s appeal against <a href=\"https://www.theguardian.com/football/2026/sep/29/manchester-city-found-guilty-all-premier-league-charges-rule-breaches\">a ruling ",
       "published": "Mon, 21 Dec 2026 22:40:58 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-      "summary": "<ul><li><p>Chelsea pay for errors from Acheampong and Estêvão</p></li><li><p>Emery feels festive cheer: ‘This is my Christmas today’</p></li></ul><p>Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to <a href=\"https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premie",
-      "published": "Mon, 21 Dec 2026 23:43:10 GMT"
+      "title": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+      "summary": "<p>Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion</p><p>“I ran my idea by a few people and they were like: ‘Fashion and football!?’ But, it just made so much sense to me,” says the founder and editor-in-chief of Season zine, Felicia Pennant.</p><p>Conceiv",
+      "published": "Tue, 22 Dec 2026 12:25:34 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
-      "summary": "<p>The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter</p><p>North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to stay, says James Johnson, the former Fifa executive",
-      "published": "Tue, 22 Dec 2026 10:00:50 GMT"
+      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+      "summary": "<ul><li><p>Chelsea pay for errors from Acheampong and Estêvão</p></li><li><p>Emery feels festive cheer: ‘This is my Christmas today’</p></li></ul><p>Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to <a href=\"https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premie",
+      "published": "Mon, 21 Dec 2026 23:43:10 GMT"
     }
   ],
   "verified_fixtures": [
