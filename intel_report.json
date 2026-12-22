@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:00:15.141884+00:00",
+  "updated_at": "2026-12-22T08:54:58.621817+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -35,27 +35,33 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Rooney to star in new BBC football quiz show",
+      "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+      "published": "Tue, 22 Dec 2026 08:00:07 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Who has made Troy's Premier League team of the week?",
       "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
       "published": "Mon, 21 Dec 2026 23:59:48 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
-      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-      "published": "Mon, 21 Dec 2026 14:14:15 GMT"
+      "title": "Top for Christmas but will 2027 deliver for Boro?",
+      "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they  get the Premier League present they crave?",
+      "published": "Tue, 22 Dec 2026 08:33:12 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Tue, 22 Dec 2026 07:18:25 GMT"
+      "title": "Neymar extends contract with Santos",
+      "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
+      "published": "Tue, 22 Dec 2026 08:34:53 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "England assistant Barry on Ipswich job shortlist",
-      "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
-      "published": "Mon, 21 Dec 2026 12:35:27 GMT"
+      "source": "SkySports | News",
+      "title": "Draper set to return in Australian Open qualifying",
+      "summary": "Jack Draper has been included in the qualifying entry list for the Australian Open with the former British No 1 set to make his return after injury.",
+      "published": "Tue, 22 Dec 2026 08:06:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -100,34 +106,16 @@
       "published": "Mon, 21 Dec 2026 22:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-      "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. <em>Sky Sports News</em> explains what happens now...",
-      "published": "Mon, 21 Dec 2026 20:23:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
+      "summary": "<p>Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.",
+      "published": "Tue, 22 Dec 2026 08:00:06 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
       "summary": "<p>Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red ca",
       "published": "Mon, 21 Dec 2026 22:00:56 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
-      "summary": "<p>Johan Manzambi, Cape Verde’s World Cup hero Vozinha and Aleksandar Pavlovic are among the first 30 names on our annual countdown</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theguardian.",
-      "published": "Mon, 21 Dec 2026 08:00:36 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-      "summary": "<ul><li><p>Fifa’s chief financial officer among those not informed</p></li><li><p>Project intended to start in Gaza still not off the ground</p></li></ul><p>Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a <a href=\"https://www.theguardi",
-      "published": "Mon, 21 Dec 2026 17:30:40 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "summary": "<ul><li><p>United saw striker as an option to ease relegation fears</p></li><li><p>Watkins: ‘I made this step for a reason. I am very happy’</p></li></ul><p>Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to ­Mauricio Poche",
-      "published": "Mon, 21 Dec 2026 19:10:44 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -143,15 +131,27 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
+      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "summary": "<ul><li><p>United saw striker as an option to ease relegation fears</p></li><li><p>Watkins: ‘I made this step for a reason. I am very happy’</p></li></ul><p>Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to ­Mauricio Poche",
+      "published": "Mon, 21 Dec 2026 19:10:44 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
       "summary": "<p>The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides</p><p>Before wading through <a href=\"https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job\">the hand-wringing</a> about the ambition ",
       "published": "Mon, 21 Dec 2026 17:20:40 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
-      "summary": "<p>The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas</p><p>Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried a new sporting director and a new coach – two of t",
-      "published": "Mon, 21 Dec 2026 16:08:19 GMT"
+      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+      "summary": "<ul><li><p>Fifa’s chief financial officer among those not informed</p></li><li><p>Project intended to start in Gaza still not off the ground</p></li></ul><p>Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a <a href=\"https://www.theguardi",
+      "published": "Mon, 21 Dec 2026 17:30:40 GMT"
     }
   ],
   "verified_fixtures": [
