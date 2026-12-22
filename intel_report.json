@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:45:51.079731+00:00",
+  "updated_at": "2026-12-22T20:38:31.974050+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -14,6 +14,18 @@
       "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
       "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
       "published": "Tue, 22 Dec 2026 15:33:06 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man Utd consider move for England striker Toney",
+      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+      "published": "Tue, 22 Dec 2026 19:46:42 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+      "published": "Tue, 22 Dec 2026 20:19:51 GMT"
     },
     {
       "source": "BBC Sport",
@@ -44,18 +56,6 @@
       "title": "Ruiz leaves Brighton after only four months",
       "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
       "published": "Tue, 22 Dec 2026 18:54:36 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
-      "published": "Tue, 22 Dec 2026 10:12:36 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "The teenager capped by three countries and tipped to replace Kane",
-      "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
-      "published": "Tue, 22 Dec 2026 07:31:03 GMT"
     },
     {
       "source": "SkySports | News",
@@ -126,7 +126,7 @@
     {
       "source": "Football | The Guardian",
       "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-      "summary": "<ul><li><p>‘I made the best memories of my career here,’ striker says</p></li><li><p>Australia forward signs three-and-a-half-year contract</p></li></ul><p>Chelsea have re-signed Sam Kerr on a three-and-a-half-year contract from Gotham FC after completing a shock transfer deal with the NWSL side.</p><p>The Guardian rev",
+      "summary": "<ul><li><p>‘I made the best memories of my career here,’ striker says</p></li><li><p>Australia forward signs three-and-a-half-year contract</p></li></ul><p>Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side.</p><p>It was revealed ",
       "published": "Tue, 22 Dec 2026 16:32:04 GMT"
     },
     {
