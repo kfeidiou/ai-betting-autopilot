@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:39:01.011733+00:00",
+  "updated_at": "2026-12-22T12:50:12.001454+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -12,7 +12,7 @@
     {
       "source": "BBC Sport",
       "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+      "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
       "published": "Tue, 22 Dec 2026 10:12:36 GMT"
     },
     {
@@ -59,6 +59,18 @@
     },
     {
       "source": "SkySports | News",
+      "title": "World Darts Championship: Gurney vs Suljovic with Hood, Bunting to come LIVE!",
+      "summary": "",
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Transfer Centre LIVE! Send us your January transfer window questions",
+      "summary": "",
+      "published": "Tue, 22 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Lyon snubbed again despite Australia injury crisis deepening",
       "summary": "Australia have bolstered their injury-hit squad ahead of the third Test against New Zealand in Melbourne, although Nathan Lyon has once again been overlooked for a recall.",
       "published": "Tue, 22 Dec 2026 10:02:00 GMT"
@@ -94,18 +106,6 @@
       "published": "Mon, 21 Dec 2026 23:45:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Motor City set up New York final in WTGL after last-gasp LA win",
-      "summary": "Motor City Golf Club set up a clash against New York Golf Club in the inaugural WTGL Finals after Brooke Henderson sunk the winning putt on the last hole to beat Los Angeles Golf Club 8-4 in the second semi-final.",
-      "published": "Tue, 22 Dec 2026 06:09:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "17-year-old Self sets Worlds alight again with Aspinall latest seed to fall",
-      "summary": "Seventeen-year-old prodigy Archie Self came up with a tie-break 3-2 victory over Joe Hunt to book his spot in the last 32 at the World Darts Championship as Nathan Aspinall suffered a shock 3-1 defeat to Callan Rydz.",
-      "published": "Mon, 21 Dec 2026 22:10:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
       "summary": "<p>Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.",
@@ -113,21 +113,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
-      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "summary": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by Christmas period</p></li></ul><p>Manchester City’s appeal against <a href=\"https://www.theguardian.com/football/2026/sep/29/manchester-city-found-guilty-all-premier-league-charges-rule-breaches\">a ruling ",
-      "published": "Mon, 21 Dec 2026 22:40:58 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
-      "summary": "<p>Champions have developed a habit of doing things the hard way – they must now rediscover their suffocating control</p><p>When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. There were 49 minutes on the Emirates Stadium clock",
-      "published": "Mon, 21 Dec 2026 15:43:54 GMT"
+      "title": "David Squires on … Santa Haaland bringing joy to the football world",
+      "summary": "<p>Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires/products/products-2026-12-16-12-05-07-david-squires-on-a-football-journeyman-serving-up-a-christmas-classic\"><strong>Buy a copy of th",
+      "published": "Tue, 22 Dec 2026 11:38:31 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,21 +125,33 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "summary": "<ul><li><p>United saw striker as an option to ease relegation fears</p></li><li><p>Watkins: ‘I made this step for a reason. I am very happy’</p></li></ul><p>Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to ­Mauricio Poche",
-      "published": "Mon, 21 Dec 2026 19:10:44 GMT"
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "summary": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by Christmas period</p></li></ul><p>Manchester City’s appeal against <a href=\"https://www.theguardian.com/football/2026/sep/29/manchester-city-found-guilty-all-premier-league-charges-rule-breaches\">a ruling ",
+      "published": "Mon, 21 Dec 2026 22:40:58 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-      "summary": "<ul><li><p>Fifa’s chief financial officer among those not informed</p></li><li><p>Project intended to start in Gaza still not off the ground</p></li></ul><p>Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a <a href=\"https://www.theguardi",
-      "published": "Mon, 21 Dec 2026 17:30:40 GMT"
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
+      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
+      "summary": "<p><a href=\"https://x.com/FayeCarruthers\">Faye Carruthers</a> is joined by <a href=\"https://x.com/Soph_Downey\">Sophie Downey</a> and <a href=\"https://x.com/AyishaGulati\">Ayisha Gulati</a> to discuss Nick Cushing’s Arsenal arrival and the final weekend of WSL action this year</p><p><a href=\"https://www.theguardian.com/f",
+      "published": "Tue, 22 Dec 2026 11:54:45 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
       "summary": "<p>The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter</p><p>North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to stay, says James Johnson, the former Fifa executive",
       "published": "Tue, 22 Dec 2026 10:00:50 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "summary": "<ul><li><p>United saw striker as an option to ease relegation fears</p></li><li><p>Watkins: ‘I made this step for a reason. I am very happy’</p></li></ul><p>Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to ­Mauricio Poche",
+      "published": "Mon, 21 Dec 2026 19:10:44 GMT"
     }
   ],
   "verified_fixtures": [
