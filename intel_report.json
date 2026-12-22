@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:44:13.572574+00:00",
+  "updated_at": "2026-12-22T17:39:58.039199+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -18,8 +18,8 @@
     {
       "source": "BBC Sport",
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-      "published": "Tue, 22 Dec 2026 16:22:21 GMT"
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "published": "Tue, 22 Dec 2026 16:48:48 GMT"
     },
     {
       "source": "BBC Sport",
@@ -55,11 +55,11 @@
       "source": "BBC Sport",
       "title": "Bellingham takes nan as he is honoured by hometown",
       "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-      "published": "Tue, 22 Dec 2026 15:38:48 GMT"
+      "published": "Tue, 22 Dec 2026 17:29:46 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Club legend Kerr returns to sign for Chelsea",
+      "title": "Club legend Kerr to rejoin Chelsea Women",
       "summary": "Sam Kerr will rejoin Chelsea on a three-and-a-half-year contract from Gotham FC in January.",
       "published": "Tue, 22 Dec 2026 16:30:00 GMT"
     },
@@ -68,6 +68,12 @@
       "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
       "summary": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
       "published": "Tue, 22 Dec 2026 16:15:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Doumbe vows to end Jake Paul's boxing career",
+      "summary": "Cedric Doumbe has welcomed Jake Paul&#8217;s pledge to retire from the sport if the YouTuber turned prizefighter loses their Christmas Eve bout.",
+      "published": "Tue, 22 Dec 2026 16:54:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -89,9 +95,9 @@
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Bunting in action after Hood beats Noppert LIVE!",
+      "title": "World Darts Championship: Bunting cruises through after Hood beats Noppert",
       "summary": "",
-      "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+      "published": "Tue, 22 Dec 2026 17:30:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -100,28 +106,22 @@
       "published": "Tue, 22 Dec 2026 16:21:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Transfer Centre LIVE! Send us your January transfer window questions",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 11:30:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "summary": "<p>Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide</p><p>A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that the judges concluded had led to the football legend’s death in 2020.<",
+      "summary": "<p>Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide</p><p>A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020.</p><p>Three def",
       "published": "Tue, 22 Dec 2026 15:57:53 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "summary": "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup fina",
+      "summary": "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup fin",
       "published": "Tue, 22 Dec 2026 15:47:35 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "summary": "<ul><li><p>Bellingham given award at Black Country Living Museum</p></li><li><p>England star is joined by his family and former teachers</p></li></ul><p>The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday.</p><p>Bellingha",
-      "published": "Tue, 22 Dec 2026 15:49:52 GMT"
+      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "summary": "<ul><li><p>‘I made the best memories of my career here,’ striker says</p></li><li><p>Australia forward signs three-and-a-half-year contract</p></li></ul><p>Chelsea have re-signed Sam Kerr on a three-and-a-half-year contract from Gotham FC after completing a shock transfer deal with the NWSL side.</p><p>The Guardian rev",
+      "published": "Tue, 22 Dec 2026 16:32:04 GMT"
     },
     {
       "source": "Football | The Guardian",
