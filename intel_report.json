@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:42:44.778919+00:00",
+  "updated_at": "2026-12-22T19:45:51.079731+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -25,13 +25,25 @@
       "source": "BBC Sport",
       "title": "Kerr to rejoin Chelsea - just six months after leaving",
       "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-      "published": "Tue, 22 Dec 2026 16:30:02 GMT"
+      "published": "Tue, 22 Dec 2026 19:28:20 GMT"
     },
     {
       "source": "BBC Sport",
       "title": "Man City appeal hearing concludes - this is what happens now",
       "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
       "published": "Tue, 22 Dec 2026 10:39:11 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Court upholds Rubiales conviction over World Cup kiss",
+      "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
+      "published": "Tue, 22 Dec 2026 16:41:08 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ruiz leaves Brighton after only four months",
+      "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+      "published": "Tue, 22 Dec 2026 18:54:36 GMT"
     },
     {
       "source": "BBC Sport",
@@ -46,16 +58,10 @@
       "published": "Tue, 22 Dec 2026 07:31:03 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Rangers hit with ticket sanctions over fans' pyro use",
-      "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
-      "published": "Tue, 22 Dec 2026 15:42:35 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Bellingham takes nan as he is honoured by hometown",
-      "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-      "published": "Tue, 22 Dec 2026 17:29:46 GMT"
+      "source": "SkySports | News",
+      "title": "Hussain: Why I'd keep Tribe in England side for second Test",
+      "summary": "Nasser Hussain says Asa Tribe's Michael Vaughan-esque \"calmness and composure\" is why he would keep the batter in the England XI for the second Test against South Africa.",
+      "published": "Tue, 22 Dec 2026 18:30:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -83,6 +89,12 @@
     },
     {
       "source": "SkySports | News",
+      "title": "'Unbelievable...an honour' - Athers reveals unexpected meeting with Mandela",
+      "summary": "Speaking on the Sky Sports Cricket Podcast, Michael Atherton opens up on his unexpected meeting with Nelson Mandela, during a previous trip to South Africa.",
+      "published": "Tue, 22 Dec 2026 18:40:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Howard to start as Steelers make latest quarterback change",
       "summary": "",
       "published": "Tue, 22 Dec 2026 15:40:00 GMT"
@@ -92,18 +104,6 @@
       "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
       "summary": "",
       "published": "Tue, 22 Dec 2026 14:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! RvB kicks off stacked evening session",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 18:17:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Brook comes out of retirement to fight Eubank Jr at super-middleweight",
-      "summary": "Kell Brook will come out of retirement to fight Chris Eubank Jr in a super-middleweight contest on March 6 at the AO Arena in Manchester.",
-      "published": "Tue, 22 Dec 2026 16:21:00 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,15 +137,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
-      "summary": "<ul><li><p>Middlesbrough fined £5,000 after mass confrontation</p></li><li><p>Goal celebration risked ‘provoking crowd violence’</p></li></ul><p>Southampton have been hit with an £80,000 fine by the Football Association after <a href=\"https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championsh",
-      "published": "Tue, 22 Dec 2026 15:14:24 GMT"
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "summary": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents</p><p>There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between",
+      "published": "Tue, 22 Dec 2026 19:00:11 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
-      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
+      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
+      "summary": "<ul><li><p>Middlesbrough fined £5,000 after mass confrontation</p></li><li><p>Goal celebration risked ‘provoking crowd violence’</p></li></ul><p>Southampton have been hit with an £80,000 fine by the Football Association after <a href=\"https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championsh",
+      "published": "Tue, 22 Dec 2026 15:14:24 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -155,17 +155,6 @@
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:por.1:401885363",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-22T18:45Z",
-      "home": "Braga",
-      "away": "Académico de Viseu",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:por.1:401885358",
       "league": "Primeira Liga",
