@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:49:37.418459+00:00",
+  "updated_at": "2026-12-22T04:46:46.439663+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -125,15 +125,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "summary": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by Christmas period</p></li></ul><p>Manchester City’s appeal against <a href=\"https://www.theguardian.com/football/2026/sep/29/manchester-city-found-guilty-all-premier-league-charges-rule-breaches\">a ruling ",
-      "published": "Mon, 21 Dec 2026 22:40:58 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
       "summary": "<ul><li><p>United saw striker as an option to ease relegation fears</p></li><li><p>Watkins: ‘I made this step for a reason. I am very happy’</p></li></ul><p>Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to ­Mauricio Poche",
       "published": "Mon, 21 Dec 2026 19:10:44 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "summary": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by Christmas period</p></li></ul><p>Manchester City’s appeal against <a href=\"https://www.theguardian.com/football/2026/sep/29/manchester-city-found-guilty-all-premier-league-charges-rule-breaches\">a ruling ",
+      "published": "Mon, 21 Dec 2026 22:40:58 GMT"
     },
     {
       "source": "Football | The Guardian",
