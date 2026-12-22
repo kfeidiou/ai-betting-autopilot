@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:46:37.202165+00:00",
+  "updated_at": "2026-12-22T10:43:44.359059+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
-      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-      "published": "Tue, 22 Dec 2026 00:06:14 GMT"
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+      "published": "Tue, 22 Dec 2026 10:12:36 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-      "published": "Tue, 22 Dec 2026 00:07:19 GMT"
+      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "published": "Tue, 22 Dec 2026 00:06:14 GMT"
     },
     {
       "source": "BBC Sport",
@@ -29,9 +29,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-      "published": "Mon, 21 Dec 2026 21:09:37 GMT"
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "published": "Mon, 21 Dec 2026 23:59:48 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+      "published": "Tue, 22 Dec 2026 00:07:19 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+      "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
+      "published": "Mon, 21 Dec 2026 20:47:06 GMT"
     },
     {
       "source": "BBC Sport",
@@ -41,21 +53,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
-      "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
-      "published": "Tue, 22 Dec 2026 09:37:14 GMT"
+      "title": "After appeal hearing finishes, what next in Man City case?",
+      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+      "published": "Tue, 22 Dec 2026 10:39:11 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "published": "Mon, 21 Dec 2026 23:59:48 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Top for Christmas but will 2027 deliver for Boro?",
-      "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they  get the Premier League present they crave?",
-      "published": "Tue, 22 Dec 2026 08:33:12 GMT"
+      "source": "SkySports | News",
+      "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
+      "summary": "Michael van Gerwen says it is \"my destiny\" to win a fourth World Darts Championship but is taking \"nothing for granted\" ahead of his second-round match with Keane Barry on Wednesday.",
+      "published": "Fri, 18 Dec 2026 23:40:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -89,21 +95,15 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Smith eyes another world title tilt: 'I'm bored of watching Littler winning’",
+      "summary": "Former world darts champion Michael Smith said he got \"bored of watching Luke Littler winning things\" as his form suffered amid an ongoing battle with arthritis in his right hand.",
+      "published": "Tue, 22 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Humphries happy to be 'drama-free' but with room for improvement after another 3-0 win",
       "summary": "",
       "published": "Mon, 21 Dec 2026 18:34:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'That's an upset!' - DRAMA as Aspinall's darts collide before Rydz seals win",
-      "summary": "Take a look at the late drama during Nathan Aspinall's clash against Callan Rydz, as The Asp's darts collided, before he ultimately exited the tournament.",
-      "published": "Mon, 21 Dec 2026 22:59:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
-      "summary": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
-      "published": "Mon, 21 Dec 2026 22:00:00 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,9 +113,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-      "summary": "<p>Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red ca",
-      "published": "Mon, 21 Dec 2026 22:00:56 GMT"
+      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+      "summary": "<ul><li><p>Chelsea pay for errors from Acheampong and Estêvão</p></li><li><p>Emery feels festive cheer: ‘This is my Christmas today’</p></li></ul><p>Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to <a href=\"https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premie",
+      "published": "Mon, 21 Dec 2026 23:43:10 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -143,15 +143,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-      "summary": "<p>The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides</p><p>Before wading through <a href=\"https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job\">the hand-wringing</a> about the ambition ",
-      "published": "Mon, 21 Dec 2026 17:20:40 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
       "summary": "<ul><li><p>Fifa’s chief financial officer among those not informed</p></li><li><p>Project intended to start in Gaza still not off the ground</p></li></ul><p>Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a <a href=\"https://www.theguardi",
       "published": "Mon, 21 Dec 2026 17:30:40 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+      "summary": "<p>The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter</p><p>North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to stay, says James Johnson, the former Fifa executive",
+      "published": "Tue, 22 Dec 2026 10:00:50 GMT"
     }
   ],
   "verified_fixtures": [
