@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:39:58.039199+00:00",
+  "updated_at": "2026-12-22T18:42:44.778919+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -19,7 +19,7 @@
       "source": "BBC Sport",
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "published": "Tue, 22 Dec 2026 16:48:48 GMT"
+      "published": "Tue, 22 Dec 2026 17:58:06 GMT"
     },
     {
       "source": "BBC Sport",
@@ -95,9 +95,9 @@
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Bunting cruises through after Hood beats Noppert",
+      "title": "World Darts Championship LIVE! RvB kicks off stacked evening session",
       "summary": "",
-      "published": "Tue, 22 Dec 2026 17:30:00 GMT"
+      "published": "Tue, 22 Dec 2026 18:17:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -113,6 +113,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "summary": "<ul><li><p>Bellingham given award at Black Country Living Museum</p></li><li><p>England star is joined by his family and former teachers</p></li></ul><p>The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday.</p><p>Bellingha",
+      "published": "Tue, 22 Dec 2026 15:49:52 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
       "summary": "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup fin",
       "published": "Tue, 22 Dec 2026 15:47:35 GMT"
@@ -122,6 +128,12 @@
       "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
       "summary": "<ul><li><p>‘I made the best memories of my career here,’ striker says</p></li><li><p>Australia forward signs three-and-a-half-year contract</p></li></ul><p>Chelsea have re-signed Sam Kerr on a three-and-a-half-year contract from Gotham FC after completing a shock transfer deal with the NWSL side.</p><p>The Guardian rev",
       "published": "Tue, 22 Dec 2026 16:32:04 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
+      "summary": "<p>Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.",
+      "published": "Tue, 22 Dec 2026 08:00:06 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,21 +149,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
-      "summary": "<p>Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.",
-      "published": "Tue, 22 Dec 2026 08:00:06 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "David Squires on … Santa Haaland bringing joy to the football world",
       "summary": "<p>Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires/products/products-2026-12-22-12-46-27-david-squires-on-santa-haaland-bringing-joy-to-the-football-world\"><strong>Buy a copy of this c",
       "published": "Tue, 22 Dec 2026 11:38:31 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
-      "summary": "<p>The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through</p><p>By <a href=\"https://twitter.com/playing_shadows\">Playing in the Shadows</a></p><p>Ipswich knew what to expect when they were promoted to the Premier League this season, but it was a shock w",
-      "published": "Tue, 22 Dec 2026 14:00:04 GMT"
     }
   ],
   "verified_fixtures": [
