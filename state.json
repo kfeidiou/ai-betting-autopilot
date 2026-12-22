@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-22T21:30:15.040702+00:00",
+    "last_refresh": "2026-12-22T22:36:11.871726+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -154,8 +154,8 @@
           "match": "Sporting CP vs Estoril",
           "market": "Sporting CP Win (1)",
           "odds": 1.3,
-          "live_status": "40'",
-          "score": "0-1",
+          "live_status": "79'",
+          "score": "3-1",
           "result": "PENDING"
         }
       ]
