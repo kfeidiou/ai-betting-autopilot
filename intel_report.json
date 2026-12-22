@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:46:46.439663+00:00",
+  "updated_at": "2026-12-22T08:00:15.141884+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,7 +11,7 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
       "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
       "published": "Tue, 22 Dec 2026 00:06:14 GMT"
     },
@@ -23,15 +23,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-      "published": "Mon, 21 Dec 2026 21:09:37 GMT"
+      "title": "The teenager capped by three countries and tipped to replace Kane",
+      "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+      "published": "Tue, 22 Dec 2026 07:31:03 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
-      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-      "published": "Mon, 21 Dec 2026 14:14:15 GMT"
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+      "published": "Mon, 21 Dec 2026 21:09:37 GMT"
     },
     {
       "source": "BBC Sport",
@@ -41,21 +41,27 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+      "published": "Mon, 21 Dec 2026 14:14:15 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Tue, 22 Dec 2026 07:18:25 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "England assistant Barry on Ipswich job shortlist",
       "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
       "published": "Mon, 21 Dec 2026 12:35:27 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Burnley under transfer embargo for late accounts",
-      "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
-      "published": "Mon, 21 Dec 2026 19:03:41 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-      "published": "Mon, 21 Dec 2026 10:44:59 GMT"
+      "source": "SkySports | News",
+      "title": "Motor City set up New York final in WTGL after last-gasp LA win",
+      "summary": "Motor City Golf Club set up a clash against New York Golf Club in the inaugural WTGL Finals after Brooke Henderson sunk the winning putt on the last hole to beat Los Angeles Golf Club 8-4 in the second semi-final.",
+      "published": "Tue, 22 Dec 2026 06:09:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -98,12 +104,6 @@
       "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
       "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. <em>Sky Sports News</em> explains what happens now...",
       "published": "Mon, 21 Dec 2026 20:23:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Price withdraws from 2027 Premier League Darts",
-      "summary": "Gerwyn Price has withdrawn from the 2027 Premier League Darts.",
-      "published": "Mon, 21 Dec 2026 16:31:00 GMT"
     },
     {
       "source": "Football | The Guardian",
