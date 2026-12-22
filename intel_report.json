@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:50:12.001454+00:00",
+  "updated_at": "2026-12-22T13:56:26.362931+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -41,6 +41,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+      "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+      "published": "Tue, 22 Dec 2026 13:27:14 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
       "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
       "published": "Tue, 22 Dec 2026 00:07:19 GMT"
@@ -52,14 +58,8 @@
       "published": "Mon, 21 Dec 2026 20:47:06 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
-      "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
-      "published": "Tue, 22 Dec 2026 09:37:14 GMT"
-    },
-    {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Gurney vs Suljovic with Hood, Bunting to come LIVE!",
+      "title": "World Darts Championship: Suljovic-Gurney into deciding set with Hood, Bunting to come LIVE!",
       "summary": "",
       "published": "Tue, 22 Dec 2026 12:00:00 GMT"
     },
@@ -68,6 +68,12 @@
       "title": "Transfer Centre LIVE! Send us your January transfer window questions",
       "summary": "",
       "published": "Tue, 22 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Meet Stephanie Han – Dubois’ rival champion",
+      "summary": "Stephanie Han&#8217;s path to a world championship unification with Caroline Dubois has been remarkable.",
+      "published": "Tue, 22 Dec 2026 12:57:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -100,12 +106,6 @@
       "published": "Tue, 22 Dec 2026 10:24:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Mardle: How teenager Self is 'Littler-like'",
-      "summary": "<em>Sky Sports Darts</em>' Wayne Mardle believes teenager Archie Self's composure is \"Luke Littler-like\" after the 17-year-old battled through to the third round of the World Darts Championship.",
-      "published": "Mon, 21 Dec 2026 23:45:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
       "summary": "<p>Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.",
@@ -119,21 +119,27 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
+      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
       "summary": "<ul><li><p>Chelsea pay for errors from Acheampong and Estêvão</p></li><li><p>Emery feels festive cheer: ‘This is my Christmas today’</p></li></ul><p>Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to <a href=\"https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premie",
       "published": "Mon, 21 Dec 2026 23:43:10 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "summary": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by Christmas period</p></li></ul><p>Manchester City’s appeal against <a href=\"https://www.theguardian.com/football/2026/sep/29/manchester-city-found-guilty-all-premier-league-charges-rule-breaches\">a ruling ",
-      "published": "Mon, 21 Dec 2026 22:40:58 GMT"
+      "title": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+      "summary": "<p>Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion</p><p>“I ran my idea by a few people and they were like: ‘Fashion and football!?’ But, it just made so much sense to me,” says the founder and editor-in-chief of Season zine, Felicia Pennant.</p><p>Conceiv",
+      "published": "Tue, 22 Dec 2026 12:25:34 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "summary": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted.</p><p>The fitnes",
-      "published": "Tue, 22 Dec 2026 08:00:02 GMT"
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "summary": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by Christmas period</p></li></ul><p>Manchester City’s appeal against <a href=\"https://www.theguardian.com/football/2026/sep/29/manchester-city-found-guilty-all-premier-league-charges-rule-breaches\">a ruling ",
+      "published": "Mon, 21 Dec 2026 22:40:58 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,12 +152,6 @@
       "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
       "summary": "<p>The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter</p><p>North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to stay, says James Johnson, the former Fifa executive",
       "published": "Tue, 22 Dec 2026 10:00:50 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "summary": "<ul><li><p>United saw striker as an option to ease relegation fears</p></li><li><p>Watkins: ‘I made this step for a reason. I am very happy’</p></li></ul><p>Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to ­Mauricio Poche",
-      "published": "Mon, 21 Dec 2026 19:10:44 GMT"
     }
   ],
   "verified_fixtures": [
