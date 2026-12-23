@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:48:14.417903+00:00",
+  "updated_at": "2026-12-23T08:00:08.666672+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,24 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "published": "Wed, 23 Dec 2026 06:57:24 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+      "published": "Tue, 22 Dec 2026 20:19:51 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "published": "Tue, 22 Dec 2026 19:28:20 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
@@ -23,39 +41,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Ipswich close to appointing England assistant Barry",
-      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-      "published": "Tue, 22 Dec 2026 20:19:51 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
       "published": "Tue, 22 Dec 2026 17:58:06 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-      "published": "Tue, 22 Dec 2026 19:28:20 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Man City appeal hearing concludes - this is what happens now",
-      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
-      "published": "Tue, 22 Dec 2026 10:39:11 GMT"
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Wed, 23 Dec 2026 07:07:41 GMT"
     },
     {
       "source": "BBC Sport",
       "title": "Sunderland want Amad return - Wednesday's gossip",
       "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
       "published": "Tue, 22 Dec 2026 21:18:22 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
-      "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
-      "published": "Tue, 22 Dec 2026 21:29:19 GMT"
     },
     {
       "source": "SkySports | News",
@@ -68,6 +68,12 @@
       "title": "Hussain: Why I'd keep Tribe in England side for second Test",
       "summary": "Nasser Hussain says Asa Tribe's Michael Vaughan-esque \"calmness and composure\" is why he would keep the batter in the England XI for the second Test against South Africa.",
       "published": "Tue, 22 Dec 2026 18:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Cameron: I've earned my spot as one of the pound-for-pound best",
+      "summary": "Chantelle Cameron believes she has cemented her place as one the best fighters pound-for-pound in women's boxing.",
+      "published": "Wed, 23 Dec 2026 06:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -95,63 +101,9 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "published": "Tue, 22 Dec 2026 22:51:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Anderson vows to 'give it everything' after statement Ally Pally victory",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 23:15:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Are refs trying to help certain Premier League teams win? What the data says",
-      "summary": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
-      "published": "Tue, 22 Dec 2026 19:46:15 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
-      "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
-      "published": "Tue, 22 Dec 2026 19:54:10 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Man United fans plan another protest before Forest match",
-      "summary": "A new protest from Manchester United fans is being planned around Sunday's clash against Nottingham Forest.",
-      "published": "Tue, 22 Dec 2026 19:54:10 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Gattuso gets first trophy with Lazio in Super Cup win over Inter Milan",
-      "summary": "Gustav Isaksen scored twice and Christos Mandas made a pair of crucial saves as Lazio beat Inter Milan 2-1 to win the Italian Super Cup on Tuesday, making a statement about its Serie A ambitions in the process.",
-      "published": "Tue, 22 Dec 2026 19:54:10 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest in 4 years",
-      "summary": "The Vancouver Whitecaps win over the New England Revolution in last Friday's MLS Cup turned in the league's highest television audience in four years.",
-      "published": "Tue, 22 Dec 2026 19:54:10 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Man City appeal hearing ends, club awaits Premier League rule breaches verdict",
-      "summary": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
-      "published": "Tue, 22 Dec 2026 19:54:10 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Sam Kerr returns to Chelsea just six months after move to NWSL",
-      "summary": "Chelsea have announced that their joint all-time top goalscorer Sam Kerr will return to the club just six months after leaving the club as a free agent.",
-      "published": "Tue, 22 Dec 2026 19:54:10 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Yamal opts for Boca Juniors shirt while on holiday in Dubai",
-      "summary": "Lamine Yamal is continuing his recovery from a hamstring injury in Dubai, where he has swapped Barcelona's colours for a Boca Juniors shirt.",
-      "published": "Tue, 22 Dec 2026 19:54:10 EST"
+      "title": "Wilson seals win for New York in feisty first WTGL Final",
+      "summary": "Yana Wilson brought the energy, a touch of sass and, most importantly, an 18-foot par putt for New York to seal a 4-1 victory over Motor City in a feisty opening to the WTGL Finals.",
+      "published": "Wed, 23 Dec 2026 06:27:00 GMT"
     },
     {
       "source": "Football | The Guardian",
