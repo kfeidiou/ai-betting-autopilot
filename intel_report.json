@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:44:17.072173+00:00",
+  "updated_at": "2026-12-23T19:42:49.298737+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -20,6 +20,12 @@
       "title": "Arsenal must 'minimise risk' to Saka - Arteta",
       "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
       "published": "Wed, 23 Dec 2026 15:59:43 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+      "published": "Wed, 23 Dec 2026 19:20:34 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,10 +58,10 @@
       "published": "Wed, 23 Dec 2026 15:32:59 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Maresca happy with Donnarumma despite mistakes",
-      "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
-      "published": "Wed, 23 Dec 2026 13:06:21 GMT"
+      "source": "SkySports | News",
+      "title": "Audition time - can 'matured' Richardson revive NFL career?",
+      "summary": "Anthony Richardson wants to be the future of the Indianapolis Colts. For the purposes of time, money and clarity, so would the Indianapolis Colts, in an ideal world, like him to be.&#160;",
+      "published": "Wed, 23 Dec 2026 19:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -100,12 +106,6 @@
       "published": "Tue, 22 Dec 2026 18:30:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Cameron: I've earned my spot as one of the pound-for-pound best",
-      "summary": "Chantelle Cameron believes she has cemented her place as one the best fighters pound-for-pound in women's boxing.",
-      "published": "Wed, 23 Dec 2026 06:00:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
       "summary": "<p>The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’</p> <a href=\"https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool\">Continue reading...</a>",
@@ -125,9 +125,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "summary": "<ul><li><p>34-year-old former winger attacked cousin in argument</p></li><li><p>Helped to smuggle 1,363kg of cocaine from Brazil</p></li></ul><p>The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin ",
-      "published": "Wed, 23 Dec 2026 13:05:42 GMT"
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "summary": "<p>The forward has never felt like a main character but his display against Spurs was a reminder of what he can do</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes ",
+      "published": "Wed, 23 Dec 2026 19:00:40 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,9 +137,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
-      "summary": "<ul><li><p>Club was latest successor to Pelé’s NASL home</p></li><li><p>Seven clubs in USL have ceased operations this offseason</p></li></ul><p>For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and former Newark, New Jersey",
-      "published": "Wed, 23 Dec 2026 15:51:03 GMT"
+      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
+      "summary": "<ul><li><p>34-year-old former winger attacked cousin in argument</p></li><li><p>Helped to smuggle 1,363kg of cocaine from Brazil</p></li></ul><p>The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin ",
+      "published": "Wed, 23 Dec 2026 13:05:42 GMT"
     },
     {
       "source": "Football | The Guardian",
