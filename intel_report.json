@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:35:07.904095+00:00",
+  "updated_at": "2026-12-23T21:33:21.515909+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -29,6 +29,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+      "published": "Wed, 23 Dec 2026 21:14:42 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "The lost art of nicknames, and why Brazilians are dropping them",
       "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
       "published": "Wed, 23 Dec 2026 07:20:22 GMT"
@@ -52,22 +58,16 @@
       "published": "Wed, 23 Dec 2026 15:34:40 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Promes drug smuggling sentence extended",
-      "summary": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
-      "published": "Wed, 23 Dec 2026 15:32:59 GMT"
-    },
-    {
       "source": "SkySports | News",
       "title": "Audition time - can 'matured' Richardson revive NFL career?",
-      "summary": "Anthony Richardson wants to be the future of the Indianapolis Colts. For the purposes of time, money and clarity, so would the Indianapolis Colts, in an ideal world, like him to be.&#160;",
+      "summary": "Anthony Richardson wants to be the future of the Indianapolis Colts. For the purposes of time, money and clarity, the Indianapolis Colts, in an ideal world, would like him to be too.&#160;",
       "published": "Wed, 23 Dec 2026 19:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Searle trails after Hopp stuns Nijman",
+      "title": "World Darts Championship LIVE! MVG leads Barry after seeds make shock exits",
       "summary": "",
-      "published": "Wed, 23 Dec 2026 19:50:00 GMT"
+      "published": "Wed, 23 Dec 2026 21:08:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -106,52 +106,10 @@
       "published": "Tue, 22 Dec 2026 18:30:00 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "Six months into José Mourinho's new reign: Are Real Madrid any better?",
-      "summary": "Real Madrid's decision to bring back Mourinho was a controversial one. So, how has it worked out so far?",
-      "published": "Wed, 23 Dec 2026 15:21:34 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
-      "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
-      "published": "Wed, 23 Dec 2026 15:19:57 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
-      "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
-      "published": "Wed, 23 Dec 2026 15:19:57 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
-      "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
-      "published": "Wed, 23 Dec 2026 15:19:57 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
-      "summary": "Cole Palmer's home was burgled while the midfielder was playing for Chelsea against Aston Villa on Monday night, sources have told ESPN.",
-      "published": "Wed, 23 Dec 2026 15:19:57 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Iconic N.Y. Cosmos cease operations, seventh team to fold in USL pyramid",
-      "summary": "USL League One side the New York Cosmos have ceased operations, and won't play in the division during the 2027 campaign",
-      "published": "Wed, 23 Dec 2026 15:19:57 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Arteta: Saka's recovery progressing but Arsenal cautious",
-      "summary": "Mikel Arteta has said Arsenal will not \"rush back\" Bukayo Saka from his latest injury setback and insisted the club have no long-term concerns over his fitness.",
-      "published": "Wed, 23 Dec 2026 15:19:57 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Sources: Reign in talks to sign USWNT's Cooper from KC Current",
-      "summary": "Seattle Reign is in talks with the Kansas City to sign USWNT's Michelle Cooper for what could be an NWSL intra-league record transfer, sources told ESPN.",
-      "published": "Wed, 23 Dec 2026 15:19:57 EST"
+      "source": "Football | The Guardian",
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "summary": "<p>The forward has never felt like a main character but his display against Spurs was a reminder of what he can do</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes ",
+      "published": "Wed, 23 Dec 2026 19:00:40 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -161,21 +119,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
-      "summary": "<p>Arsenal’s title-winning defender Gabriel makes our list together with Raphinha and<strong> </strong>João Neves as we reveal places 40-11</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theg",
-      "published": "Tue, 22 Dec 2026 08:00:06 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
       "summary": "<ul><li><p>United bottom of the Premier League at Christmas</p></li><li><p>Pochettino’s side have two home games coming up</p></li></ul><p>Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettino’s side will spen",
       "published": "Wed, 23 Dec 2026 12:13:29 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
-      "summary": "<p>The forward has never felt like a main character but his display against Spurs was a reminder of what he can do</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes ",
-      "published": "Wed, 23 Dec 2026 19:00:40 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -185,15 +131,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "summary": "<ul><li><p>34-year-old former winger attacked cousin in argument</p></li><li><p>Helped to smuggle 1,363kg of cocaine from Brazil</p></li></ul><p>The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin ",
-      "published": "Wed, 23 Dec 2026 13:05:42 GMT"
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
+      "summary": "<p>Arsenal’s title-winning defender Gabriel makes our list together with Raphinha and<strong> </strong>João Neves as we reveal places 40-11</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theg",
+      "published": "Tue, 22 Dec 2026 08:00:06 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
       "summary": "<p>Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August</p><p>Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s tenure as manager, which many people assumed would be ",
       "published": "Wed, 23 Dec 2026 13:00:33 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
+      "summary": "<ul><li><p>34-year-old former winger attacked cousin in argument</p></li><li><p>Helped to smuggle 1,363kg of cocaine from Brazil</p></li></ul><p>The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin ",
+      "published": "Wed, 23 Dec 2026 13:05:42 GMT"
     },
     {
       "source": "Football | The Guardian",
