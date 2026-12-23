@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:36:06.709869+00:00",
+  "updated_at": "2026-12-23T23:32:32.273964+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -59,7 +59,13 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Van Gerwen battles past Barry after more seeds make shock exits",
+      "title": "World Darts Championship: Latest results and confirmed third-round schedule",
+      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace<em> on Sky Sports Darts</em>.",
+      "published": "Wed, 23 Dec 2026 22:50:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
       "summary": "Michael van Gerwen claimed a battling 3-1 victory over Keane Barry to reach the third round of the World Darts Championship, as more seeds suffered shock early exits.",
       "published": "Wed, 23 Dec 2026 22:04:00 GMT"
     },
@@ -77,7 +83,7 @@
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Chisnall leads Heta after MVG wins",
+      "title": "Crabtree celebrates Ally Pally upset | 'I want to be like Wade!'",
       "summary": "",
       "published": "Wed, 23 Dec 2026 21:08:00 GMT"
     },
@@ -100,12 +106,6 @@
       "published": "Wed, 23 Dec 2026 15:16:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
-      "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
-      "published": "Wed, 23 Dec 2026 10:44:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
       "summary": "<p>The forward has never felt like a main character but his display against Spurs was a reminder of what he can do</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes ",
@@ -113,9 +113,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-      "summary": "<p>The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’</p> <a href=\"https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool\">Continue reading...</a>",
-      "published": "Wed, 23 Dec 2026 19:54:29 GMT"
+      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+      "summary": "<p>The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich</p> <a href=\"https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool\">Continue reading...</",
+      "published": "Wed, 23 Dec 2026 22:58:11 GMT"
     },
     {
       "source": "Football | The Guardian",
