@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:46:51.549184+00:00",
+  "updated_at": "2026-12-23T10:44:46.382019+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -14,6 +14,12 @@
       "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
       "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
       "published": "Wed, 23 Dec 2026 06:57:24 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "published": "Wed, 23 Dec 2026 10:14:32 GMT"
     },
     {
       "source": "BBC Sport",
@@ -50,12 +56,6 @@
       "title": "Who am I? Plus today's other quizzes",
       "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
       "published": "Wed, 23 Dec 2026 07:07:41 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Sunderland want Amad return - Wednesday's gossip",
-      "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
-      "published": "Tue, 22 Dec 2026 21:18:22 GMT"
     },
     {
       "source": "SkySports | News",
@@ -113,8 +113,14 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "summary": "<p>After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC</p><p>Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell and switch to Gotham ",
+      "published": "Wed, 23 Dec 2026 10:00:31 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "After review: a clear and obvious history of football’s first decade with VAR",
-      "summary": "<p>From Dutch pre-season trials and ‘good process’ to Gyökeres’ arms, we assess video assistant refereeing’s first 10 years</p><p>In 2016, a new era emerged cautiously into life. In March, the International Football Association Board (Ifab),<em><strong> </strong></em>football’s rule-making body, authorised trials of vi",
+      "summary": "<p>From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years</p><p><a href=\"https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology\">10 years of VAR: which decisions angered or delighted you?</a></p><p>In 2016, a ",
       "published": "Wed, 23 Dec 2026 06:00:25 GMT"
     },
     {
@@ -131,9 +137,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-      "summary": "<ul><li><p>‘I made the best memories of my career here,’ striker says</p></li><li><p>Australia forward signs three-and-a-half-year contract</p></li></ul><p>Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side.</p><p>It was revealed ",
-      "published": "Tue, 22 Dec 2026 16:32:04 GMT"
+      "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+      "summary": "<ul><li><p>Inter 1-2 Lazio (Spence 76; Isaksen 29, 56)</p></li><li><p>Djed Spence scores late on to set up tense finish</p></li></ul><p>The Serie A leaders, Lazio, survived a late Inter onslaught to clinch a ⁠thrilling victory in the Italian Supercoppa thanks to Gustav Isaksen’s double and Christos Mandas’ string ⁠of s",
+      "published": "Tue, 22 Dec 2026 22:27:36 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,12 +152,6 @@
       "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
       "summary": "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup fin",
       "published": "Tue, 22 Dec 2026 15:47:35 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "summary": "<ul><li><p>Bellingham given award at Black Country Living Museum</p></li><li><p>England star is joined by his family and former teachers</p></li></ul><p>The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday.</p><p>Bellingha",
-      "published": "Tue, 22 Dec 2026 15:49:52 GMT"
     }
   ],
   "verified_fixtures": [
