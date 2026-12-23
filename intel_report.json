@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:43:50.063509+00:00",
+  "updated_at": "2026-12-23T16:44:37.592295+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -14,6 +14,12 @@
       "title": "The lost art of nicknames, and why Brazilians are dropping them",
       "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
       "published": "Wed, 23 Dec 2026 07:20:22 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+      "published": "Wed, 23 Dec 2026 15:59:43 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,18 +41,6 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Palmer's mansion burgled as Chelsea played Villa",
-      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-      "published": "Wed, 23 Dec 2026 10:14:32 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-      "summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
-      "published": "Wed, 23 Dec 2026 15:07:09 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
       "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
       "published": "Wed, 23 Dec 2026 15:34:40 GMT"
@@ -58,6 +52,18 @@
       "published": "Wed, 23 Dec 2026 15:32:59 GMT"
     },
     {
+      "source": "BBC Sport",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "published": "Wed, 23 Dec 2026 15:58:56 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "VOTE: Best Premier League goal of 2026",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 16:00:00 GMT"
+    },
+    {
       "source": "SkySports | News",
       "title": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
       "summary": "",
@@ -65,7 +71,7 @@
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Soutar leads Smith after Joyce whitewashes Kumar",
+      "title": "World Darts Championship LIVE! Woodhouse vs Leung into decider after Soutar wins",
       "summary": "",
       "published": "Wed, 23 Dec 2026 12:00:00 GMT"
     },
@@ -100,10 +106,52 @@
       "published": "Wed, 23 Dec 2026 06:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Robinson: I nearly quit cricket but topping ICC rankings is surreal",
-      "summary": "Ollie Robinson says it is \"surreal\" to have risen to the top of the Test bowling rankings but admits his ascendancy hasn't come without some 'dark days' where he contemplated giving up cricket.",
-      "published": "Wed, 23 Dec 2026 12:54:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Ranking USWNT players: The top 50 Americans in the player pool for the 2027 World Cup",
+      "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans.",
+      "published": "Wed, 23 Dec 2026 04:06:39 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
+      "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
+      "published": "Wed, 23 Dec 2026 11:15:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
+      "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
+      "published": "Wed, 23 Dec 2026 11:15:27 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
+      "summary": "Cole Palmer's home was burgled while the midfielder was playing for Chelsea against Aston Villa on Monday night, sources have told ESPN.",
+      "published": "Wed, 23 Dec 2026 11:15:27 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Arteta: Saka's recovery progressing but Arsenal cautious",
+      "summary": "Mikel Arteta has said Arsenal will not \"rush back\" Bukayo Saka from his latest injury setback and insisted the club have no long-term concerns over his fitness.",
+      "published": "Wed, 23 Dec 2026 11:15:27 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Man United fans plan another protest before Forest match",
+      "summary": "A new protest from Manchester United fans is being planned around Sunday's clash against Nottingham Forest.",
+      "published": "Wed, 23 Dec 2026 11:15:26 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Hincapié joins Rice, Timber by signing long-term Arsenal deal",
+      "summary": "Piero Hincapié has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
+      "published": "Wed, 23 Dec 2026 11:15:27 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Marc Bernal extends contract with Barcelona through 2031",
+      "summary": "Midfielder Marc Bernal has agreed a new contact with Barcelona until 2031, the Spanish champions announced on Wednesday.",
+      "published": "Wed, 23 Dec 2026 11:15:27 EST"
     },
     {
       "source": "Football | The Guardian",
@@ -137,15 +185,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "summary": "<p>After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC</p><p>Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell and switch to Gotham ",
-      "published": "Wed, 23 Dec 2026 10:00:31 GMT"
+      "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+      "summary": "<ul><li><p>Club was latest successor to Pelé’s NASL home</p></li><li><p>Seven clubs in USL have ceased operations this offseason</p></li></ul><p>For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and former Newark, New Jersey",
+      "published": "Wed, 23 Dec 2026 15:51:03 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "After review: a clear and obvious history of football’s first decade with VAR",
-      "summary": "<p>From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years</p><p><a href=\"https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology\">Ten years of VAR: which decisions angered or delighted you?</a></p><p>In 2016, a",
-      "published": "Wed, 23 Dec 2026 06:00:25 GMT"
+      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "summary": "<p>After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC</p><p>Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell and switch to Gotham ",
+      "published": "Wed, 23 Dec 2026 10:00:31 GMT"
     },
     {
       "source": "Football | The Guardian",
