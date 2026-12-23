@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:44:46.382019+00:00",
+  "updated_at": "2026-12-23T11:38:55.954038+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,21 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
-      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-      "published": "Wed, 23 Dec 2026 06:57:24 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Palmer's mansion burgled as Chelsea played Villa",
       "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
       "published": "Wed, 23 Dec 2026 10:14:32 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "McInnes 'pretty sure' over permanent Penrice deal",
+      "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+      "published": "Wed, 23 Dec 2026 11:14:22 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "published": "Wed, 23 Dec 2026 06:57:24 GMT"
     },
     {
       "source": "BBC Sport",
@@ -47,15 +53,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "published": "Tue, 22 Dec 2026 17:58:06 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Who am I? Plus today's other quizzes",
       "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
       "published": "Wed, 23 Dec 2026 07:07:41 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+      "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
+      "published": "Wed, 23 Dec 2026 10:44:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -100,12 +106,6 @@
       "published": "Tue, 22 Dec 2026 16:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Japanese tennis player Santillan handed longest-ever doping ban",
-      "summary": "Japanese tennis player Akira Santillan has been banned for seven years in what the sport's prosecutors said was the longest sanction they have imposed for doping.",
-      "published": "Wed, 23 Dec 2026 08:19:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
       "summary": "<p>Arsenal’s title-winning defender Gabriel makes our list together with Raphinha and<strong> </strong>João Neves as we reveal places 40-11</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theg",
@@ -120,7 +120,7 @@
     {
       "source": "Football | The Guardian",
       "title": "After review: a clear and obvious history of football’s first decade with VAR",
-      "summary": "<p>From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years</p><p><a href=\"https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology\">10 years of VAR: which decisions angered or delighted you?</a></p><p>In 2016, a ",
+      "summary": "<p>From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years</p><p><a href=\"https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology\">Ten years of VAR: which decisions angered or delighted you?</a></p><p>In 2016, a",
       "published": "Wed, 23 Dec 2026 06:00:25 GMT"
     },
     {
