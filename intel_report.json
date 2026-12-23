@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:38:55.954038+00:00",
+  "updated_at": "2026-12-23T12:49:51.541204+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,21 +11,33 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Palmer's mansion burgled as Chelsea played Villa",
-      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-      "published": "Wed, 23 Dec 2026 10:14:32 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "McInnes 'pretty sure' over permanent Penrice deal",
-      "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
-      "published": "Wed, 23 Dec 2026 11:14:22 GMT"
+      "title": "The lost art of nicknames, and why Brazilians are dropping them",
+      "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
+      "published": "Wed, 23 Dec 2026 07:20:22 GMT"
     },
     {
       "source": "BBC Sport",
       "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
       "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
       "published": "Wed, 23 Dec 2026 06:57:24 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "published": "Wed, 23 Dec 2026 10:14:32 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+      "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+      "published": "Wed, 23 Dec 2026 11:14:22 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
+      "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
+      "published": "Wed, 23 Dec 2026 11:26:55 GMT"
     },
     {
       "source": "BBC Sport",
@@ -46,16 +58,10 @@
       "published": "Tue, 22 Dec 2026 15:33:06 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Man Utd consider move for England striker Toney",
-      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
-      "published": "Tue, 22 Dec 2026 19:46:42 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Wed, 23 Dec 2026 07:07:41 GMT"
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Springer first up with Kumar, Soutar to come",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -100,16 +106,16 @@
       "published": "Tue, 22 Dec 2026 16:54:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Man Utd consider Toney move as January striker search intensifies",
-      "summary": "Manchester United are considering a January move for England striker Ivan Toney as they look to strengthen their attacking options.",
-      "published": "Tue, 22 Dec 2026 16:00:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
       "summary": "<p>Arsenal’s title-winning defender Gabriel makes our list together with Raphinha and<strong> </strong>João Neves as we reveal places 40-11</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theg",
       "published": "Tue, 22 Dec 2026 08:00:06 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+      "summary": "<ul><li><p>United bottom of the Premier League at Christmas</p></li><li><p>Pochettino’s side have two home games coming up</p></li></ul><p>Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”.</p><p>Mauricio Pochettino’s side wil",
+      "published": "Wed, 23 Dec 2026 12:13:29 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -143,15 +149,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "summary": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents</p><p>There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between",
-      "published": "Tue, 22 Dec 2026 19:00:11 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "summary": "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup fin",
-      "published": "Tue, 22 Dec 2026 15:47:35 GMT"
+      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "summary": "<ul><li><p>Bellingham given award at Black Country Living Museum</p></li><li><p>England star is joined by his family and former teachers</p></li></ul><p>The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday.</p><p>Bellingha",
+      "published": "Tue, 22 Dec 2026 15:49:52 GMT"
     }
   ],
   "verified_fixtures": [
