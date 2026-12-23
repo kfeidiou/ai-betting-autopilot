@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:50:14.969712+00:00",
+  "updated_at": "2026-12-23T04:48:14.417903+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -104,6 +104,54 @@
       "title": "Anderson vows to 'give it everything' after statement Ally Pally victory",
       "summary": "",
       "published": "Tue, 22 Dec 2026 23:15:00 GMT"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Are refs trying to help certain Premier League teams win? What the data says",
+      "summary": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
+      "published": "Tue, 22 Dec 2026 19:46:15 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
+      "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
+      "published": "Tue, 22 Dec 2026 19:54:10 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Man United fans plan another protest before Forest match",
+      "summary": "A new protest from Manchester United fans is being planned around Sunday's clash against Nottingham Forest.",
+      "published": "Tue, 22 Dec 2026 19:54:10 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Gattuso gets first trophy with Lazio in Super Cup win over Inter Milan",
+      "summary": "Gustav Isaksen scored twice and Christos Mandas made a pair of crucial saves as Lazio beat Inter Milan 2-1 to win the Italian Super Cup on Tuesday, making a statement about its Serie A ambitions in the process.",
+      "published": "Tue, 22 Dec 2026 19:54:10 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest in 4 years",
+      "summary": "The Vancouver Whitecaps win over the New England Revolution in last Friday's MLS Cup turned in the league's highest television audience in four years.",
+      "published": "Tue, 22 Dec 2026 19:54:10 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Man City appeal hearing ends, club awaits Premier League rule breaches verdict",
+      "summary": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
+      "published": "Tue, 22 Dec 2026 19:54:10 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Sam Kerr returns to Chelsea just six months after move to NWSL",
+      "summary": "Chelsea have announced that their joint all-time top goalscorer Sam Kerr will return to the club just six months after leaving the club as a free agent.",
+      "published": "Tue, 22 Dec 2026 19:54:10 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Yamal opts for Boca Juniors shirt while on holiday in Dubai",
+      "summary": "Lamine Yamal is continuing his recovery from a hamstring injury in Dubai, where he has swapped Barcelona's colours for a Boca Juniors shirt.",
+      "published": "Tue, 22 Dec 2026 19:54:10 EST"
     },
     {
       "source": "Football | The Guardian",
