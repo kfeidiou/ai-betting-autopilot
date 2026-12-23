@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:48:04.659055+00:00",
+  "updated_at": "2026-12-23T15:43:50.063509+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -29,39 +29,51 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Palmer's mansion burgled as Chelsea played Villa",
-      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-      "published": "Wed, 23 Dec 2026 10:14:32 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
-      "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
-      "published": "Wed, 23 Dec 2026 11:14:22 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-      "summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
-      "published": "Wed, 23 Dec 2026 13:33:43 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
       "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
       "published": "Wed, 23 Dec 2026 11:26:55 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
-      "summary": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
-      "published": "Wed, 23 Dec 2026 13:37:35 GMT"
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "published": "Wed, 23 Dec 2026 10:14:32 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+      "summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
+      "published": "Wed, 23 Dec 2026 15:07:09 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+      "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
+      "published": "Wed, 23 Dec 2026 15:34:40 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Promes drug smuggling sentence extended",
+      "summary": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
+      "published": "Wed, 23 Dec 2026 15:32:59 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Smith vs Soutar after Joyce whitewashes Kumar",
+      "title": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 14:55:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Soutar leads Smith after Joyce whitewashes Kumar",
       "summary": "",
       "published": "Wed, 23 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
+      "summary": "Jake Paul and Cedric Doumbe had to be separated in a physical altercation at the ceremonial weigh-ins ahead of their Christmas Eve clash.",
+      "published": "Wed, 23 Dec 2026 15:16:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -89,21 +101,9 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Club legend Kerr to rejoin Chelsea Women",
-      "summary": "Sam Kerr will rejoin Chelsea on a three-and-a-half-year contract from Gotham FC in January.",
-      "published": "Tue, 22 Dec 2026 16:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-      "summary": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
-      "published": "Tue, 22 Dec 2026 16:15:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Doumbe vows to end Jake Paul's boxing career",
-      "summary": "Cedric Doumbe has welcomed Jake Paul&#8217;s pledge to retire from the sport if the YouTuber turned prizefighter loses their Christmas Eve bout.",
-      "published": "Tue, 22 Dec 2026 16:54:00 GMT"
+      "title": "Robinson: I nearly quit cricket but topping ICC rankings is surreal",
+      "summary": "Ollie Robinson says it is \"surreal\" to have risen to the top of the Test bowling rankings but admits his ascendancy hasn't come without some 'dark days' where he contemplated giving up cricket.",
+      "published": "Wed, 23 Dec 2026 12:54:00 GMT"
     },
     {
       "source": "Football | The Guardian",
