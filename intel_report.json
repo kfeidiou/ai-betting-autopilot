@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:42:49.298737+00:00",
+  "updated_at": "2026-12-23T20:35:07.904095+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -65,9 +65,9 @@
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Van Gerwen headlines evening action",
+      "title": "World Darts Championship LIVE! Searle trails after Hopp stuns Nijman",
       "summary": "",
-      "published": "Wed, 23 Dec 2026 12:00:00 GMT"
+      "published": "Wed, 23 Dec 2026 19:50:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -106,10 +106,58 @@
       "published": "Tue, 22 Dec 2026 18:30:00 GMT"
     },
     {
+      "source": "www.espn.com - SOCCER",
+      "title": "Six months into José Mourinho's new reign: Are Real Madrid any better?",
+      "summary": "Real Madrid's decision to bring back Mourinho was a controversial one. So, how has it worked out so far?",
+      "published": "Wed, 23 Dec 2026 15:21:34 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+      "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
+      "published": "Wed, 23 Dec 2026 15:19:57 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
+      "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
+      "published": "Wed, 23 Dec 2026 15:19:57 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
+      "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
+      "published": "Wed, 23 Dec 2026 15:19:57 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
+      "summary": "Cole Palmer's home was burgled while the midfielder was playing for Chelsea against Aston Villa on Monday night, sources have told ESPN.",
+      "published": "Wed, 23 Dec 2026 15:19:57 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Iconic N.Y. Cosmos cease operations, seventh team to fold in USL pyramid",
+      "summary": "USL League One side the New York Cosmos have ceased operations, and won't play in the division during the 2027 campaign",
+      "published": "Wed, 23 Dec 2026 15:19:57 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Arteta: Saka's recovery progressing but Arsenal cautious",
+      "summary": "Mikel Arteta has said Arsenal will not \"rush back\" Bukayo Saka from his latest injury setback and insisted the club have no long-term concerns over his fitness.",
+      "published": "Wed, 23 Dec 2026 15:19:57 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Sources: Reign in talks to sign USWNT's Cooper from KC Current",
+      "summary": "Seattle Reign is in talks with the Kansas City to sign USWNT's Michelle Cooper for what could be an NWSL intra-league record transfer, sources told ESPN.",
+      "published": "Wed, 23 Dec 2026 15:19:57 EST"
+    },
+    {
       "source": "Football | The Guardian",
       "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
       "summary": "<p>The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’</p> <a href=\"https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool\">Continue reading...</a>",
-      "published": "Wed, 23 Dec 2026 17:08:58 GMT"
+      "published": "Wed, 23 Dec 2026 19:54:29 GMT"
     },
     {
       "source": "Football | The Guardian",
