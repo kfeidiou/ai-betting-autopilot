@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:41:50.520357+00:00",
+  "updated_at": "2026-12-23T18:44:17.072173+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,9 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "The lost art of nicknames, and why Brazilians are dropping them",
-      "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
-      "published": "Wed, 23 Dec 2026 07:20:22 GMT"
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+      "published": "Wed, 23 Dec 2026 17:45:27 GMT"
     },
     {
       "source": "BBC Sport",
@@ -23,9 +23,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Maresca happy with Donnarumma despite mistakes",
-      "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
-      "published": "Wed, 23 Dec 2026 13:06:21 GMT"
+      "title": "The lost art of nicknames, and why Brazilians are dropping them",
+      "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
+      "published": "Wed, 23 Dec 2026 07:20:22 GMT"
     },
     {
       "source": "BBC Sport",
@@ -53,9 +53,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Palmer's mansion burgled as Chelsea played Villa",
-      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-      "published": "Wed, 23 Dec 2026 15:58:56 GMT"
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+      "published": "Wed, 23 Dec 2026 13:06:21 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Van Gerwen headlines evening action",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -68,12 +74,6 @@
       "title": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
       "summary": "",
       "published": "Wed, 23 Dec 2026 14:55:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Darts Championship: Leung flying flag for Asian Tour after another upset win",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -154,17 +154,5 @@
       "published": "Tue, 22 Dec 2026 20:58:10 GMT"
     }
   ],
-  "verified_fixtures": [
-    {
-      "fixture_id": "espn:gre.1:401896717",
-      "league": "Greek Super League",
-      "kickoff_utc": "2026-12-23T18:00Z",
-      "home": "Olympiacos",
-      "away": "AEK Athens",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    }
-  ]
+  "verified_fixtures": []
 }
