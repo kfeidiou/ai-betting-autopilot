@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:54:53.889933+00:00",
+  "updated_at": "2026-12-23T09:46:51.549184+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -101,9 +101,9 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Wilson seals win for New York in feisty first WTGL Final",
-      "summary": "Yana Wilson brought the energy, a touch of sass and, most importantly, an 18-foot par putt for New York to seal a 4-1 victory over Motor City in a feisty opening to the WTGL Finals.",
-      "published": "Wed, 23 Dec 2026 06:27:00 GMT"
+      "title": "Japanese tennis player Santillan handed longest-ever doping ban",
+      "summary": "Japanese tennis player Akira Santillan has been banned for seven years in what the sport's prosecutors said was the longest sanction they have imposed for doping.",
+      "published": "Wed, 23 Dec 2026 08:19:00 GMT"
     },
     {
       "source": "Football | The Guardian",
