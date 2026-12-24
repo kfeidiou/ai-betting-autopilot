@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:43:42.799346+00:00",
+  "updated_at": "2026-12-24T16:42:41.256227+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -23,15 +23,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Norwich appoint Tomasson head coach in Clement's absence",
-      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-      "published": "Thu, 24 Dec 2026 12:00:35 GMT"
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+      "published": "Thu, 24 Dec 2026 16:25:39 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "published": "Thu, 24 Dec 2026 13:10:57 GMT"
+      "title": "Norwich appoint Tomasson head coach in Clement's absence",
+      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+      "published": "Thu, 24 Dec 2026 12:00:35 GMT"
     },
     {
       "source": "BBC Sport",
@@ -53,9 +53,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "West Brom 'great escape' hero Hoult dies aged 54",
-      "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-      "published": "Wed, 23 Dec 2026 21:14:42 GMT"
+      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+      "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+      "published": "Thu, 24 Dec 2026 15:38:55 GMT"
     },
     {
       "source": "SkySports | News",
@@ -113,9 +113,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "summary": "<p>Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’</p><p>The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their fo",
-      "published": "Thu, 24 Dec 2026 12:17:26 GMT"
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-cle",
+      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,9 +125,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-cle",
-      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
+      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "summary": "<p>Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners</p><p>When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed <a href=\"https://www.theguard",
+      "published": "Thu, 24 Dec 2026 16:00:27 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "summary": "<p>Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’</p><p>The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their fo",
+      "published": "Thu, 24 Dec 2026 12:17:26 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,12 +152,6 @@
       "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
       "summary": "<p>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired</p><p>For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest cha",
       "published": "Thu, 24 Dec 2026 10:00:03 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-      "summary": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.</p><p>Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, i",
-      "published": "Wed, 23 Dec 2026 23:26:01 GMT"
     }
   ],
   "verified_fixtures": []
