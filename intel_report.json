@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:42:41.256227+00:00",
+  "updated_at": "2026-12-24T17:38:04.293532+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -59,6 +59,18 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
+      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027-28 season.",
+      "published": "Thu, 24 Dec 2026 17:25:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Disciplined England target statement series win to end year of chaos",
+      "summary": "What a difference a year makes, eh?",
+      "published": "Thu, 24 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Tribe a doubt for England's Boxing Day Test against South Africa",
       "summary": "Asa Tribe is a doubt for England's second Test against South Africa from Boxing Day - a situation that could ease a selection dilemma for the tourists.",
       "published": "Thu, 24 Dec 2026 13:15:00 GMT"
@@ -92,18 +104,6 @@
       "title": "Chelsea latest: Penders signs contract extension",
       "summary": "",
       "published": "Thu, 24 Dec 2026 11:38:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
-      "summary": "",
-      "published": "Thu, 24 Dec 2026 10:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'Green mamba' - South Africa expect snake of a pitch for second England Test",
-      "summary": "South Africa captain Temba Bavuma is braced for another Centurion \"green mamba\" pitch as the world's top-ranked Test side attempt to level the series against England from Boxing Day.",
-      "published": "Thu, 24 Dec 2026 09:28:00 GMT"
     },
     {
       "source": "Football | The Guardian",
