@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:39:37.253950+00:00",
+  "updated_at": "2026-12-24T19:40:28.397437+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -59,6 +59,12 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Draper to skip Australian Open as comeback delayed",
+      "summary": "Jack Draper has decided to skip the Australian Open in January as he continues his recovery from a left arm injury that forced him to miss all four Grand Slams in 2026.",
+      "published": "Thu, 24 Dec 2026 18:38:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
       "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
       "published": "Thu, 24 Dec 2026 17:25:00 GMT"
@@ -100,10 +106,52 @@
       "published": "Thu, 24 Dec 2026 12:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Chelsea latest: Penders signs contract extension",
-      "summary": "",
-      "published": "Thu, 24 Dec 2026 11:38:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "published": "Thu, 24 Dec 2026 13:56:38 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+      "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
+      "published": "Thu, 24 Dec 2026 13:56:43 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+      "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
+      "published": "Thu, 24 Dec 2026 13:56:43 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Lightning strike kills 6, injures 11 at South Africa football tournament",
+      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a soccer tournament in northern South Africa.",
+      "published": "Thu, 24 Dec 2026 13:56:43 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
+      "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
+      "published": "Thu, 24 Dec 2026 13:56:43 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Richarlison set for Trabzonspor move after Spurs agree deal",
+      "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
+      "published": "Thu, 24 Dec 2026 13:56:43 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
+      "summary": "Cole Palmer's home was burgled while the midfielder was playing for Chelsea against Aston Villa on Monday night, sources have told ESPN.",
+      "published": "Thu, 24 Dec 2026 13:56:43 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Iconic N.Y. Cosmos cease operations, seventh team to fold in USL pyramid",
+      "summary": "USL League One side the New York Cosmos have ceased operations, and won't play in the division during the 2027 campaign",
+      "published": "Thu, 24 Dec 2026 13:56:43 EST"
     },
     {
       "source": "Football | The Guardian",
