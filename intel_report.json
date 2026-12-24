@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:49:31.664949+00:00",
+  "updated_at": "2026-12-24T11:42:26.248511+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Rogers joins Bellingham in receiving council's highest honour",
-      "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
-      "published": "Wed, 23 Dec 2026 21:40:37 GMT"
+      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+      "published": "Thu, 24 Dec 2026 07:57:18 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Norwich to appoint Tomasson as interim head coach",
+      "summary": "Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.",
+      "published": "Thu, 24 Dec 2026 10:36:58 GMT"
     },
     {
       "source": "BBC Sport",
@@ -26,18 +32,6 @@
       "title": "West Brom 'great escape' hero Hoult dies aged 54",
       "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
       "published": "Wed, 23 Dec 2026 21:14:42 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Norwich to appoint Tomasson as interim head coach",
-      "summary": "Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.",
-      "published": "Thu, 24 Dec 2026 10:36:58 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-      "published": "Thu, 24 Dec 2026 07:57:18 GMT"
     },
     {
       "source": "BBC Sport",
@@ -56,6 +50,12 @@
       "title": "Man Utd push for January Nunez deal - Thursday's gossip",
       "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
       "published": "Wed, 23 Dec 2026 21:39:20 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
+      "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
+      "published": "Wed, 23 Dec 2026 11:26:55 GMT"
     },
     {
       "source": "SkySports | News",
@@ -113,6 +113,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Norwich to appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich are poised to appoint Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-phili",
+      "published": "Thu, 24 Dec 2026 11:03:26 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
       "summary": "<p>Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends</p><p>We’ve reached the time of year when individual awards are handed out. But not everyone <a href=\"https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-fo",
       "published": "Thu, 24 Dec 2026 10:00:07 GMT"
@@ -125,27 +131,21 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
-      "summary": "<ul><li><p>Forward leaves as club’s second-highest goalscorer</p></li><li><p>Olympic champion won league title and MVP in 2022</p></li><li><p>San Diego, Angel City, Denver among possible moves</p></li></ul><p>United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 National ",
-      "published": "Thu, 24 Dec 2026 03:18:04 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
       "summary": "<p>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired</p><p>For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest cha",
       "published": "Thu, 24 Dec 2026 10:00:03 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-      "summary": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.</p><p>Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, i",
-      "published": "Wed, 23 Dec 2026 23:26:01 GMT"
+      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+      "summary": "<ul><li><p>Forward leaves as club’s second-highest goalscorer</p></li><li><p>Olympic champion won league title and MVP in 2022</p></li><li><p>San Diego, Angel City, Denver among possible moves</p></li></ul><p>United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 National ",
+      "published": "Thu, 24 Dec 2026 03:18:04 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
-      "summary": "<ul><li><p>England keeper has excelled at Leeds after £45m move</p></li><li><p>Manchester City coach has ‘no doubt’ Italian will improve</p></li></ul><p>Enzo Maresca has insisted he has no regrets over selling James Trafford to Leeds in the summer despite Gianluigi Donnarumma’s poor form, with Manchester City’s manager",
-      "published": "Wed, 23 Dec 2026 13:10:16 GMT"
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "summary": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.</p><p>Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, i",
+      "published": "Wed, 23 Dec 2026 23:26:01 GMT"
     },
     {
       "source": "Football | The Guardian",
