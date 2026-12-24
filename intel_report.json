@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:42:26.248511+00:00",
+  "updated_at": "2026-12-24T12:49:04.366540+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -17,15 +17,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Norwich to appoint Tomasson as interim head coach",
-      "summary": "Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.",
-      "published": "Thu, 24 Dec 2026 10:36:58 GMT"
+      "title": "Norwich appoint Tomasson head coach in Clement's absence",
+      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+      "published": "Thu, 24 Dec 2026 12:00:35 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Premier League cult heroes - tell us your stories",
+      "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
       "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
       "published": "Thu, 24 Dec 2026 06:20:16 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Liverpool favour Fajardo as new technical director",
+      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+      "published": "Thu, 24 Dec 2026 12:01:03 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,16 +58,28 @@
       "published": "Wed, 23 Dec 2026 21:39:20 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-      "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-      "published": "Wed, 23 Dec 2026 11:26:55 GMT"
+      "source": "SkySports | News",
+      "title": "Ipswich fail to reach agreement with England assistant Barry",
+      "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
+      "published": "Thu, 24 Dec 2026 11:55:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Transfer Centre LIVE! Liverpool lead Chelsea in race to sign Camara",
+      "title": "Littler, McIlroy, Putellas, Kane? Who was 2026's biggest sporting superstar?",
+      "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
+      "published": "Thu, 24 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
       "summary": "",
-      "published": "Thu, 24 Dec 2026 10:30:00 GMT"
+      "published": "Thu, 24 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Chelsea latest: Penders signs contract extension",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 11:38:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -88,34 +106,22 @@
       "published": "Thu, 24 Dec 2026 09:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
-      "summary": "Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.",
-      "published": "Thu, 24 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "EFL latest: Dahl Tomasson to take charge at Norwich",
-      "summary": "",
-      "published": "Thu, 24 Dec 2026 09:17:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Can 49ers take down Super Bowl nemesis? - NFL Gameday Guide",
-      "summary": "Jet Chip Wasp. Words that might still haunt the San Francisco 49ers. But the stage it set for Kyle Shanahan's team to bury their Super Bowl demons of the past this season.",
-      "published": "Thu, 24 Dec 2026 07:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "The 100 best footballers of 2026: put your questions to our football team",
+      "summary": "<p>The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December.</p><ul><li><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a",
+      "published": "Thu, 24 Dec 2026 10:37:56 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "The 100 best male footballers in the world 2026",
-      "summary": "<p>Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theguardian.com/football/n",
-      "published": "Thu, 24 Dec 2026 08:00:07 GMT"
+      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+      "summary": "<ul><li><p>Club were not convinced Tuchel’s No 2 wanted the job</p></li><li><p>Ipswich sacked Gary O’Neil on Sunday with team 19th</p></li></ul><p>Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the <a href=\"https://www.theguardian.com/football/england\">England</a> men’s team, ",
+      "published": "Thu, 24 Dec 2026 11:51:43 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Norwich to appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich are poised to appoint Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-phili",
-      "published": "Thu, 24 Dec 2026 11:03:26 GMT"
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-cle",
+      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,15 +131,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
-      "summary": "<ul><li><p>Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait</p></li><li><p>Former Socceroos and Tottenham manager wins 22nd career trophy</p></li></ul><p>Ange Postecoglou, who declared famously that he always wins a trophy in his second season at any football club, has surpassed himself by earning hi",
-      "published": "Thu, 24 Dec 2026 01:41:10 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "<p>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired</p><p>For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest cha",
-      "published": "Thu, 24 Dec 2026 10:00:03 GMT"
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football – but hope remains",
+      "summary": "<p>Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil</p><p>There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely b",
+      "published": "Thu, 24 Dec 2026 12:00:26 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -143,15 +143,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-      "summary": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.</p><p>Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, i",
-      "published": "Wed, 23 Dec 2026 23:26:01 GMT"
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "<p>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired</p><p>For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest cha",
+      "published": "Thu, 24 Dec 2026 10:00:03 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
-      "summary": "<p><a href=\"https://bsky.app/profile/maxrushden.bsky.social\">Max Rushden</a> is joined by <a href=\"https://bsky.app/profile/did:plc:i55lfvhkg573wfmby5sdnvq6\">Barry Glendenning</a>, <a href=\"https://www.theguardian.com/profile/john-brewin\">John Brewin </a>and <a href=\"https://www.theguardian.com/profile/jonathanwilson\">",
-      "published": "Thu, 24 Dec 2026 05:00:52 GMT"
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "summary": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.</p><p>Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, i",
+      "published": "Wed, 23 Dec 2026 23:26:01 GMT"
     }
   ],
   "verified_fixtures": []
