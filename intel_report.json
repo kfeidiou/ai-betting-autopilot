@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:40:28.397437+00:00",
+  "updated_at": "2026-12-24T20:35:17.611047+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -106,76 +106,10 @@
       "published": "Thu, 24 Dec 2026 12:00:00 GMT"
     },
     {
-      "source": "www.espn.com - SOCCER",
-      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "published": "Thu, 24 Dec 2026 13:56:38 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
-      "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
-      "published": "Thu, 24 Dec 2026 13:56:43 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
-      "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
-      "published": "Thu, 24 Dec 2026 13:56:43 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Lightning strike kills 6, injures 11 at South Africa football tournament",
-      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a soccer tournament in northern South Africa.",
-      "published": "Thu, 24 Dec 2026 13:56:43 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
-      "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
-      "published": "Thu, 24 Dec 2026 13:56:43 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Richarlison set for Trabzonspor move after Spurs agree deal",
-      "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
-      "published": "Thu, 24 Dec 2026 13:56:43 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
-      "summary": "Cole Palmer's home was burgled while the midfielder was playing for Chelsea against Aston Villa on Monday night, sources have told ESPN.",
-      "published": "Thu, 24 Dec 2026 13:56:43 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Iconic N.Y. Cosmos cease operations, seventh team to fold in USL pyramid",
-      "summary": "USL League One side the New York Cosmos have ceased operations, and won't play in the division during the 2027 campaign",
-      "published": "Thu, 24 Dec 2026 13:56:43 EST"
-    },
-    {
       "source": "Football | The Guardian",
-      "title": "The 100 best male footballers 2026: what we learned from the data",
-      "summary": "<p>PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance?</p><p>Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker ",
-      "published": "Thu, 24 Dec 2026 08:05:56 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-      "summary": "<ul><li><p>Club were not convinced Tuchel’s No 2 wanted the job</p></li><li><p>Vítor Pereira and Carlos Corberán back in the running </p></li></ul><p>Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the <a href=\"https://www.theguardian.com/football/england\">England</a> men’s tea",
-      "published": "Thu, 24 Dec 2026 11:51:43 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-cle",
-      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
-      "summary": "<p>Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners</p><p>When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed <a href=\"https://www.theguard",
-      "published": "Thu, 24 Dec 2026 16:00:27 GMT"
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "<p>History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan</p><p>Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seve",
+      "published": "Thu, 24 Dec 2026 20:00:32 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -185,9 +119,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "<p>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired</p><p>For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest cha",
-      "published": "Thu, 24 Dec 2026 10:00:03 GMT"
+      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "summary": "<p>Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners</p><p>When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed <a href=\"https://www.theguard",
+      "published": "Thu, 24 Dec 2026 16:00:27 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+      "summary": "<ul><li><p>Club were not convinced Tuchel’s No 2 wanted the job</p></li><li><p>Vítor Pereira and Carlos Corberán back in the running </p></li></ul><p>Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the <a href=\"https://www.theguardian.com/football/england\">England</a> men’s tea",
+      "published": "Thu, 24 Dec 2026 11:51:43 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -200,6 +140,18 @@
       "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
       "summary": "<p>Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends</p><p>We’ve reached the time of year when individual awards are handed out. But not everyone <a href=\"https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-fo",
       "published": "Thu, 24 Dec 2026 10:00:07 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-cle",
+      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+      "summary": "<p>Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil</p><p>There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely b",
+      "published": "Thu, 24 Dec 2026 12:00:26 GMT"
     }
   ],
   "verified_fixtures": []
