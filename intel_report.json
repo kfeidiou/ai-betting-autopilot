@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:55:18.382827+00:00",
+  "updated_at": "2026-12-24T14:45:13.170264+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -14,6 +14,12 @@
       "title": "Barry to remain with England as Ipswich move off",
       "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
       "published": "Thu, 24 Dec 2026 12:59:24 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "published": "Thu, 24 Dec 2026 13:56:24 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,12 +58,6 @@
       "published": "Wed, 23 Dec 2026 21:14:42 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "EFL preview: Boro going up? McClaren going down?",
-      "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
-      "published": "Thu, 24 Dec 2026 08:26:09 GMT"
-    },
-    {
       "source": "SkySports | News",
       "title": "Tribe a doubt for England's Boxing Day Test against South Africa",
       "summary": "Asa Tribe is a doubt for England's second Test against South Africa from Boxing Day - a situation that could ease a selection dilemma for the tourists.",
@@ -65,13 +65,13 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Price, Clayton, Aspinall? Why the mass exodus of star names at the Worlds?",
+      "title": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
       "summary": "'The seeds have not played well enough' - Sky Sports' pundit Mark Webster explains why there have been so many upsets at this year's World Darts Championship.",
       "published": "Thu, 24 Dec 2026 13:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Ipswich fail to reach agreement with England assistant Barry",
+      "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
       "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
       "published": "Thu, 24 Dec 2026 11:55:00 GMT"
     },
@@ -109,7 +109,7 @@
       "source": "Football | The Guardian",
       "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
       "summary": "<p>The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack are answering your questions on the men’s and women’s lists.</p><ul><li><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a></p></li><li><p><a href=\"http",
-      "published": "Thu, 24 Dec 2026 13:50:05 GMT"
+      "published": "Thu, 24 Dec 2026 14:29:35 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,7 +137,7 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football – but hope remains",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
       "summary": "<p>Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil</p><p>There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely b",
       "published": "Thu, 24 Dec 2026 12:00:26 GMT"
     },
