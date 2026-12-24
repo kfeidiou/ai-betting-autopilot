@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:31:39.096696+00:00",
+  "updated_at": "2026-12-24T22:34:58.744627+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -104,6 +104,54 @@
       "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
       "summary": "",
       "published": "Thu, 24 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "published": "Thu, 24 Dec 2026 13:56:38 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+      "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
+      "published": "Thu, 24 Dec 2026 17:11:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "published": "Thu, 24 Dec 2026 17:11:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
+      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
+      "published": "Thu, 24 Dec 2026 17:11:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+      "published": "Thu, 24 Dec 2026 17:11:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Richarlison set for Trabzonspor move after Spurs agree deal",
+      "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
+      "published": "Thu, 24 Dec 2026 17:11:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Morocco confirms 2023 WWC champion Jorge Vilda's exit two months after replacement",
+      "summary": "The Moroccan Football Federation announced on Thursday the end of Jorge Vilda's tenure as head coach of the Morocco women's national team.",
+      "published": "Thu, 24 Dec 2026 17:11:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Crystal Palace's Mateta out for 'some weeks' with injury - Frank",
+      "summary": "Crystal Palace manager Thomas Frank confirmed that Jean-Philippe Mateta will be sidelined for \"some weeks\" with a hamstring injury he picked up in the draw against Sunderland.",
+      "published": "Thu, 24 Dec 2026 17:11:08 EST"
     },
     {
       "source": "Football | The Guardian",
