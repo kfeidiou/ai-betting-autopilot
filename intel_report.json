@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:48:51.724973+00:00",
+  "updated_at": "2026-12-24T04:48:42.547700+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -113,6 +113,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
+      "summary": "<ul><li><p>Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait</p></li><li><p>Former Socceroos and Tottenham manager wins 22nd career trophy</p></li></ul><p>Ange Postecoglou, who declared famously that he always wins a trophy in his second season at any football club, has surpassed himself by earning hi",
+      "published": "Thu, 24 Dec 2026 01:41:10 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
       "summary": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.</p><p>Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, i",
       "published": "Wed, 23 Dec 2026 23:26:01 GMT"
@@ -146,12 +152,6 @@
       "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
       "summary": "<ul><li><p>34-year-old former winger attacked cousin in argument</p></li><li><p>Helped to smuggle 1,363kg of cocaine from Brazil</p></li></ul><p>The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin ",
       "published": "Wed, 23 Dec 2026 13:05:42 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "summary": "<p>After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC</p><p>Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell and switch to Gotham ",
-      "published": "Wed, 23 Dec 2026 10:00:31 GMT"
     }
   ],
   "verified_fixtures": []
