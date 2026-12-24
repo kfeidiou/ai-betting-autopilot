@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:38:04.293532+00:00",
+  "updated_at": "2026-12-24T18:39:37.253950+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -60,7 +60,7 @@
     {
       "source": "SkySports | News",
       "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027-28 season.",
+      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
       "published": "Thu, 24 Dec 2026 17:25:00 GMT"
     },
     {
@@ -113,21 +113,33 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-cle",
-      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
       "summary": "<ul><li><p>Club were not convinced Tuchel’s No 2 wanted the job</p></li><li><p>Vítor Pereira and Carlos Corberán back in the running </p></li></ul><p>Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the <a href=\"https://www.theguardian.com/football/england\">England</a> men’s tea",
       "published": "Thu, 24 Dec 2026 11:51:43 GMT"
     },
     {
       "source": "Football | The Guardian",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-cle",
+      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
       "summary": "<p>Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners</p><p>When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed <a href=\"https://www.theguard",
       "published": "Thu, 24 Dec 2026 16:00:27 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "summary": "<p>Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford</p><p>When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised ",
+      "published": "Thu, 24 Dec 2026 18:00:30 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "<p>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired</p><p>For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest cha",
+      "published": "Thu, 24 Dec 2026 10:00:03 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -140,18 +152,6 @@
       "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
       "summary": "<p>Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends</p><p>We’ve reached the time of year when individual awards are handed out. But not everyone <a href=\"https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-fo",
       "published": "Thu, 24 Dec 2026 10:00:07 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "summary": "<p>Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil</p><p>There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely b",
-      "published": "Thu, 24 Dec 2026 12:00:26 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "<p>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired</p><p>For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest cha",
-      "published": "Thu, 24 Dec 2026 10:00:03 GMT"
     }
   ],
   "verified_fixtures": []
