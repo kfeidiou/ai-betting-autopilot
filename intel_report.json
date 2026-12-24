@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:00:40.356628+00:00",
+  "updated_at": "2026-12-24T09:47:58.847293+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -29,21 +29,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Who is in Ballon d'Or contention at halfway point?",
-      "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-      "published": "Wed, 23 Dec 2026 17:45:27 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-      "published": "Wed, 23 Dec 2026 15:59:43 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-      "published": "Wed, 23 Dec 2026 19:20:34 GMT"
+      "title": "EFL preview: Boro going up? McClaren going down?",
+      "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+      "published": "Thu, 24 Dec 2026 08:26:09 GMT"
     },
     {
       "source": "BBC Sport",
@@ -53,9 +41,45 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-      "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
-      "published": "Wed, 23 Dec 2026 15:34:40 GMT"
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+      "published": "Wed, 23 Dec 2026 19:20:34 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+      "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+      "published": "Wed, 23 Dec 2026 21:39:20 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+      "published": "Wed, 23 Dec 2026 17:45:27 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Do Arsenal have a midfield dilemma?",
+      "summary": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
+      "published": "Thu, 24 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+      "summary": "Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.",
+      "published": "Thu, 24 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "EFL latest: Dahl Tomasson to take charge at Norwich",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 09:17:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Can 49ers take down Super Bowl nemesis? - NFL Gameday Guide",
+      "summary": "Jet Chip Wasp. Words that might still haunt the San Francisco 49ers. But the stage it set for Kyle Shanahan's team to bury their Super Bowl demons of the past this season.",
+      "published": "Thu, 24 Dec 2026 07:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -82,28 +106,10 @@
       "published": "Thu, 24 Dec 2026 07:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Take the Sky Sports football Christmas quiz!",
-      "summary": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
-      "published": "Thu, 24 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "The 2026 Formula 1 awards",
-      "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes.",
-      "published": "Thu, 24 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Barkley's season over after being placed on injured reserve by Eagles",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 23:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Darts Championship: Latest results and confirmed third-round schedule",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace<em> on Sky Sports Darts</em>.",
-      "published": "Wed, 23 Dec 2026 22:50:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "The 100 best male footballers in the world 2026",
+      "summary": "<p>Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theguardian.com/football/n",
+      "published": "Thu, 24 Dec 2026 08:00:07 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,6 +125,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+      "summary": "<ul><li><p>Forward leaves as club’s second-highest goalscorer</p></li><li><p>Olympic champion won league title and MVP in 2022</p></li><li><p>San Diego, Angel City, Denver among possible moves</p></li></ul><p>United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 National ",
+      "published": "Thu, 24 Dec 2026 03:18:04 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
       "summary": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.</p><p>Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, i",
       "published": "Wed, 23 Dec 2026 23:26:01 GMT"
@@ -131,27 +143,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
       "summary": "<p>The forward has never felt like a main character but his display against Spurs was a reminder of what he can do</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes ",
       "published": "Wed, 23 Dec 2026 19:00:40 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-      "summary": "<ul><li><p>United bottom of the Premier League at Christmas</p></li><li><p>Pochettino’s side have two home games coming up</p></li></ul><p>Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettino’s side will spen",
-      "published": "Wed, 23 Dec 2026 12:13:29 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-      "summary": "<p>Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August</p><p>Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s tenure as manager, which many people assumed would be ",
-      "published": "Wed, 23 Dec 2026 13:00:33 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "summary": "<ul><li><p>34-year-old former winger attacked cousin in argument</p></li><li><p>Helped to smuggle 1,363kg of cocaine from Brazil</p></li></ul><p>The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin ",
-      "published": "Wed, 23 Dec 2026 13:05:42 GMT"
+      "title": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
+      "summary": "<p><a href=\"https://bsky.app/profile/maxrushden.bsky.social\">Max Rushden</a> is joined by <a href=\"https://bsky.app/profile/did:plc:i55lfvhkg573wfmby5sdnvq6\">Barry Glendenning</a>, <a href=\"https://www.theguardian.com/profile/john-brewin\">John Brewin </a>and <a href=\"https://www.theguardian.com/profile/jonathanwilson\">",
+      "published": "Thu, 24 Dec 2026 05:00:52 GMT"
     }
   ],
   "verified_fixtures": []
