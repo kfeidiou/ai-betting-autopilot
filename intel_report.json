@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:47:58.847293+00:00",
+  "updated_at": "2026-12-24T10:49:31.664949+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,6 +11,12 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+      "published": "Wed, 23 Dec 2026 21:40:37 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Premier League cult heroes - tell us your stories",
       "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
       "published": "Thu, 24 Dec 2026 06:20:16 GMT"
@@ -20,6 +26,12 @@
       "title": "West Brom 'great escape' hero Hoult dies aged 54",
       "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
       "published": "Wed, 23 Dec 2026 21:14:42 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Norwich to appoint Tomasson as interim head coach",
+      "summary": "Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.",
+      "published": "Thu, 24 Dec 2026 10:36:58 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,15 +47,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-      "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-      "published": "Wed, 23 Dec 2026 11:26:55 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-      "published": "Wed, 23 Dec 2026 19:20:34 GMT"
+      "title": "'Right place for me' - winger Gassama extends Rangers stay",
+      "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+      "published": "Thu, 24 Dec 2026 10:04:16 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,10 +58,28 @@
       "published": "Wed, 23 Dec 2026 21:39:20 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who is in Ballon d'Or contention at halfway point?",
-      "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-      "published": "Wed, 23 Dec 2026 17:45:27 GMT"
+      "source": "SkySports | News",
+      "title": "Transfer Centre LIVE! Liverpool lead Chelsea in race to sign Camara",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 10:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 10:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'A green mamba' - South Africa expect snake of a pitch for second England Test",
+      "summary": "South Africa captain Temba Bavuma is braced for another Centurion \"green mamba\" as the world's top-ranked Test side attempt to level the series against England from Boxing Day.",
+      "published": "Thu, 24 Dec 2026 09:28:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 10:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -82,30 +106,6 @@
       "published": "Thu, 24 Dec 2026 07:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Wilson clutch again to lead New York to first WTGL title over Motor City",
-      "summary": "Yana Wilson delivered  another clutch putt as New York won the inaugural WTGL title with a 7-3 victory over Motor City on Wednesday night.",
-      "published": "Thu, 24 Dec 2026 07:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Van Gerwen keeps pushing forward in 'weirdest World Championship ever'",
-      "summary": "Michael van Gerwen says winning matches is \"the best medicine\" after overcoming an eye issue to reach the third round in what he called the \"weirdest World Championship ever\".",
-      "published": "Thu, 24 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "NBA Christmas Day: Why to watch five blockbuster match-ups on Sky Sports",
-      "summary": "Christmas Day has long been one of the biggest occasions in the NBA calendar.&#160;",
-      "published": "Thu, 24 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
-      "summary": "The sporting calendar is nearly done for another year so it's time to see how much you can remember from 2026 in Sky Sports&#8217; big quiz of the year!",
-      "published": "Thu, 24 Dec 2026 07:00:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
       "title": "The 100 best male footballers in the world 2026",
       "summary": "<p>Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theguardian.com/football/n",
@@ -113,9 +113,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-      "summary": "<p>The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich</p> <a href=\"https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool\">Continue reading...</",
-      "published": "Wed, 23 Dec 2026 22:58:11 GMT"
+      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "summary": "<p>Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends</p><p>We’ve reached the time of year when individual awards are handed out. But not everyone <a href=\"https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-fo",
+      "published": "Thu, 24 Dec 2026 10:00:07 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,6 +131,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "<p>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired</p><p>For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest cha",
+      "published": "Thu, 24 Dec 2026 10:00:03 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
       "summary": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.</p><p>Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, i",
       "published": "Wed, 23 Dec 2026 23:26:01 GMT"
@@ -140,12 +146,6 @@
       "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
       "summary": "<ul><li><p>England keeper has excelled at Leeds after £45m move</p></li><li><p>Manchester City coach has ‘no doubt’ Italian will improve</p></li></ul><p>Enzo Maresca has insisted he has no regrets over selling James Trafford to Leeds in the summer despite Gianluigi Donnarumma’s poor form, with Manchester City’s manager",
       "published": "Wed, 23 Dec 2026 13:10:16 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
-      "summary": "<p>The forward has never felt like a main character but his display against Spurs was a reminder of what he can do</p><p>By <a href=\"https://theanalyst.com/\">Opta Analyst</a></p><p>How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes ",
-      "published": "Wed, 23 Dec 2026 19:00:40 GMT"
     },
     {
       "source": "Football | The Guardian",
