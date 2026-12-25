@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:38:58.204638+00:00",
+  "updated_at": "2026-12-25T20:33:07.870771+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -59,6 +59,12 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "published": "Fri, 25 Dec 2026 16:35:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Aston Villa latest: Buendia pens new Villa deal",
       "summary": "",
       "published": "Fri, 25 Dec 2026 10:03:00 GMT"
@@ -100,10 +106,10 @@
       "published": "Thu, 24 Dec 2026 06:01:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Britain's Cameron beats Mayer to retain world titles",
-      "summary": "Britain's Chantelle Cameron beat Mikaela Mayer by unanimous decision in their rematch to retain her WBO and WBA super-welterweight world titles in Dubai on Thursday.",
-      "published": "Fri, 25 Dec 2026 06:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+      "summary": "<p>While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope</p><p>Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. <a href=\"https://www.theguardian.com/football/2026/dec/21/manchester-united-ch",
+      "published": "Fri, 25 Dec 2026 17:00:00 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,6 +131,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "summary": "<ul><li><p>Ramsey has led Oxford to second in League One</p></li><li><p>Ashley Williams among others to have held talks</p></li></ul><p>Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the <a href=\"https://www.theguardian.com/football/2026/apr/10/goodbye-to-the-rare-talent-aaron-ramsey-",
+      "published": "Fri, 25 Dec 2026 08:00:49 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "<p>History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan</p><p>Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seve",
       "published": "Thu, 24 Dec 2026 20:00:32 GMT"
@@ -134,18 +146,6 @@
       "title": "The 100 best male footballers in the world 2026",
       "summary": "<p>Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theguardian.com/football/n",
       "published": "Thu, 24 Dec 2026 08:00:07 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "summary": "<ul><li><p>Ramsey has led Oxford to second in League One</p></li><li><p>Ashley Williams among others to have held talks</p></li></ul><p>Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the <a href=\"https://www.theguardian.com/football/2026/apr/10/goodbye-to-the-rare-talent-aaron-ramsey-",
-      "published": "Fri, 25 Dec 2026 08:00:49 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-      "summary": "<p>Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford</p><p>When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised ",
-      "published": "Thu, 24 Dec 2026 18:00:30 GMT"
     },
     {
       "source": "Football | The Guardian",
