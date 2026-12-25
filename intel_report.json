@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:34:27.489302+00:00",
+  "updated_at": "2026-12-25T00:49:20.700144+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -154,5 +154,336 @@
       "published": "Thu, 24 Dec 2026 12:00:26 GMT"
     }
   ],
-  "verified_fixtures": []
+  "verified_fixtures": [
+    {
+      "fixture_id": "espn:eng.1:401878737",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T12:30Z",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879197",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Everton",
+      "away": "Sunderland",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401878734",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879196",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401878731",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401878733",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T17:30Z",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401878732",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T20:00Z",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880075",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T12:30Z",
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879681",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T12:30Z",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880076",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Blackburn Rovers",
+      "away": "Birmingham City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880074",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Cardiff City",
+      "away": "Millwall",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880073",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Charlton Athletic",
+      "away": "Southampton",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880072",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Lincoln City",
+      "away": "West Bromwich Albion",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880071",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880070",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Preston North End",
+      "away": "Derby County",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880069",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Queens Park Rangers",
+      "away": "Bristol City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879680",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Stoke City",
+      "away": "Wrexham",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879679",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "West Ham United",
+      "away": "Norwich City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879678",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Wolverhampton Wanderers",
+      "away": "Swansea City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899478",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-26T16:15Z",
+      "home": "US Avellino",
+      "away": "Juve Stabia",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878906",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-26T12:30Z",
+      "home": "Club Brugge",
+      "away": "Royal Charleroi SC",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878903",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "KV Kortrijk",
+      "away": "Cercle Brugge KSV",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878902",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-26T17:15Z",
+      "home": "OH Leuven",
+      "away": "KVC Westerlo",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878899",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-26T19:45Z",
+      "home": "RAAL La Louvière",
+      "away": "Waasland-Beveren",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878898",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-26T19:45Z",
+      "home": "Standard Liege",
+      "away": "Union St.-Gilloise",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878302",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Celtic",
+      "away": "Motherwell",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878301",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Dundee",
+      "away": "St Mirren",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878300",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "Falkirk",
+      "away": "Dundee United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878297",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home": "St Johnstone",
+      "away": "Aberdeen",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878298",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2026-12-26T17:45Z",
+      "home": "Kilmarnock",
+      "away": "Rangers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    }
+  ]
 }
