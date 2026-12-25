@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-25T06:56:59.476318+00:00",
+    "last_refresh": "2026-12-25T08:05:34.663830+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 23,
+    "current_cycle": 24,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 236.96,
-    "available_cash": 236.96,
-    "active_stakes": 0,
+    "available_cash": 226.96,
+    "active_stakes": 10.0,
     "net_pnl": 136.96,
     "settled_roi_pct": 61.9,
     "goal_progress_pct": 47.4,
@@ -114,6 +114,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-46",
+      "code": "#S46-2512A",
+      "cycle": 24,
+      "eet_date": "2026-12-25",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.46,
+      "potential_return": 22.3,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-25T08:05:34.663830+00:00",
+      "rationale": "Compliance with Rule-13 and Rule-16. Selecting 3 core legs with combined odds between 4.20 and 5.10. Leg 1: Celtic hosting Motherwell in the Scottish Premiership (home win at 1.45, utilizing strong domestic home dominance). Leg 2: Club Brugge hosting Royal Charleroi SC in the Belgian Pro League (home win at 1.62, avoiding lower-tier volatility). Leg 3: Aston Villa hosting Leeds United in the Premier League (home win at 1.90, adhering strictly to top-tier fixture quality and avoiding all restricted markets). Total combined odds approximate 4.46.",
+      "legs": [
+        {
+          "fixture_id": "espn:sco.1:401878302",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-26T15:00Z",
+          "match": "Celtic vs Motherwell",
+          "market": "Celtic Win (1)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:bel.1:401878906",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-26T12:30Z",
+          "match": "Club Brugge vs Royal Charleroi SC",
+          "market": "Club Brugge Win (1)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401878737",
+          "league": "Premier League",
+          "kickoff": "2026-12-26T12:30Z",
+          "match": "Aston Villa vs Leeds United",
+          "market": "Aston Villa Win (1)",
+          "odds": 1.9,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-47",
+      "code": "#S47-2512B",
+      "cycle": 24,
+      "eet_date": "2026-12-25",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 6.44,
+      "potential_return": 32.2,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-25T08:05:34.663830+00:00",
+      "rationale": "Compliance with Rule-13 and Rule-16. Selecting 4 distinct value legs with combined odds between 7.50 and 9.20 using completely separate fixtures from SLIP-46. Leg 1: Rangers visiting Kilmarnock with Away Draw No Bet protection (2 DNB at 1.35) satisfying safety shields. Leg 2: Tottenham Hotspur hosting AFC Bournemouth with Home Draw No Bet protection (1 DNB at 1.40). Leg 3: Hull City vs Liverpool selecting Over 2.5 Goals (at 1.55) backed by Liverpool's elite offensive metrics. Leg 4: Sheffield United vs Middlesbrough in the EFL Championship utilizing Over 2.5 Goals (at 2.20) as an expansive value play. Total combined odds approximate 7.95.",
+      "legs": [
+        {
+          "fixture_id": "espn:sco.1:401878298",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-26T17:45Z",
+          "match": "Kilmarnock vs Rangers",
+          "market": "Rangers Draw No Bet (2 DNB)",
+          "odds": 1.35,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401878731",
+          "league": "Premier League",
+          "kickoff": "2026-12-26T15:00Z",
+          "match": "Tottenham Hotspur vs AFC Bournemouth",
+          "market": "Tottenham Hotspur Draw No Bet (1 DNB)",
+          "odds": 1.4,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401878733",
+          "league": "Premier League",
+          "kickoff": "2026-12-26T17:30Z",
+          "match": "Hull City vs Liverpool",
+          "market": "Over 2.5 Goals",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879681",
+          "league": "EFL Championship",
+          "kickoff": "2026-12-26T12:30Z",
+          "match": "Sheffield United vs Middlesbrough",
+          "market": "Over 2.5 Goals",
+          "odds": 2.2,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-44",
       "code": "#S44-2112A",

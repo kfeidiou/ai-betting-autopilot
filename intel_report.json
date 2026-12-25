@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:50:43.365446+00:00",
+  "updated_at": "2026-12-25T08:05:34.664376+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -65,6 +65,12 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing",
+      "summary": "South Africa fast-bowling great Dale Steyn has backed his country to come from behind and beat England 2-1 in the three-Test series.",
+      "published": "Fri, 25 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
       "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
       "published": "Thu, 24 Dec 2026 17:25:00 GMT"
@@ -97,12 +103,6 @@
       "source": "SkySports | News",
       "title": "Who was 2026's biggest sporting superstar?",
       "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
-      "published": "Thu, 24 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
-      "summary": "",
       "published": "Thu, 24 Dec 2026 12:00:00 GMT"
     },
     {
