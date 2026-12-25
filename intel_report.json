@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:44:15.894487+00:00",
+  "updated_at": "2026-12-25T16:38:58.204638+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -113,15 +113,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "summary": "<p>Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off</p><p>On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, p",
-      "published": "Fri, 25 Dec 2026 11:00:51 GMT"
+      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "summary": "<ul><li><p>Hungary captain filled in at right-back against Spurs</p></li><li><p>Head coach ‘loves’ 26-year-old for his versatility</p></li></ul><p>Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captai",
+      "published": "Fri, 25 Dec 2026 12:00:52 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "summary": "<ul><li><p>Ramsey has led Oxford to second in League One</p></li><li><p>Ashley Williams among others to have held talks</p></li></ul><p>Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the <a href=\"https://www.theguardian.com/football/2026/apr/10/goodbye-to-the-rare-talent-aaron-ramsey-",
-      "published": "Fri, 25 Dec 2026 08:00:49 GMT"
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "summary": "<p>Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off</p><p>On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, p",
+      "published": "Fri, 25 Dec 2026 11:00:51 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,6 +137,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "summary": "<ul><li><p>Ramsey has led Oxford to second in League One</p></li><li><p>Ashley Williams among others to have held talks</p></li></ul><p>Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the <a href=\"https://www.theguardian.com/football/2026/apr/10/goodbye-to-the-rare-talent-aaron-ramsey-",
+      "published": "Fri, 25 Dec 2026 08:00:49 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
       "summary": "<p>Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford</p><p>When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised ",
       "published": "Thu, 24 Dec 2026 18:00:30 GMT"
@@ -146,12 +152,6 @@
       "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
       "summary": "<p>Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners</p><p>When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed <a href=\"https://www.theguard",
       "published": "Thu, 24 Dec 2026 16:00:27 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-      "summary": "<ul><li><p>Club were not convinced Tuchel’s No 2 wanted the job</p></li><li><p>Vítor Pereira and Carlos Corberán back in the running </p></li></ul><p>Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the <a href=\"https://www.theguardian.com/football/england\">England</a> men’s tea",
-      "published": "Thu, 24 Dec 2026 11:51:43 GMT"
     }
   ],
   "verified_fixtures": [
