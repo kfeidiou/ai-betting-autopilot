@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:05:34.664376+00:00",
+  "updated_at": "2026-12-25T12:44:15.894487+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,12 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "published": "Fri, 25 Dec 2026 12:02:24 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
@@ -52,64 +58,82 @@
       "published": "Thu, 24 Dec 2026 07:57:18 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Liverpool favour Fajardo as new technical director",
-      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-      "published": "Thu, 24 Dec 2026 12:01:03 GMT"
+      "source": "SkySports | News",
+      "title": "Aston Villa latest: Buendia pens new Villa deal",
+      "summary": "",
+      "published": "Fri, 25 Dec 2026 10:03:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Draper to skip Australian Open as comeback delayed",
-      "summary": "Jack Draper has decided to skip the Australian Open in January as he continues his recovery from a left arm injury that forced him to miss all four Grand Slams in 2026.",
-      "published": "Thu, 24 Dec 2026 18:38:00 GMT"
+      "title": "England's Tribe ruled out of Test series after emergency eye surgery",
+      "summary": "Asa Tribe has been ruled out of the rest of England's series against South Africa after emergency eye surgery.",
+      "published": "Fri, 25 Dec 2026 09:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing",
-      "summary": "South Africa fast-bowling great Dale Steyn has backed his country to come from behind and beat England 2-1 in the three-Test series.",
+      "title": "Archer 'up for the challenge' of new bowling role",
+      "summary": "Fast bowler Jofra Archer says he is \"open for the challenge\" of his altered role in the England attack after losing new-ball responsibilities to Gus Atkinson.",
+      "published": "Fri, 25 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Highlights: Jake Paul suffers HUGE KO loss on return to the ring!",
+      "summary": "Jake Paul lost in spectacular fashion to Cedric Doumbe after being caught by a massive left hook in round 6. Watch Jake Paul v Cedric Doumbe exclusively on DAZN.",
+      "published": "Fri, 25 Dec 2026 09:28:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
+      "summary": "Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his advantage.",
       "published": "Fri, 25 Dec 2026 07:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
-      "published": "Thu, 24 Dec 2026 17:25:00 GMT"
+      "title": "Texans sink Eagles in final seconds on Christmas Eve",
+      "summary": "C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Texans batted down Tanner McKee's last-gasp pass in the end zone to beat the Philadelphia&#160;17-13 on a rainy Christmas Eve.",
+      "published": "Fri, 25 Dec 2026 06:40:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Disciplined England target statement series win to end year of chaos",
-      "summary": "What a difference a year makes, eh?",
-      "published": "Thu, 24 Dec 2026 17:00:00 GMT"
+      "title": "Paul knocked out by Doumbe before announcing KSI fight",
+      "summary": "Former kickboxing world champion Cedric Doumbe knocked out Jake Paul before the YouTuber turned boxer announced a fight with KSI which led to the pair pushing each other.",
+      "published": "Thu, 24 Dec 2026 06:01:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Tribe a doubt for England's Boxing Day Test against South Africa",
-      "summary": "Asa Tribe is a doubt for England's second Test against South Africa from Boxing Day - a situation that could ease a selection dilemma for the tourists.",
-      "published": "Thu, 24 Dec 2026 13:15:00 GMT"
+      "title": "Britain's Cameron beats Mayer to retain world titles",
+      "summary": "Britain's Chantelle Cameron beat Mikaela Mayer by unanimous decision in their rematch to retain her WBO and WBA super-welterweight world titles in Dubai on Thursday.",
+      "published": "Fri, 25 Dec 2026 06:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
-      "summary": "'The seeds have not played well enough' - Sky Sports' pundit Mark Webster explains why there have been so many upsets at this year's World Darts Championship.",
-      "published": "Thu, 24 Dec 2026 13:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "summary": "<p> The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists</p><p><strong>Story so far </strong>Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced",
+      "published": "Fri, 25 Dec 2026 08:00:48 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
-      "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
-      "published": "Thu, 24 Dec 2026 11:55:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "summary": "<p>Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off</p><p>On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, p",
+      "published": "Fri, 25 Dec 2026 11:00:51 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Who was 2026's biggest sporting superstar?",
-      "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
-      "published": "Thu, 24 Dec 2026 12:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "summary": "<ul><li><p>Ramsey has led Oxford to second in League One</p></li><li><p>Ashley Williams among others to have held talks</p></li></ul><p>Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the <a href=\"https://www.theguardian.com/football/2026/apr/10/goodbye-to-the-rare-talent-aaron-ramsey-",
+      "published": "Fri, 25 Dec 2026 08:00:49 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "<p>History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan</p><p>Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seve",
       "published": "Thu, 24 Dec 2026 20:00:32 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "The 100 best male footballers in the world 2026",
+      "summary": "<p>Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theguardian.com/football/n",
+      "published": "Thu, 24 Dec 2026 08:00:07 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -128,30 +152,6 @@
       "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
       "summary": "<ul><li><p>Club were not convinced Tuchel’s No 2 wanted the job</p></li><li><p>Vítor Pereira and Carlos Corberán back in the running </p></li></ul><p>Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the <a href=\"https://www.theguardian.com/football/england\">England</a> men’s tea",
       "published": "Thu, 24 Dec 2026 11:51:43 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "summary": "<p>Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’</p><p>The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their fo",
-      "published": "Thu, 24 Dec 2026 12:17:26 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-      "summary": "<p>Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends</p><p>We’ve reached the time of year when individual awards are handed out. But not everyone <a href=\"https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-fo",
-      "published": "Thu, 24 Dec 2026 10:00:07 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after <a href=\"https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-cle",
-      "published": "Thu, 24 Dec 2026 12:05:55 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "summary": "<p>Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil</p><p>There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely b",
-      "published": "Thu, 24 Dec 2026 12:00:26 GMT"
     }
   ],
   "verified_fixtures": [
