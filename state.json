@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-25T08:05:34.663830+00:00",
+    "last_refresh": "2026-12-25T09:43:36.129801+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -136,7 +136,7 @@
           "match": "Celtic vs Motherwell",
           "market": "Celtic Win (1)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -147,7 +147,7 @@
           "match": "Club Brugge vs Royal Charleroi SC",
           "market": "Club Brugge Win (1)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -158,7 +158,7 @@
           "match": "Aston Villa vs Leeds United",
           "market": "Aston Villa Win (1)",
           "odds": 1.9,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -186,7 +186,7 @@
           "match": "Kilmarnock vs Rangers",
           "market": "Rangers Draw No Bet (2 DNB)",
           "odds": 1.35,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -197,7 +197,7 @@
           "match": "Tottenham Hotspur vs AFC Bournemouth",
           "market": "Tottenham Hotspur Draw No Bet (1 DNB)",
           "odds": 1.4,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -208,7 +208,7 @@
           "match": "Hull City vs Liverpool",
           "market": "Over 2.5 Goals",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -219,7 +219,7 @@
           "match": "Sheffield United vs Middlesbrough",
           "market": "Over 2.5 Goals",
           "odds": 2.2,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
