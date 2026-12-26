@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:42:06.696268+00:00",
+  "updated_at": "2026-12-26T08:38:24.416624+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,39 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "published": "Sat, 26 Dec 2026 08:28:00 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+      "published": "Sat, 26 Dec 2026 06:25:23 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "66 goals in 10 games - the most remarkable day in English football history?",
       "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
       "published": "Fri, 25 Dec 2026 12:02:24 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+      "published": "Sat, 26 Dec 2026 06:07:10 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Sat, 26 Dec 2026 06:27:25 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+      "summary": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows.",
+      "published": "Sat, 26 Dec 2026 08:27:40 GMT"
     },
     {
       "source": "BBC Sport",
@@ -28,34 +58,40 @@
       "published": "Thu, 24 Dec 2026 12:59:24 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-      "published": "Thu, 24 Dec 2026 13:56:24 GMT"
+      "source": "SkySports | News",
+      "title": "Seahawks pounce on Rams' costly gamble to strengthen playoff position",
+      "summary": "The Seattle Seahawks defeated the Los Angeles Rams 20-13 in a game which swung on a stuffed Matthew Stafford sneak on fourth down early in the fourth quarter.",
+      "published": "Sat, 26 Dec 2026 07:31:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "published": "Thu, 24 Dec 2026 16:25:39 GMT"
+      "source": "SkySports | News",
+      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+      "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+      "published": "Sat, 26 Dec 2026 08:00:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Norwich appoint Tomasson head coach in Clement's absence",
-      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-      "published": "Thu, 24 Dec 2026 12:00:35 GMT"
+      "source": "SkySports | News",
+      "title": "Robinson strikes twice early as England start strong vs South Africa LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 07:15:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-      "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-      "published": "Thu, 24 Dec 2026 06:20:16 GMT"
+      "source": "SkySports | News",
+      "title": "Self: I like getting compared to Littler",
+      "summary": "Teenager Archie Self has admitted he likes getting compared to Luke Littler as he looks to continue his remarkable run at the World Darts Championship.",
+      "published": "Sat, 26 Dec 2026 07:00:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-      "published": "Thu, 24 Dec 2026 07:57:18 GMT"
+      "source": "SkySports | News",
+      "title": "Scorecard: South Africa vs England, second Test, Centurion",
+      "summary": "Latest score from the second Test match between South Africa and England at SuperSport Park in Centurion. Watch live on Sky Sports Cricket.",
+      "published": "Sat, 26 Dec 2026 07:50:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
+      "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown.",
+      "published": "Sat, 26 Dec 2026 07:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -70,88 +106,10 @@
       "published": "Fri, 25 Dec 2026 10:03:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "England's Tribe ruled out of Test series after emergency eye surgery",
-      "summary": "Asa Tribe has been ruled out of the rest of England's series against South Africa after emergency eye surgery.",
-      "published": "Fri, 25 Dec 2026 09:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Archer 'up for the challenge' of new bowling role",
-      "summary": "Fast bowler Jofra Archer says he is \"open for the challenge\" of his altered role in the England attack after losing new-ball responsibilities to Gus Atkinson.",
-      "published": "Fri, 25 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Highlights: Jake Paul suffers HUGE KO loss on return to the ring!",
-      "summary": "Jake Paul lost in spectacular fashion to Cedric Doumbe after being caught by a massive left hook in round 6. Watch Jake Paul v Cedric Doumbe exclusively on DAZN.",
-      "published": "Fri, 25 Dec 2026 09:28:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
-      "summary": "Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his advantage.",
-      "published": "Fri, 25 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Texans sink Eagles in final seconds on Christmas Eve",
-      "summary": "C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Texans batted down Tanner McKee's last-gasp pass in the end zone to beat the Philadelphia&#160;17-13 on a rainy Christmas Eve.",
-      "published": "Fri, 25 Dec 2026 06:40:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Paul knocked out by Doumbe before announcing KSI fight",
-      "summary": "Former kickboxing world champion Cedric Doumbe knocked out Jake Paul before the YouTuber turned boxer announced a fight with KSI which led to the pair pushing each other.",
-      "published": "Thu, 24 Dec 2026 06:01:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
-      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-      "published": "Fri, 25 Dec 2026 07:47:28 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
-      "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
-      "published": "Fri, 25 Dec 2026 17:48:22 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Pochettino demands 'warriors' in Man United January transfer push",
-      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
-      "published": "Fri, 25 Dec 2026 17:48:22 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
-      "published": "Fri, 25 Dec 2026 17:48:22 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
-      "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
-      "published": "Fri, 25 Dec 2026 17:48:22 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Maresca: City need to recover early-season form to challenge Arsenal",
-      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
-      "published": "Fri, 25 Dec 2026 17:48:22 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
-      "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
-      "published": "Fri, 25 Dec 2026 17:48:22 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
-      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
-      "published": "Fri, 25 Dec 2026 17:48:22 EST"
+      "source": "Football | The Guardian",
+      "title": "Boxing Day buildup to Premier League, Championship and more – matchday live",
+      "summary": "<p>⚽️ Aston Villa v Leeds kicks off top-flight programme<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-2",
+      "published": "Sat, 26 Dec 2026 08:19:49 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -194,12 +152,6 @@
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "<p>History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan</p><p>Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seve",
       "published": "Thu, 24 Dec 2026 20:00:32 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
-      "summary": "<p>Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners</p><p>When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed <a href=\"https://www.theguard",
-      "published": "Thu, 24 Dec 2026 16:00:27 GMT"
     }
   ],
   "verified_fixtures": [

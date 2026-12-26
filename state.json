@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-26T07:49:42.407963+00:00",
+    "last_refresh": "2026-12-26T08:38:24.416126+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 24,
+    "current_cycle": 25,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 236.96,
-    "available_cash": 226.96,
-    "active_stakes": 10.0,
+    "available_cash": 216.96,
+    "active_stakes": 20.0,
     "net_pnl": 136.96,
     "settled_roi_pct": 61.9,
     "goal_progress_pct": 47.4,
@@ -114,6 +114,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-48",
+      "code": "#S48-2612A",
+      "cycle": 25,
+      "eet_date": "2026-12-26",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.65,
+      "potential_return": 23.25,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-26T08:38:24.416126+00:00",
+      "rationale": "Core slip leveraging high-probability home dominance and DNB safety shields on away favorites to protect against variance. Genk face bottom-tier Lommel at home, while Santa Clara and Chelsea are protected by DNB to maintain bankroll longevity under Rule 04.",
+      "legs": [
+        {
+          "fixture_id": "espn:bel.1:401878905",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-27T15:00Z",
+          "match": "Racing Genk vs Lommel SK",
+          "market": "Racing Genk Win (1)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:por.1:401885351",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-27T15:30Z",
+          "match": "Santa Clara vs Estrela",
+          "market": "Santa Clara Draw No Bet (1 DNB)",
+          "odds": 1.9,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401878736",
+          "league": "Premier League",
+          "kickoff": "2026-12-27T14:00Z",
+          "match": "Coventry City vs Chelsea",
+          "market": "Chelsea Draw No Bet (2 DNB)",
+          "odds": 1.58,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-49",
+      "code": "#S49-2612B",
+      "cycle": 25,
+      "eet_date": "2026-12-26",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.15,
+      "potential_return": 40.75,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-26T08:38:24.416126+00:00",
+      "rationale": "Value slip capitalizing on transitional goal stats in Fulham vs Brighton paired with strict Rule-27 EFL Championship DNB shielding for Wolves and DNB protection for Man City at St James' Park.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401878734",
+          "league": "Premier League",
+          "kickoff": "2026-12-26T15:00Z",
+          "match": "Fulham vs Brighton & Hove Albion",
+          "market": "Over 2.5 Goals",
+          "odds": 1.85,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401878732",
+          "league": "Premier League",
+          "kickoff": "2026-12-26T20:00Z",
+          "match": "Newcastle United vs Manchester City",
+          "market": "Manchester City Draw No Bet (2 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:bel.1:401878901",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-27T12:30Z",
+          "match": "Anderlecht vs Sint-Truidense",
+          "market": "Anderlecht Win (1)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879678",
+          "league": "EFL Championship",
+          "kickoff": "2026-12-26T15:00Z",
+          "match": "Wolverhampton Wanderers vs Swansea City",
+          "market": "Wolverhampton Wanderers Draw No Bet (1 DNB)",
+          "odds": 1.6,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-46",
       "code": "#S46-2512A",
