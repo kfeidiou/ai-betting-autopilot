@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-26T21:28:31.185259+00:00",
+    "last_refresh": "2026-12-26T22:28:30.355138+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -197,9 +197,9 @@
           "match": "Newcastle United vs Manchester City",
           "market": "Manchester City Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "69'",
+          "live_status": "FT",
           "score": "1-2",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:bel.1:401878901",
