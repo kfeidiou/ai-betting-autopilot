@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:48:23.081175+00:00",
+  "updated_at": "2026-12-26T04:42:06.696268+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -104,6 +104,54 @@
       "title": "Paul knocked out by Doumbe before announcing KSI fight",
       "summary": "Former kickboxing world champion Cedric Doumbe knocked out Jake Paul before the YouTuber turned boxer announced a fight with KSI which led to the pair pushing each other.",
       "published": "Thu, 24 Dec 2026 06:01:00 GMT"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "published": "Fri, 25 Dec 2026 07:47:28 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+      "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
+      "published": "Fri, 25 Dec 2026 17:48:22 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "published": "Fri, 25 Dec 2026 17:48:22 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+      "published": "Fri, 25 Dec 2026 17:48:22 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+      "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+      "published": "Fri, 25 Dec 2026 17:48:22 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+      "published": "Fri, 25 Dec 2026 17:48:22 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+      "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
+      "published": "Fri, 25 Dec 2026 17:48:22 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
+      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
+      "published": "Fri, 25 Dec 2026 17:48:22 EST"
     },
     {
       "source": "Football | The Guardian",
