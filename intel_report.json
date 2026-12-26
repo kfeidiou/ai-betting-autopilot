@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:38:24.416624+00:00",
+  "updated_at": "2026-12-26T12:39:48.512951+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -20,6 +20,12 @@
       "title": "The reasons behind Liverpool's curious running stats",
       "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
       "published": "Sat, 26 Dec 2026 06:25:23 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+      "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
+      "published": "Sat, 26 Dec 2026 12:17:02 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,10 +58,40 @@
       "published": "Thu, 24 Dec 2026 23:02:45 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Barry to remain with England as Ipswich move off",
-      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-      "published": "Thu, 24 Dec 2026 12:59:24 GMT"
+      "source": "SkySports | News",
+      "title": "Sheff Utd vs Middlesbrough LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 11:10:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Doumbe: KSI face-off shows Paul really underestimated me",
+      "summary": "French kickboxing star Cedric Doumbe handed Jake Paul a heavy knockout loss when they boxed in Dubai on Christmas Eve.",
+      "published": "Sat, 26 Dec 2026 09:50:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Highlights: Four wickets! England make excellent start to second Test!",
+      "summary": "Highlights from the morning session of the opening day of the second Test in Centurion.",
+      "published": "Sat, 26 Dec 2026 10:03:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Australia reach 81-3 as rain affects third Test against New Zealand",
+      "summary": "Kyle Jamieson led New Zealand's dominant pace attack as Australia edged cautiously to 81-3 on the first day of the Boxing Day Test at the Melbourne Cricket Ground on Saturday.",
+      "published": "Sat, 26 Dec 2026 08:27:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Aston Villa vs Leeds United LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "History! LeBron and Bronny James become first father-son duo to face each other in NBA",
+      "summary": "Highlights from the NBA game between the Philadelphia 76ers and Los Angeles Lakers, where LeBron James came up against his son Bronny James, creating NBA history.",
+      "published": "Sat, 26 Dec 2026 08:18:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -70,58 +106,28 @@
       "published": "Sat, 26 Dec 2026 08:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Robinson strikes twice early as England start strong vs South Africa LIVE!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 07:15:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Self: I like getting compared to Littler",
-      "summary": "Teenager Archie Self has admitted he likes getting compared to Luke Littler as he looks to continue his remarkable run at the World Darts Championship.",
-      "published": "Sat, 26 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Scorecard: South Africa vs England, second Test, Centurion",
-      "summary": "Latest score from the second Test match between South Africa and England at SuperSport Park in Centurion. Watch live on Sky Sports Cricket.",
-      "published": "Sat, 26 Dec 2026 07:50:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
-      "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown.",
-      "published": "Sat, 26 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-      "published": "Fri, 25 Dec 2026 16:35:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Aston Villa latest: Buendia pens new Villa deal",
-      "summary": "",
-      "published": "Fri, 25 Dec 2026 10:03:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Aston Villa v Leeds United: Premier League – live",
+      "summary": "<p>⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-g",
+      "published": "Sat, 26 Dec 2026 12:22:32 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Boxing Day buildup to Premier League, Championship and more – matchday live",
-      "summary": "<p>⚽️ Aston Villa v Leeds kicks off top-flight programme<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-2",
-      "published": "Sat, 26 Dec 2026 08:19:49 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary": "<p>Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy</p><p>There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: <em>“C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausan",
-      "published": "Fri, 25 Dec 2026 22:30:04 GMT"
+      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+      "summary": "<p>Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs</p><p>Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators.</p><p>The ban, which will take effect in A",
+      "published": "Sat, 26 Dec 2026 09:00:17 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
       "summary": "<ul><li><p>‘Arsenal, Liverpool won and they spent money’</p></li><li><p>Backs Dominic Solanke to find goalscoring form</p></li></ul><p>Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the",
       "published": "Fri, 25 Dec 2026 22:30:05 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "<p>Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy</p><p>There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: <em>“C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausan",
+      "published": "Fri, 25 Dec 2026 22:30:04 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,26 +152,9 @@
       "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
       "summary": "<ul><li><p>Ramsey has led Oxford to second in League One</p></li><li><p>Ashley Williams among others to have held talks</p></li></ul><p>Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the <a href=\"https://www.theguardian.com/football/2026/apr/10/goodbye-to-the-rare-talent-aaron-ramsey-",
       "published": "Fri, 25 Dec 2026 08:00:49 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "<p>History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan</p><p>Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seve",
-      "published": "Thu, 24 Dec 2026 20:00:32 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401878737",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-26T12:30Z",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401879197",
       "league": "Premier League",
@@ -227,28 +216,6 @@
       "kickoff_utc": "2026-12-26T20:00Z",
       "home": "Newcastle United",
       "away": "Manchester City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880075",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T12:30Z",
-      "home": "Bolton Wanderers",
-      "away": "Burnley",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879681",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T12:30Z",
-      "home": "Sheffield United",
-      "away": "Middlesbrough",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
@@ -370,17 +337,6 @@
       "kickoff_utc": "2026-12-26T16:15Z",
       "home": "US Avellino",
       "away": "Juve Stabia",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:bel.1:401878906",
-      "league": "Belgian Pro League",
-      "kickoff_utc": "2026-12-26T12:30Z",
-      "home": "Club Brugge",
-      "away": "Royal Charleroi SC",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
