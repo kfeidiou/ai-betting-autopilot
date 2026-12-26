@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-26T16:30:20.446652+00:00",
+    "last_refresh": "2026-12-26T17:28:07.722408+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -186,9 +186,9 @@
           "match": "Fulham vs Brighton & Hove Albion",
           "market": "Over 2.5 Goals",
           "odds": 1.85,
-          "live_status": "72'",
-          "score": "0-3",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "0-4",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401878732",
@@ -219,9 +219,9 @@
           "match": "Wolverhampton Wanderers vs Swansea City",
           "market": "Wolverhampton Wanderers Draw No Bet (1 DNB)",
           "odds": 1.6,
-          "live_status": "73'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-2",
+          "result": "PUSH"
         }
       ]
     },
