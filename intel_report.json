@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:33:07.870771+00:00",
+  "updated_at": "2026-12-26T00:48:23.081175+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -107,21 +107,27 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-      "summary": "<p>While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope</p><p>Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. <a href=\"https://www.theguardian.com/football/2026/dec/21/manchester-united-ch",
-      "published": "Fri, 25 Dec 2026 17:00:00 GMT"
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "<p>Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy</p><p>There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: <em>“C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausan",
+      "published": "Fri, 25 Dec 2026 22:30:04 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
-      "summary": "<p> The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists</p><p><strong>Story so far </strong>Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced",
-      "published": "Fri, 25 Dec 2026 08:00:48 GMT"
+      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "summary": "<ul><li><p>‘Arsenal, Liverpool won and they spent money’</p></li><li><p>Backs Dominic Solanke to find goalscoring form</p></li></ul><p>Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the",
+      "published": "Fri, 25 Dec 2026 22:30:05 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
       "summary": "<ul><li><p>Hungary captain filled in at right-back against Spurs</p></li><li><p>Head coach ‘loves’ 26-year-old for his versatility</p></li></ul><p>Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captai",
       "published": "Fri, 25 Dec 2026 12:00:52 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "summary": "<p> The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists</p><p><strong>Story so far </strong>Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced",
+      "published": "Fri, 25 Dec 2026 08:00:48 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -140,12 +146,6 @@
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "<p>History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan</p><p>Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seve",
       "published": "Thu, 24 Dec 2026 20:00:32 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "The 100 best male footballers in the world 2026",
-      "summary": "<p>Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.theguardian.com/football/n",
-      "published": "Thu, 24 Dec 2026 08:00:07 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -480,6 +480,204 @@
       "kickoff_utc": "2026-12-26T17:45Z",
       "home": "Kilmarnock",
       "away": "Rangers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401878736",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-27T14:00Z",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879195",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-27T16:30Z",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401878735",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-27T19:00Z",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899473",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T11:30Z",
+      "home": "Modena",
+      "away": "Palermo",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899479",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T14:00Z",
+      "home": "Arezzo",
+      "away": "Vicenza",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899477",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T14:00Z",
+      "home": "Catanzaro",
+      "away": "Empoli",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899475",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T14:00Z",
+      "home": "Cremonese",
+      "away": "Ascoli",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899474",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T14:00Z",
+      "home": "Mantova",
+      "away": "Padova",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899471",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T14:00Z",
+      "home": "Sudtirol",
+      "away": "Carrarese",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899470",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T14:00Z",
+      "home": "Virtus Entella",
+      "away": "Benevento",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899476",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T16:15Z",
+      "home": "Cesena",
+      "away": "Pisa",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.2:401899472",
+      "league": "Serie B",
+      "kickoff_utc": "2026-12-27T18:30Z",
+      "home": "Sampdoria",
+      "away": "Hellas Verona",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885351",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-27T15:30Z",
+      "home": "Santa Clara",
+      "away": "Estrela",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878901",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-27T12:30Z",
+      "home": "Anderlecht",
+      "away": "Sint-Truidense",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878905",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-27T15:00Z",
+      "home": "Racing Genk",
+      "away": "Lommel SK",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878904",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-27T17:30Z",
+      "home": "KAA Gent",
+      "away": "Antwerp",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:bel.1:401878900",
+      "league": "Belgian Pro League",
+      "kickoff_utc": "2026-12-27T18:15Z",
+      "home": "KV Mechelen",
+      "away": "Zulte-Waregem",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878299",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2026-12-27T12:00Z",
+      "home": "Heart of Midlothian",
+      "away": "Hibernian",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
