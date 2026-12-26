@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:39:48.512951+00:00",
+  "updated_at": "2026-12-26T16:30:15.278472+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,12 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+      "published": "Sat, 26 Dec 2026 15:56:53 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Why Donnarumma is struggling - and what Man City should do",
@@ -23,15 +29,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-      "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-      "published": "Sat, 26 Dec 2026 12:17:02 GMT"
+      "title": "Bristol City hold talks with Oxford boss Ramsey",
+      "summary": "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
+      "published": "Sat, 26 Dec 2026 13:00:15 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "published": "Fri, 25 Dec 2026 12:02:24 GMT"
+      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+      "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
+      "published": "Sat, 26 Dec 2026 12:17:02 GMT"
     },
     {
       "source": "BBC Sport",
@@ -41,9 +47,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "published": "Sat, 26 Dec 2026 06:27:25 GMT"
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "published": "Fri, 25 Dec 2026 12:02:24 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,88 +58,88 @@
       "published": "Sat, 26 Dec 2026 08:27:40 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "published": "Thu, 24 Dec 2026 23:02:45 GMT"
+      "source": "SkySports | News",
+      "title": "England shred SA top order before battling Bavuma fifty and Root injury scare",
+      "summary": "England shredded South Africa's top order before a Joe Root injury scare and a gritty Temba Bavuma half-century as the hosts were bowled out for 247 on day one of the second Test at Centurion.",
+      "published": "Sat, 26 Dec 2026 15:37:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Sheff Utd vs Middlesbrough LIVE!",
+      "title": "Alexei confirms form with Mydaddypaddy in Christmas Hurdle cracker",
+      "summary": "Alexei confirmed the form of his Fighting Fifth win over Mydaddypaddy in the Ladbrokes Christmas Hurdle at Kempton as he provided his jockey Brendan Powell with the first Grade One success of his career.",
+      "published": "Sat, 26 Dec 2026 15:53:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
       "summary": "",
-      "published": "Sat, 26 Dec 2026 11:10:00 GMT"
+      "published": "Wed, 23 Dec 2026 14:38:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Doumbe: KSI face-off shows Paul really underestimated me",
-      "summary": "French kickboxing star Cedric Doumbe handed Jake Paul a heavy knockout loss when they boxed in Dubai on Christmas Eve.",
-      "published": "Sat, 26 Dec 2026 09:50:00 GMT"
+      "title": "Lulamba strikes King George gold at Kempton",
+      "summary": "Lulamba turned the Ladbrokes King George VI Chase at Kempton Park into a Boxing Day procession with a spectacular victory.",
+      "published": "Sat, 26 Dec 2026 15:10:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Highlights: Four wickets! England make excellent start to second Test!",
-      "summary": "Highlights from the morning session of the opening day of the second Test in Centurion.",
-      "published": "Sat, 26 Dec 2026 10:03:00 GMT"
+      "title": "English spinner Chohan taken to hospital after on-field collision in Big Bash",
+      "summary": "English spin bowler Jafer Chohan was taken to hospital after colliding with a team-mate during Sydney Sixers' match against Brisbane Heat in the Big Bash League.",
+      "published": "Sat, 26 Dec 2026 13:50:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Australia reach 81-3 as rain affects third Test against New Zealand",
-      "summary": "Kyle Jamieson led New Zealand's dominant pace attack as Australia edged cautiously to 81-3 on the first day of the Boxing Day Test at the Melbourne Cricket Ground on Saturday.",
-      "published": "Sat, 26 Dec 2026 08:27:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Aston Villa vs Leeds United LIVE!",
+      "title": "Ipswich looking improved without O'Neil vs Brentford LIVE!",
       "summary": "",
-      "published": "Sat, 26 Dec 2026 11:00:00 GMT"
+      "published": "Sat, 26 Dec 2026 12:50:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "History! LeBron and Bronny James become first father-son duo to face each other in NBA",
-      "summary": "Highlights from the NBA game between the Philadelphia 76ers and Los Angeles Lakers, where LeBron James came up against his son Bronny James, creating NBA history.",
-      "published": "Sat, 26 Dec 2026 08:18:00 GMT"
+      "title": "Celtic pushing for opener after VAR rules out Yang strike vs Motherwell LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 13:45:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Seahawks pounce on Rams' costly gamble to strengthen playoff position",
-      "summary": "The Seattle Seahawks defeated the Los Angeles Rams 20-13 in a game which swung on a stuffed Matthew Stafford sneak on fourth down early in the fourth quarter.",
-      "published": "Sat, 26 Dec 2026 07:31:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
-      "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
-      "published": "Sat, 26 Dec 2026 08:00:00 GMT"
+      "title": "Van Dijk, Gakpo and Barcola missing for depleted Liverpool at Hull LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 15:55:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Aston Villa v Leeds United: Premier League – live",
-      "summary": "<p>⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-g",
-      "published": "Sat, 26 Dec 2026 12:22:32 GMT"
+      "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+      "summary": "<p>⚽️ Updates from Premier League, EFL and beyond<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-",
+      "published": "Sat, 26 Dec 2026 16:25:12 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "summary": "<p>Managers and sporting directors spend days fine-tuning plans to facilitate the kind of admirable rebuild Aston Villa have undergone this season. It does not just happen by accident, and it is why the future king is not alone among Villa supporters <a href=\"https://www.theguardian.com/football/2026/dec/15/prince-will",
+      "published": "Sat, 26 Dec 2026 14:49:08 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Hull City v Liverpool: Premier League – live",
+      "summary": "<p>⚽️ Updates from the 5.30pm (GMT) Boxing Day match<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-ra",
+      "published": "Sat, 26 Dec 2026 16:22:58 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Championship roundup: Brereton Díaz’s Sheffield United winner jolts Middlesbrough",
+      "summary": "<ul><li><p>Blades’ improvement continues as leaders are beaten</p></li><li><p>Bolton win derby to keep Burnley in trouble</p></li></ul><p><strong>Middlesbrough</strong>’s four-match unbeaten run come to an end in a 1-0 defeat at <strong>Sheffield United</strong>. After a poor first-half display from Boro, they improved",
+      "published": "Sat, 26 Dec 2026 15:12:56 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+      "summary": "<ul><li><p>Bottom club must build momentum, says head coach</p></li><li><p>‘We are suffering, it’s difficult to keep believing’</p></li></ul><p>Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table.</p><p><a href=\"https:",
+      "published": "Sat, 26 Dec 2026 15:14:46 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
       "summary": "<p>Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs</p><p>Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators.</p><p>The ban, which will take effect in A",
       "published": "Sat, 26 Dec 2026 09:00:17 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
-      "summary": "<ul><li><p>‘Arsenal, Liverpool won and they spent money’</p></li><li><p>Backs Dominic Solanke to find goalscoring form</p></li></ul><p>Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the",
-      "published": "Fri, 25 Dec 2026 22:30:05 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary": "<p>Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy</p><p>There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: <em>“C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausan",
-      "published": "Fri, 25 Dec 2026 22:30:04 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
-      "summary": "<ul><li><p>Hungary captain filled in at right-back against Spurs</p></li><li><p>Head coach ‘loves’ 26-year-old for his versatility</p></li></ul><p>Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captai",
-      "published": "Fri, 25 Dec 2026 12:00:52 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,59 +152,9 @@
       "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
       "summary": "<p>Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off</p><p>On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, p",
       "published": "Fri, 25 Dec 2026 11:00:51 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "summary": "<ul><li><p>Ramsey has led Oxford to second in League One</p></li><li><p>Ashley Williams among others to have held talks</p></li></ul><p>Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the <a href=\"https://www.theguardian.com/football/2026/apr/10/goodbye-to-the-rare-talent-aaron-ramsey-",
-      "published": "Fri, 25 Dec 2026 08:00:49 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401879197",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Everton",
-      "away": "Sunderland",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401878734",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Fulham",
-      "away": "Brighton & Hove Albion",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401879196",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401878731",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Tottenham Hotspur",
-      "away": "AFC Bournemouth",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401878733",
       "league": "Premier League",
@@ -216,138 +172,6 @@
       "kickoff_utc": "2026-12-26T20:00Z",
       "home": "Newcastle United",
       "away": "Manchester City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880076",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Blackburn Rovers",
-      "away": "Birmingham City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880074",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Cardiff City",
-      "away": "Millwall",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880073",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Charlton Athletic",
-      "away": "Southampton",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880072",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Lincoln City",
-      "away": "West Bromwich Albion",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880071",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Portsmouth",
-      "away": "Watford",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880070",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Preston North End",
-      "away": "Derby County",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401880069",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Queens Park Rangers",
-      "away": "Bristol City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879680",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Stoke City",
-      "away": "Wrexham",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879679",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "West Ham United",
-      "away": "Norwich City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879678",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Wolverhampton Wanderers",
-      "away": "Swansea City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899478",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-26T16:15Z",
-      "home": "US Avellino",
-      "away": "Juve Stabia",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:bel.1:401878903",
-      "league": "Belgian Pro League",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "KV Kortrijk",
-      "away": "Cercle Brugge KSV",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
@@ -381,50 +205,6 @@
       "kickoff_utc": "2026-12-26T19:45Z",
       "home": "Standard Liege",
       "away": "Union St.-Gilloise",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878302",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Celtic",
-      "away": "Motherwell",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878301",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Dundee",
-      "away": "St Mirren",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878300",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "Falkirk",
-      "away": "Dundee United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878297",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home": "St Johnstone",
-      "away": "Aberdeen",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
