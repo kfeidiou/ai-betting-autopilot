@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T17:28:25.467795+00:00",
+    "last_refresh": "2026-12-27T18:35:26.558509+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 216.96,
+    "total_equity": 211.96,
     "available_cash": 206.96,
-    "active_stakes": 10.0,
-    "net_pnl": 116.96,
-    "settled_roi_pct": 45.8,
-    "goal_progress_pct": 43.4,
+    "active_stakes": 5.0,
+    "net_pnl": 111.96,
+    "settled_roi_pct": 42.2,
+    "goal_progress_pct": 42.4,
     "settled_wins": 11,
-    "settled_losses": 29,
+    "settled_losses": 30,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -123,9 +123,9 @@
       "stake": 5.0,
       "total_odds": 4.82,
       "potential_return": 24.1,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-27T08:39:29.300008+00:00",
       "rationale": "SLIP-50 combines three high-probability Tier-1 European selections to reach target odds of 4.82 (within the mandatory 4.20–5.10 window). Leg 1 features Manchester United hosting Nottingham Forest with Over 2.5 Goals (1.68), taking advantage of Manchester United's attacking volume at Old Trafford while bypassing Emery-style low blocks (RULE-35). Leg 2 selects Braga Win (2) at 1.85 against Maritimo on natural grass in Primeira Liga (RULE-19 compliant). Leg 3 selects Over 2.5 Goals (1.55) in the Belgian Pro League clash between KV Mechelen and Zulte-Waregem, matching high offensive tempo metrics. All legs avoid second-tier volatility and congested home favorite traps.",
       "legs": [
@@ -136,9 +136,9 @@
           "match": "Manchester United vs Nottingham Forest",
           "market": "Over 2.5 Goals",
           "odds": 1.68,
-          "live_status": "HT",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-0",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:por.1:401885354",
@@ -158,11 +158,17 @@
           "match": "KV Mechelen vs Zulte-Waregem",
           "market": "Over 2.5 Goals",
           "odds": 1.55,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "19'",
+          "score": "0-0",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-27T18:35:33.540331+00:00",
+        "root_cause": "Manchester United established a 2-0 lead over Nottingham Forest's low block but consciously throttled match tempo and conserved energy to manage player workloads during the dense late-December Premier League festive schedule.",
+        "lesson_learned": "Avoid Over 2.5 Goals markets on Premier League home favorites during the festive fixture window, as fixture congestion incentivizes teams to protect comfortable leads rather than pursue high-margin goal tallying."
+      }
     },
     {
       "id": "SLIP-51",
@@ -197,8 +203,8 @@
           "match": "KAA Gent vs Antwerp",
           "market": "Over 2.5 Goals",
           "odds": 1.82,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -2766,9 +2772,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-48",
       "created_at": "2026-12-27T17:28:30.882578+00:00"
+    },
+    {
+      "id": "RULE-40",
+      "title": "Premier League Festive Congestion Goal Cap",
+      "desc": "Do not select Over 2.5 Goals in Premier League matches during the late-December festive fixture congestion window (Dec 26 – Jan 2) involving home favorites; extreme physical demands and tight fixture turnarounds cause teams to manage workloads and coast once leading, suppressing total match goals.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-50",
+      "created_at": "2026-12-27T18:35:33.540331+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-27T18:35:33.540331+00:00",
+      "trigger_slip": "SLIP-50",
+      "root_cause": "Manchester United established a 2-0 lead over Nottingham Forest's low block but consciously throttled match tempo and conserved energy to manage player workloads during the dense late-December Premier League festive schedule.",
+      "lesson_learned": "Avoid Over 2.5 Goals markets on Premier League home favorites during the festive fixture window, as fixture congestion incentivizes teams to protect comfortable leads rather than pursue high-margin goal tallying.",
+      "rule_added": "RULE-40"
+    },
     {
       "timestamp": "2026-12-27T17:28:30.882578+00:00",
       "trigger_slip": "SLIP-48",
