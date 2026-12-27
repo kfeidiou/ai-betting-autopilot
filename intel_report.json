@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:45:52.601521+00:00",
+  "updated_at": "2026-12-27T04:44:54.155642+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -106,6 +106,54 @@
       "published": "Sat, 26 Dec 2026 19:40:00 GMT"
     },
     {
+      "source": "www.espn.com - SOCCER",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+      "published": "Sat, 26 Dec 2026 16:40:35 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "published": "Sat, 26 Dec 2026 16:40:35 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Man City overcome Newcastle despite latest Donnarumma error",
+      "summary": "Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
+      "published": "Sat, 26 Dec 2026 17:56:30 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Pochettino: Any January Man United arrivals must be ready to make immediate impact",
+      "summary": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
+      "published": "Sat, 26 Dec 2026 17:56:30 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
+      "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+      "published": "Sat, 26 Dec 2026 17:56:30 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Arsenal's Arteta wary of 'very dangerous' Crystal Palace clash",
+      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
+      "published": "Sat, 26 Dec 2026 17:56:30 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Alejandro Garnacho 'wants to leave' Aston Villa - Unai Emery",
+      "summary": "Aston Villa boss Unai Emery has said it is \"clear\" that Alejandro Garnacho \"wants to leave\" the club in the January transfer window.",
+      "published": "Sat, 26 Dec 2026 17:56:30 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
+      "summary": "Argentine football team River Plate has topped the global football attendance rankings for a fourth consecutive year with an average of 85,018 spectators per home match.",
+      "published": "Sat, 26 Dec 2026 17:56:30 EST"
+    },
+    {
       "source": "Football | The Guardian",
       "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
       "summary": "<p>For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has becom",
@@ -116,6 +164,12 @@
       "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
       "summary": "<p>Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since Ap",
       "published": "Sat, 26 Dec 2026 19:41:09 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+      "summary": "<ul><li><p>Arsenal not kept clean sheet since November</p></li><li><p>League leaders visit Crystal Palace on Sunday</p></li></ul><p>Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their <a href=\"https://www.theguardian.com/football/2026/dec",
+      "published": "Sat, 26 Dec 2026 22:30:33 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -134,12 +188,6 @@
       "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
       "summary": "<p>With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of Fulham’s manager, Álvaro Arbeloa.<",
       "published": "Sat, 26 Dec 2026 17:13:45 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
-      "summary": "<ul><li><p>Arsenal not kept clean sheet since November</p></li><li><p>League leaders visit Crystal Palace on Sunday</p></li></ul><p>Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their <a href=\"https://www.theguardian.com/football/2026/dec",
-      "published": "Sat, 26 Dec 2026 22:30:33 GMT"
     },
     {
       "source": "Football | The Guardian",
