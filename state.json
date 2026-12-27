@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T14:29:25.911573+00:00",
+    "last_refresh": "2026-12-27T15:28:41.389632+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -247,8 +247,8 @@
           "match": "Racing Genk vs Lommel SK",
           "market": "Racing Genk Win (1)",
           "odds": 1.55,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "25'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -269,8 +269,8 @@
           "match": "Coventry City vs Chelsea",
           "market": "Chelsea Draw No Bet (2 DNB)",
           "odds": 1.58,
-          "live_status": "29'",
-          "score": "0-1",
+          "live_status": "71'",
+          "score": "0-3",
           "result": "PENDING"
         }
       ]
