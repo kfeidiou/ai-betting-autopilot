@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T18:35:26.558509+00:00",
+    "last_refresh": "2026-12-27T19:33:03.567221+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -192,8 +192,8 @@
           "match": "Crystal Palace vs Arsenal",
           "market": "Arsenal Win (2)",
           "odds": 1.75,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "33'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -203,9 +203,9 @@
           "match": "KAA Gent vs Antwerp",
           "market": "Over 2.5 Goals",
           "odds": 1.82,
-          "live_status": "HT",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "3-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:sco.1:401878299",
