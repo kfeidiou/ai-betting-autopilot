@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T20:29:24.098431+00:00",
+    "last_refresh": "2026-12-27T21:28:31.154592+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 211.96,
+    "total_equity": 206.96,
     "available_cash": 206.96,
-    "active_stakes": 5.0,
-    "net_pnl": 111.96,
-    "settled_roi_pct": 42.2,
-    "goal_progress_pct": 42.4,
+    "active_stakes": 0,
+    "net_pnl": 106.96,
+    "settled_roi_pct": 38.8,
+    "goal_progress_pct": 41.4,
     "settled_wins": 11,
-    "settled_losses": 30,
+    "settled_losses": 31,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -179,9 +179,9 @@
       "stake": 5.0,
       "total_odds": 8.33,
       "potential_return": 41.65,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-27T08:39:29.300008+00:00",
       "rationale": "SLIP-51 builds an 8.32 4-fold accumulator using 4 completely distinct top-tier European fixtures (strictly zero overlap with SLIP-50). Leg 1 backs title-contending Arsenal Win (2) at 1.75 away to Crystal Palace. Leg 2 targets Over 2.5 Goals (1.82) in KAA Gent vs Antwerp, leveraging dual high-scoring trends in the Belgian Pro League. Leg 3 utilizes Heart of Midlothian Draw No Bet (1 DNB) at 1.52 in the Edinburgh derby, providing DNB draw protection (RULE-04). Leg 4 applies Gil Vicente Draw No Bet (1 DNB) at 1.72 against Arouca in Primeira Liga, strictly guarding against holiday draw traps (RULE-36). Combined odds hit 8.32, comfortably within the 7.50–9.20 target range.",
       "legs": [
@@ -192,9 +192,9 @@
           "match": "Crystal Palace vs Arsenal",
           "market": "Arsenal Win (2)",
           "odds": 1.75,
-          "live_status": "72'",
-          "score": "0-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-1",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:bel.1:401878904",
@@ -229,7 +229,13 @@
           "score": "NS",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-27T21:28:35.520903+00:00",
+        "root_cause": "Leg 1 failed when Arsenal drew 1-1 away to Crystal Palace during the intense late-December festive holiday window. Premier League away favorites face severe tactical resistance and physical fatigue during 48-72 hour turnarounds, turning expected away victories into late-game draws.",
+        "lesson_learned": "Avoid taking straight 1X2 away win picks on Premier League favorites during the festive fixture congestion period without Draw No Bet (DNB) protection."
+      }
     },
     {
       "id": "SLIP-48",
@@ -2780,9 +2786,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-50",
       "created_at": "2026-12-27T18:35:33.540331+00:00"
+    },
+    {
+      "id": "RULE-41",
+      "title": "Premier League Festive Away Favorite DNB Shield",
+      "desc": "Do not select straight 1X2 away win (2) picks priced between 1.60 and 1.85 in Premier League matches during the late-December festive fixture congestion window (Dec 26 – Jan 2); mandate Draw No Bet (DNB) or Double Chance protection to hedge against fatigue-induced draw traps in hostile away fixtures.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-51",
+      "created_at": "2026-12-27T21:28:35.520903+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-27T21:28:35.520903+00:00",
+      "trigger_slip": "SLIP-51",
+      "root_cause": "Leg 1 failed when Arsenal drew 1-1 away to Crystal Palace during the intense late-December festive holiday window. Premier League away favorites face severe tactical resistance and physical fatigue during 48-72 hour turnarounds, turning expected away victories into late-game draws.",
+      "lesson_learned": "Avoid taking straight 1X2 away win picks on Premier League favorites during the festive fixture congestion period without Draw No Bet (DNB) protection.",
+      "rule_added": "RULE-41"
+    },
     {
       "timestamp": "2026-12-27T18:35:33.540331+00:00",
       "trigger_slip": "SLIP-50",
