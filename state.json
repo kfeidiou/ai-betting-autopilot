@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T08:39:29.300008+00:00",
+    "last_refresh": "2026-12-27T09:33:23.445876+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -136,7 +136,7 @@
           "match": "Manchester United vs Nottingham Forest",
           "market": "Over 2.5 Goals",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -147,7 +147,7 @@
           "match": "Maritimo vs Braga",
           "market": "Braga Win (2)",
           "odds": 1.85,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -158,7 +158,7 @@
           "match": "KV Mechelen vs Zulte-Waregem",
           "market": "Over 2.5 Goals",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -186,7 +186,7 @@
           "match": "Crystal Palace vs Arsenal",
           "market": "Arsenal Win (2)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -197,7 +197,7 @@
           "match": "KAA Gent vs Antwerp",
           "market": "Over 2.5 Goals",
           "odds": 1.82,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -208,7 +208,7 @@
           "match": "Heart of Midlothian vs Hibernian",
           "market": "Heart of Midlothian Draw No Bet (1 DNB)",
           "odds": 1.52,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -219,7 +219,7 @@
           "match": "Gil Vicente vs Arouca",
           "market": "Gil Vicente Draw No Bet (1 DNB)",
           "odds": 1.72,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
