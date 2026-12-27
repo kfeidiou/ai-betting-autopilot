@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T13:42:36.328021+00:00",
+    "last_refresh": "2026-12-27T14:29:25.911573+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 226.96,
+    "total_equity": 221.96,
     "available_cash": 206.96,
-    "active_stakes": 20.0,
-    "net_pnl": 126.96,
-    "settled_roi_pct": 53.4,
-    "goal_progress_pct": 45.4,
+    "active_stakes": 15.0,
+    "net_pnl": 121.96,
+    "settled_roi_pct": 49.5,
+    "goal_progress_pct": 44.4,
     "settled_wins": 11,
-    "settled_losses": 27,
+    "settled_losses": 28,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -208,9 +208,9 @@
           "match": "Heart of Midlothian vs Hibernian",
           "market": "Heart of Midlothian Draw No Bet (1 DNB)",
           "odds": 1.52,
-          "live_status": "81'",
+          "live_status": "FT",
           "score": "1-0",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:por.1:401885355",
@@ -269,8 +269,8 @@
           "match": "Coventry City vs Chelsea",
           "market": "Chelsea Draw No Bet (2 DNB)",
           "odds": 1.58,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "29'",
+          "score": "0-1",
           "result": "PENDING"
         }
       ]
@@ -284,9 +284,9 @@
       "stake": 5.0,
       "total_odds": 8.15,
       "potential_return": 40.75,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-26T08:38:24.416126+00:00",
       "rationale": "Value slip capitalizing on transitional goal stats in Fulham vs Brighton paired with strict Rule-27 EFL Championship DNB shielding for Wolves and DNB protection for Man City at St James' Park.",
       "legs": [
@@ -319,9 +319,9 @@
           "match": "Anderlecht vs Sint-Truidense",
           "market": "Anderlecht Win (1)",
           "odds": 1.7,
-          "live_status": "52'",
-          "score": "2-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-2",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:eng.2:401879678",
@@ -334,7 +334,13 @@
           "score": "2-2",
           "result": "PUSH"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-27T14:29:28.626897+00:00",
+        "root_cause": "Anderlecht conceded late defensive transitions to draw 2-2 against Sint-Truidense on December 27th, succumbing to holiday fixture congestion and fatigue in the final round before the Belgian winter break. Taking a straight 1X2 home win (1) at 1.70 exposed the slip to draw variance that Draw No Bet would have shielded, as seen in the Wolves leg.",
+        "lesson_learned": "Straight home win selections on Belgian Pro League favorites priced in the 1.60-1.80 range during the late-December festive round carry severe draw risks due to squad fatigue and desperate defensive low-blocks from mid-table visitors."
+      }
     },
     {
       "id": "SLIP-46",
@@ -2738,9 +2744,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-47",
       "created_at": "2026-12-26T14:28:55.408421+00:00"
+    },
+    {
+      "id": "RULE-38",
+      "title": "Belgian Pro League Festive Home Favorite DNB Shield",
+      "desc": "Do not select straight 1X2 home win (1) picks priced between 1.60 and 1.80 in Belgian Pro League fixtures during the late-December holiday window prior to the winter break; mandate Draw No Bet (DNB) or Double Chance protection to hedge against fatigue-induced draw traps.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-49",
+      "created_at": "2026-12-27T14:29:28.626897+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-27T14:29:28.626897+00:00",
+      "trigger_slip": "SLIP-49",
+      "root_cause": "Anderlecht conceded late defensive transitions to draw 2-2 against Sint-Truidense on December 27th, succumbing to holiday fixture congestion and fatigue in the final round before the Belgian winter break. Taking a straight 1X2 home win (1) at 1.70 exposed the slip to draw variance that Draw No Bet would have shielded, as seen in the Wolves leg.",
+      "lesson_learned": "Straight home win selections on Belgian Pro League favorites priced in the 1.60-1.80 range during the late-December festive round carry severe draw risks due to squad fatigue and desperate defensive low-blocks from mid-table visitors.",
+      "rule_added": "RULE-38"
+    },
     {
       "timestamp": "2026-12-26T14:28:55.408421+00:00",
       "trigger_slip": "SLIP-47",
