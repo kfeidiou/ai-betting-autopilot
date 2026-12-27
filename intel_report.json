@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:39:29.300821+00:00",
+  "updated_at": "2026-12-27T12:42:48.808473+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,57 +11,81 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-      "published": "Sat, 26 Dec 2026 22:37:47 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Contentious Hull equaliser earns draw with Liverpool",
-      "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-      "published": "Sat, 26 Dec 2026 22:37:30 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-      "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-      "published": "Sat, 26 Dec 2026 22:37:14 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Gruev howler condemns Leeds to defeat at Villa",
-      "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
-      "published": "Sat, 26 Dec 2026 22:37:06 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-      "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
-      "published": "Sat, 26 Dec 2026 22:37:25 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Sunderland win at Everton as pressure mounts on Moyes",
-      "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
-      "published": "Sat, 26 Dec 2026 22:37:09 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
-      "summary": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
-      "published": "Sat, 26 Dec 2026 22:37:20 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
       "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
       "published": "Sat, 26 Dec 2026 23:41:23 GMT"
     },
     {
+      "source": "BBC Sport",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "published": "Sat, 26 Dec 2026 21:16:32 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
+      "published": "Sat, 26 Dec 2026 21:33:58 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published": "Sun, 27 Dec 2026 06:21:42 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Five WSL players we should all know about for 2027",
+      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+      "published": "Sun, 27 Dec 2026 08:35:14 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+      "published": "Sat, 26 Dec 2026 19:22:15 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Rotherham apologise after music played as fan treated",
+      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+      "published": "Sat, 26 Dec 2026 19:27:08 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "published": "Sat, 26 Dec 2026 19:34:43 GMT"
+    },
+    {
       "source": "SkySports | News",
-      "title": "England stumble to 37-3 in reply to South Africa's 247 all out LIVE!",
+      "title": "World Darts Championship LIVE! Wattimena, Doets, Rydz, Cross in action",
+      "summary": "",
+      "published": "Sun, 27 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Highlights: England struggle as South Africa pace attack dismantles top order",
+      "summary": "Highlights from the morning session of the second day of the second Test in Centurion.",
+      "published": "Sun, 27 Dec 2026 10:11:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Atkinson fifty as England counter, eight down trailing SA by under 20 LIVE!",
       "summary": "",
       "published": "Sun, 27 Dec 2026 07:35:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Coventry vs Chelsea: Will Joao Pedro start? LIVE!",
+      "summary": "",
+      "published": "Sun, 27 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'England have a problem!' - South Africa rip through top order early on day two!",
+      "summary": "The perfect start for South Africa as Kagiso Rabada and Dane Paterson combine to dismiss England top three.",
+      "published": "Sun, 27 Dec 2026 08:15:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -71,45 +95,21 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Hull latest: Jakirovic skips press conference due to illness",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 21:08:00 GMT"
+      "title": "England bowling coach Simons on Fleming, tactical plans and pace attack",
+      "summary": "Sky Sports' Mark Wood caught up with England bowling coach Eric Simons to discuss life with Stephen Fleming, tactical plans and the side's pace unit.",
+      "published": "Sun, 27 Dec 2026 07:59:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-      "published": "Sun, 27 Dec 2026 07:05:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "summary": "Highlights from the Premier League match between Newcastle and Manchester City.",
-      "published": "Sat, 26 Dec 2026 22:15:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
-      "summary": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-      "published": "Sun, 26 Jul 2026 19:24:00 BST"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
-      "summary": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-      "published": "Sun, 26 Jul 2026 21:47:00 BST"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 21:04:00 GMT"
+      "title": "Raducanu tries her hand at bowling at the Big Bash!",
+      "summary": "Emma Raducanu took part in the celebrity first ball at the Big Bash match between Sydney Thunder and Melbourne Renegades.",
+      "published": "Sun, 27 Dec 2026 10:47:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
-      "summary": "<p>⚽ Latest news and interviews ahead of the action<br />⚽ <a href=\"mailto:matchday.live@guardian.co.uk\">Get in touch</a> | <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-gold",
-      "published": "Sun, 27 Dec 2026 08:19:53 GMT"
+      "title": "Coventry City v Chelsea: Premier League – live",
+      "summary": "<p>⚽️ Premier League updates from 2pm GMT kick-off<br />⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a><strong> | </strong><a href=\"mailto:Micha",
+      "published": "Sun, 27 Dec 2026 12:00:52 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -183,17 +183,6 @@
       "kickoff_utc": "2026-12-27T19:00Z",
       "home": "Crystal Palace",
       "away": "Arsenal",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899473",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-27T11:30Z",
-      "home": "Modena",
-      "away": "Palermo",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
@@ -299,17 +288,6 @@
       "away_score": 0
     },
     {
-      "fixture_id": "espn:bel.1:401878901",
-      "league": "Belgian Pro League",
-      "kickoff_utc": "2026-12-27T12:30Z",
-      "home": "Anderlecht",
-      "away": "Sint-Truidense",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:bel.1:401878905",
       "league": "Belgian Pro League",
       "kickoff_utc": "2026-12-27T15:00Z",
@@ -337,17 +315,6 @@
       "kickoff_utc": "2026-12-27T18:15Z",
       "home": "KV Mechelen",
       "away": "Zulte-Waregem",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878299",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2026-12-27T12:00Z",
-      "home": "Heart of Midlothian",
-      "away": "Hibernian",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,

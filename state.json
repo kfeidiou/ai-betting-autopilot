@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T11:35:01.677986+00:00",
+    "last_refresh": "2026-12-27T12:42:54.502078+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -208,8 +208,8 @@
           "match": "Heart of Midlothian vs Hibernian",
           "market": "Heart of Midlothian Draw No Bet (1 DNB)",
           "odds": 1.52,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "43'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -319,8 +319,8 @@
           "match": "Anderlecht vs Sint-Truidense",
           "market": "Anderlecht Win (1)",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "11'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
