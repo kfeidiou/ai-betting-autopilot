@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:42:48.808473+00:00",
+  "updated_at": "2026-12-27T16:30:34.329833+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -53,63 +53,75 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "published": "Sat, 26 Dec 2026 19:34:43 GMT"
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+      "published": "Sat, 26 Dec 2026 22:37:47 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Wattimena, Doets, Rydz, Cross in action",
+      "title": "Marine Nationale back in business at Leopardstown",
+      "summary": "Marine Nationale made a brilliant return to action in the Paddy&#8217;s Rewards Club Chase at Leopardstown.",
+      "published": "Sun, 27 Dec 2026 15:49:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "England revived by Atkinson fifty on gripping second day at Centurion",
+      "summary": "Gus Atkinson's counter-attacking half-century from the No 8 spot helped England carve out a narrow first-innings lead before South Africa closed on 83-2  with an advantage of 63 runs on an absorbing second day of the second Test at Centurion.",
+      "published": "Sun, 27 Dec 2026 15:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Usyk: 'I'm a Ukrainian guy. I must help my country, every time'",
+      "summary": "The gods of sport can find themselves made ordinary. Oleksandr Usyk has been peerless across two weight classes since winning Olympic gold at London 2012.",
+      "published": "Sun, 27 Dec 2026 12:10:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship LIVE! Cross puts on masterclass as Dekker dumps out Doets",
       "summary": "",
       "published": "Sun, 27 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Highlights: England struggle as South Africa pace attack dismantles top order",
-      "summary": "Highlights from the morning session of the second day of the second Test in Centurion.",
-      "published": "Sun, 27 Dec 2026 10:11:00 GMT"
+      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+      "summary": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+      "published": "Sun, 27 Dec 2026 16:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Atkinson fifty as England counter, eight down trailing SA by under 20 LIVE!",
+      "title": "South Africa two down, lead England by 63 at close of day two LIVE!",
       "summary": "",
       "published": "Sun, 27 Dec 2026 07:35:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Coventry vs Chelsea: Will Joao Pedro start? LIVE!",
+      "title": "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!",
+      "summary": "",
+      "published": "Sun, 27 Dec 2026 14:55:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Reaction as Joao Pedro scores hat-trick in Chelsea win LIVE!",
       "summary": "",
       "published": "Sun, 27 Dec 2026 12:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "'England have a problem!' - South Africa rip through top order early on day two!",
-      "summary": "The perfect start for South Africa as Kagiso Rabada and Dane Paterson combine to dismiss England top three.",
-      "published": "Sun, 27 Dec 2026 08:15:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "History-chasing Greaves reveals she 'didn't want to play again' before Worlds",
-      "summary": "Beau Greaves has revealed she \"didn't want to play again\" in the lead up to the World Darts Championship.",
-      "published": "Sun, 27 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "England bowling coach Simons on Fleming, tactical plans and pace attack",
-      "summary": "Sky Sports' Mark Wood caught up with England bowling coach Eric Simons to discuss life with Stephen Fleming, tactical plans and the side's pace unit.",
-      "published": "Sun, 27 Dec 2026 07:59:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Raducanu tries her hand at bowling at the Big Bash!",
-      "summary": "Emma Raducanu took part in the celebrity first ball at the Big Bash match between Sydney Thunder and Melbourne Renegades.",
-      "published": "Sun, 27 Dec 2026 10:47:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Manchester United v Nottingham Forest: Premier League – live",
+      "summary": "<p>⚽️ Premier League updates from 4.30pm GMT kick-off<br />⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a><strong> | </strong><a href=\"mailto:ti",
+      "published": "Sun, 27 Dec 2026 16:11:15 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Coventry City v Chelsea: Premier League – live",
+      "title": "Coventry 1-3 Chelsea: João Pedro hits hat-trick on return but goes down with injury again – live",
       "summary": "<p>⚽️ Premier League updates from 2pm GMT kick-off<br />⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a><strong> | </strong><a href=\"mailto:Micha",
-      "published": "Sun, 27 Dec 2026 12:00:52 GMT"
+      "published": "Sun, 27 Dec 2026 16:11:28 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+      "summary": "<ul><li><p>Win keeps Hearts in third as Hibs stay joint-bottom</p></li><li><p>Saturday: Rangers win takes advantage of Celtic slip</p></li></ul><p>Jordi Altena scored a magnificent free-kick as <strong>Hearts</strong> closed the gap on second-placed Celtic to six points with a 1-0 Edinburgh derby victory at home to cit",
+      "published": "Sun, 27 Dec 2026 14:47:35 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -140,32 +152,9 @@
       "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
       "summary": "<p>It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Tottenham is to play attractive football, supporters traumatised by some",
       "published": "Sat, 26 Dec 2026 17:11:09 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
-      "summary": "<p>With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of Fulham’s manager, Álvaro Arbeloa.<",
-      "published": "Sat, 26 Dec 2026 17:13:45 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
-      "summary": "<ul><li><p>Leaders secure 10th successive win in all competitions</p></li><li><p>Celtic’s late equaliser denies Motherwell historic victory</p></li></ul><p><strong>Rangers</strong> stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win over <strong>Kilmarnock</strong> at Rugb",
-      "published": "Sat, 26 Dec 2026 17:19:19 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401878736",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-27T14:00Z",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401879195",
       "league": "Premier League",
@@ -189,110 +178,11 @@
       "away_score": 0
     },
     {
-      "fixture_id": "espn:ita.2:401899479",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-27T14:00Z",
-      "home": "Arezzo",
-      "away": "Vicenza",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899477",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-27T14:00Z",
-      "home": "Catanzaro",
-      "away": "Empoli",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899475",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-27T14:00Z",
-      "home": "Cremonese",
-      "away": "Ascoli",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899474",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-27T14:00Z",
-      "home": "Mantova",
-      "away": "Padova",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899471",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-27T14:00Z",
-      "home": "Sudtirol",
-      "away": "Carrarese",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899470",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-27T14:00Z",
-      "home": "Virtus Entella",
-      "away": "Benevento",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.2:401899476",
-      "league": "Serie B",
-      "kickoff_utc": "2026-12-27T16:15Z",
-      "home": "Cesena",
-      "away": "Pisa",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:ita.2:401899472",
       "league": "Serie B",
       "kickoff_utc": "2026-12-27T18:30Z",
       "home": "Sampdoria",
       "away": "Hellas Verona",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:por.1:401885351",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-27T15:30Z",
-      "home": "Santa Clara",
-      "away": "Estrela",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:bel.1:401878905",
-      "league": "Belgian Pro League",
-      "kickoff_utc": "2026-12-27T15:00Z",
-      "home": "Racing Genk",
-      "away": "Lommel SK",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,

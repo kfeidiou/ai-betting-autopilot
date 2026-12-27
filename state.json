@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T15:28:41.389632+00:00",
+    "last_refresh": "2026-12-27T16:30:37.056314+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -247,7 +247,7 @@
           "match": "Racing Genk vs Lommel SK",
           "market": "Racing Genk Win (1)",
           "odds": 1.55,
-          "live_status": "25'",
+          "live_status": "68'",
           "score": "0-0",
           "result": "PENDING"
         },
@@ -258,8 +258,8 @@
           "match": "Santa Clara vs Estrela",
           "market": "Santa Clara Draw No Bet (1 DNB)",
           "odds": 1.9,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -269,9 +269,9 @@
           "match": "Coventry City vs Chelsea",
           "market": "Chelsea Draw No Bet (2 DNB)",
           "odds": 1.58,
-          "live_status": "71'",
-          "score": "0-3",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-3",
+          "result": "WON"
         }
       ]
     },
