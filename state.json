@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T07:49:43.425348+00:00",
+    "last_refresh": "2026-12-27T08:39:29.300008+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 25,
+    "current_cycle": 26,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 226.96,
-    "available_cash": 216.96,
-    "active_stakes": 10.0,
+    "available_cash": 206.96,
+    "active_stakes": 20.0,
     "net_pnl": 126.96,
     "settled_roi_pct": 53.4,
     "goal_progress_pct": 45.4,
@@ -114,6 +114,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-50",
+      "code": "#S50-2712A",
+      "cycle": 26,
+      "eet_date": "2026-12-27",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.82,
+      "potential_return": 24.1,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-27T08:39:29.300008+00:00",
+      "rationale": "SLIP-50 combines three high-probability Tier-1 European selections to reach target odds of 4.82 (within the mandatory 4.20–5.10 window). Leg 1 features Manchester United hosting Nottingham Forest with Over 2.5 Goals (1.68), taking advantage of Manchester United's attacking volume at Old Trafford while bypassing Emery-style low blocks (RULE-35). Leg 2 selects Braga Win (2) at 1.85 against Maritimo on natural grass in Primeira Liga (RULE-19 compliant). Leg 3 selects Over 2.5 Goals (1.55) in the Belgian Pro League clash between KV Mechelen and Zulte-Waregem, matching high offensive tempo metrics. All legs avoid second-tier volatility and congested home favorite traps.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401879195",
+          "league": "Premier League",
+          "kickoff": "2026-12-27T16:30Z",
+          "match": "Manchester United vs Nottingham Forest",
+          "market": "Over 2.5 Goals",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:por.1:401885354",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-28T18:00Z",
+          "match": "Maritimo vs Braga",
+          "market": "Braga Win (2)",
+          "odds": 1.85,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:bel.1:401878900",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-27T18:15Z",
+          "match": "KV Mechelen vs Zulte-Waregem",
+          "market": "Over 2.5 Goals",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-51",
+      "code": "#S51-2712B",
+      "cycle": 26,
+      "eet_date": "2026-12-27",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.33,
+      "potential_return": 41.65,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-27T08:39:29.300008+00:00",
+      "rationale": "SLIP-51 builds an 8.32 4-fold accumulator using 4 completely distinct top-tier European fixtures (strictly zero overlap with SLIP-50). Leg 1 backs title-contending Arsenal Win (2) at 1.75 away to Crystal Palace. Leg 2 targets Over 2.5 Goals (1.82) in KAA Gent vs Antwerp, leveraging dual high-scoring trends in the Belgian Pro League. Leg 3 utilizes Heart of Midlothian Draw No Bet (1 DNB) at 1.52 in the Edinburgh derby, providing DNB draw protection (RULE-04). Leg 4 applies Gil Vicente Draw No Bet (1 DNB) at 1.72 against Arouca in Primeira Liga, strictly guarding against holiday draw traps (RULE-36). Combined odds hit 8.32, comfortably within the 7.50–9.20 target range.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401878735",
+          "league": "Premier League",
+          "kickoff": "2026-12-27T19:00Z",
+          "match": "Crystal Palace vs Arsenal",
+          "market": "Arsenal Win (2)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:bel.1:401878904",
+          "league": "Belgian Pro League",
+          "kickoff": "2026-12-27T17:30Z",
+          "match": "KAA Gent vs Antwerp",
+          "market": "Over 2.5 Goals",
+          "odds": 1.82,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:sco.1:401878299",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-27T12:00Z",
+          "match": "Heart of Midlothian vs Hibernian",
+          "market": "Heart of Midlothian Draw No Bet (1 DNB)",
+          "odds": 1.52,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:por.1:401885355",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-28T18:45Z",
+          "match": "Gil Vicente vs Arouca",
+          "market": "Gil Vicente Draw No Bet (1 DNB)",
+          "odds": 1.72,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-48",
       "code": "#S48-2612A",

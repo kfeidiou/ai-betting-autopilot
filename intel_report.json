@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:44:54.155642+00:00",
+  "updated_at": "2026-12-27T08:39:29.300821+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -59,6 +59,18 @@
     },
     {
       "source": "SkySports | News",
+      "title": "England stumble to 37-3 in reply to South Africa's 247 all out LIVE!",
+      "summary": "",
+      "published": "Sun, 27 Dec 2026 07:35:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "History-chasing Greaves reveals she 'didn't want to play again' before Worlds",
+      "summary": "Beau Greaves has revealed she \"didn't want to play again\" in the lead up to the World Darts Championship.",
+      "published": "Sun, 27 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Hull latest: Jakirovic skips press conference due to illness",
       "summary": "",
       "published": "Sat, 26 Dec 2026 21:08:00 GMT"
@@ -67,7 +79,7 @@
       "source": "SkySports | News",
       "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
       "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-      "published": "Sat, 26 Dec 2026 22:24:00 GMT"
+      "published": "Sun, 27 Dec 2026 07:05:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -94,64 +106,10 @@
       "published": "Sat, 26 Dec 2026 21:04:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Sunderland latest: Le Bris talks up set-play effectiveness",
-      "summary": "",
-      "published": "Fri, 25 Dec 2026 09:28:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Bristol move top of Prem with win over Newcastle",
-      "summary": "Bristol moved top of the Gallagher Prem after defeating bottom club Newcastle 36-14 at Ashton Gate.",
-      "published": "Sat, 26 Dec 2026 19:40:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
-      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
-      "published": "Sat, 26 Dec 2026 16:40:35 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
-      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-      "published": "Sat, 26 Dec 2026 16:40:35 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Man City overcome Newcastle despite latest Donnarumma error",
-      "summary": "Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
-      "published": "Sat, 26 Dec 2026 17:56:30 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Pochettino: Any January Man United arrivals must be ready to make immediate impact",
-      "summary": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
-      "published": "Sat, 26 Dec 2026 17:56:30 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
-      "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
-      "published": "Sat, 26 Dec 2026 17:56:30 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Arsenal's Arteta wary of 'very dangerous' Crystal Palace clash",
-      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
-      "published": "Sat, 26 Dec 2026 17:56:30 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Alejandro Garnacho 'wants to leave' Aston Villa - Unai Emery",
-      "summary": "Aston Villa boss Unai Emery has said it is \"clear\" that Alejandro Garnacho \"wants to leave\" the club in the January transfer window.",
-      "published": "Sat, 26 Dec 2026 17:56:30 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
-      "summary": "Argentine football team River Plate has topped the global football attendance rankings for a fourth consecutive year with an average of 85,018 spectators per home match.",
-      "published": "Sat, 26 Dec 2026 17:56:30 EST"
+      "source": "Football | The Guardian",
+      "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+      "summary": "<p>⚽ Latest news and interviews ahead of the action<br />⚽ <a href=\"mailto:matchday.live@guardian.co.uk\">Get in touch</a> | <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-gold",
+      "published": "Sun, 27 Dec 2026 08:19:53 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -191,15 +149,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-      "summary": "<ul><li><p>Bottom club must build momentum, says head coach</p></li><li><p>‘We are suffering, it’s difficult to keep believing’</p></li></ul><p>Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table.</p><p><a href=\"https:",
-      "published": "Sat, 26 Dec 2026 15:14:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "summary": "<p>Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s ",
-      "published": "Sat, 26 Dec 2026 14:49:08 GMT"
+      "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
+      "summary": "<ul><li><p>Leaders secure 10th successive win in all competitions</p></li><li><p>Celtic’s late equaliser denies Motherwell historic victory</p></li></ul><p><strong>Rangers</strong> stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win over <strong>Kilmarnock</strong> at Rugb",
+      "published": "Sat, 26 Dec 2026 17:19:19 GMT"
     }
   ],
   "verified_fixtures": [
