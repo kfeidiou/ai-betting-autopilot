@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-27T19:33:03.567221+00:00",
+    "last_refresh": "2026-12-27T20:29:24.098431+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -192,8 +192,8 @@
           "match": "Crystal Palace vs Arsenal",
           "market": "Arsenal Win (2)",
           "odds": 1.75,
-          "live_status": "33'",
-          "score": "0-0",
+          "live_status": "72'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
