@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-28T20:35:51.693981+00:00",
+    "last_refresh": "2026-12-28T21:34:19.584172+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -147,8 +147,8 @@
           "match": "FC Porto vs C.D. Nacional",
           "market": "FC Porto Win (1)",
           "odds": 1.42,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "45'+1'",
+          "score": "2-1",
           "result": "PENDING"
         },
         {
@@ -197,9 +197,9 @@
           "match": "Gil Vicente vs Arouca",
           "market": "Gil Vicente Draw No Bet (1 DNB)",
           "odds": 1.5,
-          "live_status": "90'",
+          "live_status": "FT",
           "score": "1-1",
-          "result": "PENDING"
+          "result": "PUSH"
         },
         {
           "fixture_id": "espn:por.1:401885357",
