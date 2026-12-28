@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-28T21:34:19.584172+00:00",
+    "last_refresh": "2026-12-28T22:35:52.614067+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -147,8 +147,8 @@
           "match": "FC Porto vs C.D. Nacional",
           "market": "FC Porto Win (1)",
           "odds": 1.42,
-          "live_status": "45'+1'",
-          "score": "2-1",
+          "live_status": "90'+1'",
+          "score": "3-1",
           "result": "PENDING"
         },
         {
