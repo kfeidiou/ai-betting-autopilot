@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-28T17:42:59.714392+00:00",
+    "last_refresh": "2026-12-28T18:43:19.399294+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -186,8 +186,8 @@
           "match": "Maritimo vs Braga",
           "market": "Braga Win (2)",
           "odds": 1.75,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "44'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
