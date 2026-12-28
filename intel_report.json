@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:29:17.020597+00:00",
+  "updated_at": "2026-12-28T00:50:15.976215+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,51 +11,87 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-      "published": "Sun, 27 Dec 2026 18:07:23 GMT"
+      "title": "Disasi header earns Palace deserved draw against Arsenal",
+      "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+      "published": "Sun, 27 Dec 2026 21:32:28 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-      "published": "Sun, 27 Dec 2026 20:11:58 GMT"
+      "title": "Rashford scores stunner as Man Utd beat Forest",
+      "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+      "published": "Sun, 27 Dec 2026 21:32:23 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-      "published": "Sun, 27 Dec 2026 18:24:04 GMT"
+      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+      "published": "Sun, 27 Dec 2026 21:32:14 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-      "published": "Sun, 27 Dec 2026 16:20:12 GMT"
+      "title": "Should Arsenal's goal have been ruled out for handball?",
+      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+      "published": "Sun, 27 Dec 2026 23:01:18 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-      "published": "Sat, 26 Dec 2026 23:41:23 GMT"
+      "title": "How Rashford gave Man Utd something different in number nine role",
+      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+      "published": "Sun, 27 Dec 2026 23:21:05 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-      "published": "Sat, 26 Dec 2026 21:16:32 GMT"
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+      "published": "Sun, 27 Dec 2026 23:21:56 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
-      "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
-      "published": "Sat, 26 Dec 2026 21:33:58 GMT"
+      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+      "published": "Sun, 27 Dec 2026 21:11:37 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Five WSL players we should all know about for 2027",
-      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-      "published": "Sun, 27 Dec 2026 08:35:14 GMT"
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "published": "Sun, 27 Dec 2026 23:01:46 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Littler continues title charge after Greaves makes Ally Pally history",
+      "summary": "Beau Greaves made more history at the World Darts Championship, as Luke Littler continued his title charge and Martin Schindler produced nine-dart magic at Alexandra Palace.",
+      "published": "Sun, 27 Dec 2026 23:05:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "History for Greaves! Beau savours 'mind-blowing' win to extend Ally Pally run",
+      "summary": "Beau Greaves admits it's \"mind-blowing\" to have created history at the World Darts Championship by beating Jack Drayton 4-2 and becoming the first woman ever to reach the fourth round.",
+      "published": "Sun, 27 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Six Kings Slam: Zverev sets up Djokovic semi-final, Musetti to face Alcaraz",
+      "summary": "Alexander Zverev set up a&#160;2026 Six Kings Slam semi-final vs Novak Djokovic following a 7-6 (7-5) 6-3 win over Casper Ruud, while late call-up Lorenzo Musetti defeated Daniil Medvedev 7-5 6-3 to progress to a tie with Carlos Alcaraz.&#160;",
+      "published": "Sun, 27 Dec 2026 15:29:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'It would have been adios!' - Littler feared deciding set threat against Williams",
+      "summary": "",
+      "published": "Sun, 27 Dec 2026 19:47:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Highlights: Greaves makes history with sensational win over Drayton",
+      "summary": "Beau Greaves became the first woman to reach the fourth round of the World Darts Championship with a brilliant 4-2 win against Jack Drayton.",
+      "published": "Sun, 27 Dec 2026 23:01:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Munster secure first home win vs Leinster since 2018 in fiery derby",
+      "summary": "Munster secured their first home victory over Leinster since 2018 as they produced a performance full of brawn and grit to win a fiery grudge match 24-7 at Thomond Park.",
+      "published": "Sun, 27 Dec 2026 15:26:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,57 +101,21 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Love Me Tender impresses Mullins with Future Champions success",
-      "summary": "Love Me Tender maintained his unbeaten record over obstacles with a comprehensive victory in the Paddy Power Future Champions Novice Hurdle at Leopardstown.",
-      "published": "Sun, 27 Dec 2026 15:59:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Schindler hits spectacular nine-darter with Greaves, Littler to come",
-      "summary": "",
-      "published": "Sun, 27 Dec 2026 19:47:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
-      "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
-      "published": "Sun, 27 Dec 2026 18:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Joao Pedro among world's best, says Alonso... but is striker injured again?",
-      "summary": "Chelsea manager Xabi Alonso labelled&#160;Joao Pedro&#160;one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
-      "published": "Sun, 27 Dec 2026 17:13:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "England revived by Atkinson fifty on gripping second day at Centurion",
-      "summary": "Gus Atkinson's counter-attacking half-century from the No 8 spot helped England carve out a narrow first-innings lead before South Africa closed on 83-2  with an advantage of 63 runs on an absorbing second day of the second Test at Centurion.",
-      "published": "Sun, 27 Dec 2026 15:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Dowman denied as Palace frustrate Arsenal LIVE! & highlights",
-      "summary": "",
-      "published": "Sun, 27 Dec 2026 17:15:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Wood: England have the edge over SA  - but it'll be a grandstand finish",
-      "summary": "Mark Wood says England have the edge over South Africa despite the hosts taking a 63-run lead at stumps on day two but believes it will be a \"grandstand finish\" at Centurion.",
-      "published": "Sun, 27 Dec 2026 19:22:00 GMT"
+      "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
+      "summary": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
+      "published": "Sun, 27 Dec 2026 22:00:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Crystal Palace v Arsenal: Premier League – live",
-      "summary": "<p>⚽️ Premier League updates from 7pm GMT kick-off<br />⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a><strong> | </strong><a href=\"mailto:scott",
-      "published": "Sun, 27 Dec 2026 20:14:40 GMT"
+      "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+      "summary": "<ul><li><p>‘We didn’t defend well enough and they scored’</p></li><li><p>Frank hits out over Havertz’s controversial opener</p></li></ul><p>Mikel Arteta said that Arsenal only had themselves to blame after <a href=\"https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report\">fail",
+      "published": "Sun, 27 Dec 2026 22:43:46 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
-      "summary": "<p>Marcus Rashford’s first goal for Manchester United for more than two years came on 51 minutes, sealed a third league victory of the season, and lifted Mauricio Pochettino’s team off the bottom.</p><p>The last time the forward from Wythenshawe scored was in a <a href=\"https://www.theguardian.com/football/2024/dec/01/",
-      "published": "Sun, 27 Dec 2026 18:40:31 GMT"
+      "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+      "summary": "<ul><li><p>‘He is a special player and I am happy to have him here’</p></li><li><p>Rashford scored in United’s win over Nottingham Forest</p></li></ul><p>Mauricio Pochettino has labelled Marcus Rashford a “special player” and expressed his hope that he will remain at Manchester United following Bayern Munich’s reported",
+      "published": "Sun, 27 Dec 2026 20:35:27 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,6 +131,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+      "summary": "<ul><li><p>Coach was contracted until after now-postponed Asian Cup</p></li><li><p>Socceroos next play in March; World Cup qualifying starts in September</p></li></ul><p>Socceroos coach Tony Popovic has quit to take up a job in club football, leaving Football Australia scrambling to find his replacement.</p><p>Popovic ",
+      "published": "Sun, 27 Dec 2026 23:24:49 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
       "summary": "<p>For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has becom",
       "published": "Sat, 26 Dec 2026 22:11:36 GMT"
@@ -140,12 +146,6 @@
       "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
       "summary": "<p>Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since Ap",
       "published": "Sat, 26 Dec 2026 19:41:09 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
-      "summary": "<ul><li><p>Arsenal not kept clean sheet since November</p></li><li><p>League leaders visit Crystal Palace on Sunday</p></li></ul><p>Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their <a href=\"https://www.theguardian.com/football/2026/dec",
-      "published": "Sat, 26 Dec 2026 22:30:33 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -183,6 +183,193 @@
       "kickoff_utc": "2026-12-28T20:45Z",
       "home": "FC Porto",
       "away": "C.D. Nacional",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879190",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-29T19:30Z",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879186",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-29T19:30Z",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879192",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-29T20:15Z",
+      "home": "Everton",
+      "away": "Manchester City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879666",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T18:00Z",
+      "home": "Wrexham",
+      "away": "Blackburn Rovers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879676",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "Bristol City",
+      "away": "Stoke City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879675",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "Burnley",
+      "away": "Lincoln City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879674",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "Derby County",
+      "away": "Sheffield United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879673",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "Middlesbrough",
+      "away": "Bolton Wanderers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879672",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "Millwall",
+      "away": "Portsmouth",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879671",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "Norwich City",
+      "away": "Charlton Athletic",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879669",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "Swansea City",
+      "away": "Queens Park Rangers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879668",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "Watford",
+      "away": "Wolverhampton Wanderers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879667",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T19:45Z",
+      "home": "West Bromwich Albion",
+      "away": "Preston North End",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879677",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T20:00Z",
+      "home": "Birmingham City",
+      "away": "Cardiff City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879670",
+      "league": "EFL Championship",
+      "kickoff_utc": "2026-12-29T20:15Z",
+      "home": "Southampton",
+      "away": "West Ham United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885357",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-29T18:45Z",
+      "home": "Casa Pia",
+      "away": "FC Famalicao",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:por.1:401885350",
+      "league": "Primeira Liga",
+      "kickoff_utc": "2026-12-29T20:45Z",
+      "home": "Benfica",
+      "away": "Sporting CP",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
