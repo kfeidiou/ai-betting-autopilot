@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-28T19:44:16.690720+00:00",
+    "last_refresh": "2026-12-28T20:35:51.693981+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -186,9 +186,9 @@
           "match": "Maritimo vs Braga",
           "market": "Braga Win (2)",
           "odds": 1.75,
-          "live_status": "87'",
+          "live_status": "FT",
           "score": "0-2",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:por.1:401885355",
@@ -197,7 +197,7 @@
           "match": "Gil Vicente vs Arouca",
           "market": "Gil Vicente Draw No Bet (1 DNB)",
           "odds": 1.5,
-          "live_status": "HT",
+          "live_status": "90'",
           "score": "1-1",
           "result": "PENDING"
         },

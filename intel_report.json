@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:46:09.529814+00:00",
+  "updated_at": "2026-12-28T20:35:45.317854+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-      "published": "Mon, 28 Dec 2026 12:02:20 GMT"
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "published": "Mon, 28 Dec 2026 19:25:37 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "summary": "Loans have become big business for clubs in the Premier League.",
-      "published": "Mon, 28 Dec 2026 08:46:22 GMT"
+      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+      "published": "Mon, 28 Dec 2026 12:02:20 GMT"
     },
     {
       "source": "BBC Sport",
@@ -29,39 +29,51 @@
     },
     {
       "source": "BBC Sport",
-      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-      "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
-      "published": "Mon, 28 Dec 2026 10:48:42 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
       "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
       "published": "Mon, 28 Dec 2026 16:21:26 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-      "published": "Sun, 27 Dec 2026 23:21:56 GMT"
+      "title": "Monday Night Club",
+      "summary": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+      "published": "Mon, 28 Dec 2026 21:00:00 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Bristol City given permission to hold talks with Ramsey",
-      "summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-      "published": "Mon, 28 Dec 2026 13:18:45 GMT"
+      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+      "published": "Mon, 28 Dec 2026 17:40:29 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Hibs hit with double stand closure over pyrotechnics displays",
-      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-      "published": "Mon, 28 Dec 2026 15:30:19 GMT"
+      "title": "Man Utd transfer stance could open door to Amad exit",
+      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+      "published": "Mon, 28 Dec 2026 17:25:57 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+      "published": "Mon, 28 Dec 2026 20:08:37 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Anderson delivers Ally Pally statement | 'Hood struggled and I took advantage!'",
-      "summary": "",
+      "title": "Should players be sent off for feigning injury?",
+      "summary": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
+      "published": "Mon, 28 Dec 2026 17:48:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
+      "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Tuesday evening with the pair just ONE win away from a blockbuster quarter-final showdown.",
       "published": "Mon, 28 Dec 2026 16:25:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship: Humphries in action with Van Veen to come LIVE!",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 18:35:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -94,21 +106,15 @@
       "published": "Mon, 28 Dec 2026 15:40:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "How German TV reacted to Schindler's stunning nine-darter!",
-      "summary": "Listen to how German TV channel Sport1 reacted to Martin Schindler's incredible nine-darter in his World Darts Championship third-round match against Krzysztof Ratajski. Pictures courtesy of Sport1.",
-      "published": "Mon, 28 Dec 2026 12:46:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
-      "summary": "",
-      "published": "Mon, 28 Dec 2026 15:30:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+      "summary": "<p>I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yet</p><p>I know, logically, that the 2026 World Cup happened. Memories remain – of watching England v Mexico in a crowded bar in ",
+      "published": "Mon, 28 Dec 2026 18:00:26 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-      "summary": "<p>Compelling storylines seem in short supply at the moment as the top-flight lives in the shadow of the Manchester City case</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aEN",
+      "summary": "<p>Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aEN",
       "published": "Mon, 28 Dec 2026 15:32:15 GMT"
     },
     {
@@ -120,20 +126,14 @@
     {
       "source": "Football | The Guardian",
       "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary": "<ul><li><p>Former West Brom manager wanted as O’Neil’s successor</p></li><li><p>Negotiations with Anthony Barry collapsed last week</p></li></ul><p>Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival.</p><p>The former Valencia and West Bro",
-      "published": "Mon, 28 Dec 2026 12:53:56 GMT"
+      "summary": "<ul><li><p>Former West Brom manager wanted as O’Neil’s successor</p></li><li><p>He hopes to bring Martin Drury from Huddersfield as No 2</p></li></ul><p>Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival.</p><p>The former Valencia and Wes",
+      "published": "Mon, 28 Dec 2026 17:54:04 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Rashford raising United from the depths would be a fine redemption arc",
       "summary": "<p>Forward is back in favour under Mauricio Pochettino and he could be key to escaping a relegation battle</p><p>The run was that of a striker and the finish matched as Marcus Rashford latched on to a Amad Diallo pass before beating Everton’s Jordan Pickford. It was a move of quality and an indication of a striker in f",
       "published": "Mon, 28 Dec 2026 12:00:20 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
-      "summary": "<p>Barry Smith captained Dundee with distinction for over a decade and channelled those skills into management at the club. This is his guide to leadership</p><p>By <a href=\"https://nutmegmagazine.co.uk/\">Nutmeg magazine</a></p><p></p><p>Barry Smith (c). Those brackets appeared beside Smith’s name on every Dundee FC te",
-      "published": "Mon, 28 Dec 2026 14:00:24 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -149,34 +149,12 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
-      "summary": "<p>The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a home-grown replacement</p><p>Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So when the Socceroos dis",
-      "published": "Mon, 28 Dec 2026 14:00:21 GMT"
+      "title": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
+      "summary": "<p>Barry Smith captained Dundee with distinction for over a decade and channelled those skills into management at the club. This is his guide to leadership</p><p>By <a href=\"https://nutmegmagazine.co.uk/\">Nutmeg magazine</a></p><p></p><p>Barry Smith (c). Those brackets appeared beside Smith’s name on every Dundee FC te",
+      "published": "Mon, 28 Dec 2026 14:00:24 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:por.1:401885354",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-28T18:00Z",
-      "home": "Maritimo",
-      "away": "Braga",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:por.1:401885355",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-28T18:45Z",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:por.1:401885352",
       "league": "Primeira Liga",
