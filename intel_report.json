@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:57:06.381693+00:00",
+  "updated_at": "2026-12-28T12:51:54.421249+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -30,7 +30,7 @@
     {
       "source": "BBC Sport",
       "title": "Should Arsenal's goal have been ruled out for handball?",
-      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace.",
       "published": "Sun, 27 Dec 2026 23:01:18 GMT"
     },
     {
@@ -41,9 +41,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-      "published": "Sun, 27 Dec 2026 23:21:56 GMT"
+      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+      "published": "Mon, 28 Dec 2026 12:02:20 GMT"
     },
     {
       "source": "BBC Sport",
@@ -53,15 +53,27 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-      "published": "Sun, 27 Dec 2026 21:11:37 GMT"
+      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+      "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
+      "published": "Mon, 28 Dec 2026 10:48:42 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "South Africa's lead over England building in absorbing second Test LIVE!",
+      "title": "World Darts Championship LIVE! Soutar faces Springer before teen star Self plays",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "South Africa lead moves past 250 as England struggle in second Test LIVE!",
       "summary": "",
       "published": "Mon, 28 Dec 2026 07:40:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Highlights: Littler wins battle of the showboaters!",
+      "summary": "Luke Littler showed his class as defending champion as he held off a strong challenge from the flamboyant Scott Williams.",
+      "published": "Sun, 27 Dec 2026 23:18:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -94,70 +106,28 @@
       "published": "Sun, 27 Dec 2026 22:00:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "What can we expect from Adare Manor and the Ryder Cup in 2027?",
-      "summary": "The Ryder Cup heads to Adare Manor in the Republic of Ireland next year as Europe and Luke Donald aim for three-consecutive victories. Sky Sports' Jamie Weir has been to the venue to look ahead to one of the great sporting occasions.",
-      "published": "Mon, 28 Dec 2026 07:52:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Six Kings Slam: Zverev sets up Djokovic semi-final, Musetti to face Alcaraz",
-      "summary": "Alexander Zverev set up a&#160;2026 Six Kings Slam semi-final vs Novak Djokovic following a 7-6 (7-5) 6-3 win over Casper Ruud, while late call-up Lorenzo Musetti defeated Daniil Medvedev 7-5 6-3 to progress to a tie with Carlos Alcaraz.&#160;",
-      "published": "Sun, 27 Dec 2026 15:29:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
-      "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
-      "published": "Sun, 27 Dec 2026 18:17:44 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Once the best in the world, Arsenal's stingy defense is starting to falter",
-      "summary": "There are signs that the champions can be got at.",
-      "published": "Sun, 27 Dec 2026 19:30:09 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Rashford's first Man United goal in over two years helps team out of drop zone",
-      "summary": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
-      "published": "Sun, 27 Dec 2026 20:01:15 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
-      "published": "Sun, 27 Dec 2026 20:01:15 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
-      "summary": "Mauricio Pochettino said he wants Marcus Rashford to stay at Manchester United in January despite interest from Bayern Munich, adding a departure for the club is \"not on the table.\"",
-      "published": "Sun, 27 Dec 2026 20:01:16 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Arteta tells Arsenal to 'look in the mirror' after draw with Palace",
-      "summary": "Mikel Arteta said Arsenal \"need to look in the mirror\" after they failed to restore their six-point lead at the Premier League summit following a 1-1 draw with Crystal Palace at Selhurst Park on Sunday.",
-      "published": "Sun, 27 Dec 2026 20:01:15 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' after boos at Coventry",
-      "summary": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" to Chelsea supporters after the defender came on to loud boos from the away end in the Blues' 3-1 win over Coventry City on Sunday.",
-      "published": "Sun, 27 Dec 2026 20:01:15 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Popovic steps down as Socceroos boss: 'Greatest honor of my coaching career'",
-      "summary": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
-      "published": "Sun, 27 Dec 2026 20:01:15 EST"
+      "source": "Football | The Guardian",
+      "title": "Rashford raising United from the depths would be a fine redemption arc",
+      "summary": "<p>Forward is back in favour under Mauricio Pochettino and he could be key to escaping a relegation battle</p><p>The run was that of a striker and the finish matched as Marcus Rashford latched on to a Amad Diallo pass before beating Everton’s Jordan Pickford. It was a move of quality and an indication of a striker in f",
+      "published": "Mon, 28 Dec 2026 12:00:20 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
       "summary": "<p>Volleys that would make Paul Scholes weep, acrobatic bicycle kicks and the worst (or greatest?) own goals – here are the best from 2026</p><p>From World Cup wondergoals and Old Firm overhead kicks to Sunday league screamers, enjoy our selection of the year’s most extraordinary goals.</p> <a href=\"https://www.theguar",
       "published": "Mon, 28 Dec 2026 08:00:14 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+      "summary": "<p>Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Première Ligue and Serie A Femminile as well as a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues\">Continue reading...</a>",
+      "published": "Mon, 28 Dec 2026 10:00:16 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
+      "summary": "<p>All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\">Continue reading...</a>",
+      "published": "Mon, 28 Dec 2026 10:00:19 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -173,33 +143,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-      "summary": "<p>For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso.</p><p>The ",
-      "published": "Sun, 27 Dec 2026 16:07:39 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
-      "summary": "<ul><li><p>Win keeps Hearts in third as Hibs stay joint-bottom</p></li><li><p>Saturday: Rangers win takes advantage of Celtic slip</p></li></ul><p>Jordi Altena scored a magnificent free-kick as <strong>Hearts</strong> closed the gap on second-placed Celtic to six points with a 1-0 Edinburgh derby victory at home to cit",
-      "published": "Sun, 27 Dec 2026 14:47:35 GMT"
+      "title": "The Hotspot | Community cathedrals: The transformative potential hiding in our towns and cities",
+      "summary": "<p>In today’s newsletter: how our sporting stadiums have the capacity to generate clean energy, provide jobs and boost public health</p><p>“We are a nation of venues,” according to Paul van Zyl, the social impact entrepreneur who recently brought together leaders across sport, business and local communities at Villa Pa",
+      "published": "Mon, 28 Dec 2026 10:29:28 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
       "summary": "<ul><li><p>Coach was contracted until after now-postponed Asian Cup</p></li><li><p>Socceroos next play in March; World Cup qualifying starts in September</p></li></ul><p>Socceroos coach Tony Popovic has quit to take up a job in club football, leaving Football Australia scrambling to find his replacement.</p><p>Popovic ",
       "published": "Sun, 27 Dec 2026 23:24:49 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-      "summary": "<p>For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has becom",
-      "published": "Sat, 26 Dec 2026 22:11:36 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
-      "summary": "<p>Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since Ap",
-      "published": "Sat, 26 Dec 2026 19:41:09 GMT"
     }
   ],
   "verified_fixtures": [
