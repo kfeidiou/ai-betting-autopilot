@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:50:15.976215+00:00",
+  "updated_at": "2026-12-28T08:57:06.381693+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -47,15 +47,33 @@
     },
     {
       "source": "BBC Sport",
+      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "summary": "Loans have become big business for clubs in the Premier League.",
+      "published": "Mon, 28 Dec 2026 08:46:22 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
       "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
       "published": "Sun, 27 Dec 2026 21:11:37 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-      "published": "Sun, 27 Dec 2026 23:01:46 GMT"
+      "source": "SkySports | News",
+      "title": "South Africa's lead over England building in absorbing second Test LIVE!",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 07:40:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "McLaren 'all in' on keeping Mercedes as engine supplier in 2030",
+      "summary": "McLaren chief Zak Brown says his team will be \"all in\" with their attempts to remain a Mercedes engine customer in the event the Silver Arrows are forced to reduce the number of teams they supply in 2030.",
+      "published": "Mon, 28 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Scorecard: South Africa vs England, second Test, Centurion",
+      "summary": "Latest score from the second Test match between South Africa and England at SuperSport Park in Centurion. Watch live on Sky Sports Cricket.",
+      "published": "Sat, 26 Dec 2026 07:50:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,9 +83,21 @@
     },
     {
       "source": "SkySports | News",
+      "title": "'One for the ages' - Littler hoping to meet Greaves in quarter-finals",
+      "summary": "Luke Littler says he is hoping to face Beau Greaves in the quarter-finals of the World Darts Championship as it would be a match \"for the ages\".",
+      "published": "Mon, 28 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "History for Greaves! Beau savours 'mind-blowing' win to extend Ally Pally run",
       "summary": "Beau Greaves admits it's \"mind-blowing\" to have created history at the World Darts Championship by beating Jack Drayton 4-2 and becoming the first woman ever to reach the fourth round.",
       "published": "Sun, 27 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "What can we expect from Adare Manor and the Ryder Cup in 2027?",
+      "summary": "The Ryder Cup heads to Adare Manor in the Republic of Ireland next year as Europe and Luke Donald aim for three-consecutive victories. Sky Sports' Jamie Weir has been to the venue to look ahead to one of the great sporting occasions.",
+      "published": "Mon, 28 Dec 2026 07:52:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -76,34 +106,58 @@
       "published": "Sun, 27 Dec 2026 15:29:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "'It would have been adios!' - Littler feared deciding set threat against Williams",
-      "summary": "",
-      "published": "Sun, 27 Dec 2026 19:47:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+      "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
+      "published": "Sun, 27 Dec 2026 18:17:44 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Highlights: Greaves makes history with sensational win over Drayton",
-      "summary": "Beau Greaves became the first woman to reach the fourth round of the World Darts Championship with a brilliant 4-2 win against Jack Drayton.",
-      "published": "Sun, 27 Dec 2026 23:01:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Once the best in the world, Arsenal's stingy defense is starting to falter",
+      "summary": "There are signs that the champions can be got at.",
+      "published": "Sun, 27 Dec 2026 19:30:09 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Munster secure first home win vs Leinster since 2018 in fiery derby",
-      "summary": "Munster secured their first home victory over Leinster since 2018 as they produced a performance full of brawn and grit to win a fiery grudge match 24-7 at Thomond Park.",
-      "published": "Sun, 27 Dec 2026 15:26:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Rashford's first Man United goal in over two years helps team out of drop zone",
+      "summary": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
+      "published": "Sun, 27 Dec 2026 20:01:15 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Marine Nationale back in business at Leopardstown",
-      "summary": "Marine Nationale made a brilliant return to action in the Paddy&#8217;s Rewards Club Chase at Leopardstown.",
-      "published": "Sun, 27 Dec 2026 15:49:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+      "published": "Sun, 27 Dec 2026 20:01:15 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
-      "summary": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
-      "published": "Sun, 27 Dec 2026 22:00:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
+      "summary": "Mauricio Pochettino said he wants Marcus Rashford to stay at Manchester United in January despite interest from Bayern Munich, adding a departure for the club is \"not on the table.\"",
+      "published": "Sun, 27 Dec 2026 20:01:16 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Arteta tells Arsenal to 'look in the mirror' after draw with Palace",
+      "summary": "Mikel Arteta said Arsenal \"need to look in the mirror\" after they failed to restore their six-point lead at the Premier League summit following a 1-1 draw with Crystal Palace at Selhurst Park on Sunday.",
+      "published": "Sun, 27 Dec 2026 20:01:15 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' after boos at Coventry",
+      "summary": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" to Chelsea supporters after the defender came on to loud boos from the away end in the Blues' 3-1 win over Coventry City on Sunday.",
+      "published": "Sun, 27 Dec 2026 20:01:15 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Popovic steps down as Socceroos boss: 'Greatest honor of my coaching career'",
+      "summary": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
+      "published": "Sun, 27 Dec 2026 20:01:15 EST"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+      "summary": "<p>Volleys that would make Paul Scholes weep, acrobatic bicycle kicks and the worst (or greatest?) own goals – here are the best from 2026</p><p>From World Cup wondergoals and Old Firm overhead kicks to Sunday league screamers, enjoy our selection of the year’s most extraordinary goals.</p> <a href=\"https://www.theguar",
+      "published": "Mon, 28 Dec 2026 08:00:14 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,12 +200,6 @@
       "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
       "summary": "<p>Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since Ap",
       "published": "Sat, 26 Dec 2026 19:41:09 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
-      "summary": "<p>David Moyes might have expected chants of “sacked in the morning” from unforgiving Sunderland fans, having overseen their club’s relegation from the Premier League in 2017. He would not have expected some Everton supporters to join in, but that was the grim reality as the Scot’s 600th game in charge of the club ende",
-      "published": "Sat, 26 Dec 2026 17:11:51 GMT"
     }
   ],
   "verified_fixtures": [
