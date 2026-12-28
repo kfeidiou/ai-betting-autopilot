@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-28T08:57:06.381042+00:00",
+    "last_refresh": "2026-12-28T09:57:11.773209+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -136,7 +136,7 @@
           "match": "Benfica vs Sporting CP",
           "market": "Benfica Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -147,7 +147,7 @@
           "match": "FC Porto vs C.D. Nacional",
           "market": "FC Porto Win (1)",
           "odds": 1.42,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -158,7 +158,7 @@
           "match": "Hull City vs Leeds United",
           "market": "Leeds United Draw No Bet (2 DNB)",
           "odds": 1.5,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -186,7 +186,7 @@
           "match": "Maritimo vs Braga",
           "market": "Braga Win (2)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -197,7 +197,7 @@
           "match": "Gil Vicente vs Arouca",
           "market": "Gil Vicente Draw No Bet (1 DNB)",
           "odds": 1.5,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -208,7 +208,7 @@
           "match": "Casa Pia vs FC Famalicao",
           "market": "Casa Pia Draw No Bet (1 DNB)",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -219,7 +219,7 @@
           "match": "Tottenham Hotspur vs Brighton & Hove Albion",
           "market": "Over 2.5 Goals",
           "odds": 1.95,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
