@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-29T21:36:01.616623+00:00",
+    "last_refresh": "2026-12-29T22:30:33.293719+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -136,9 +136,9 @@
           "match": "Everton vs Manchester City",
           "market": "Manchester City Draw No Bet (2 DNB)",
           "odds": 1.42,
-          "live_status": "61'",
+          "live_status": "FT",
           "score": "0-0",
-          "result": "PENDING"
+          "result": "PUSH"
         },
         {
           "fixture_id": "espn:eng.1:401879189",
@@ -158,9 +158,9 @@
           "match": "Burnley vs Lincoln City",
           "market": "Burnley Draw No Bet (1 DNB)",
           "odds": 2.05,
-          "live_status": "90'+2'",
+          "live_status": "FT",
           "score": "1-0",
-          "result": "PENDING"
+          "result": "WON"
         }
       ]
     },
@@ -208,9 +208,9 @@
           "match": "Middlesbrough vs Bolton Wanderers",
           "market": "Middlesbrough Draw No Bet (1 DNB)",
           "odds": 1.85,
-          "live_status": "90'+4'",
+          "live_status": "FT",
           "score": "3-2",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:por.1:401885356",
@@ -247,7 +247,7 @@
           "match": "Benfica vs Sporting CP",
           "market": "Benfica Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "45'+1'",
+          "live_status": "80'",
           "score": "2-1",
           "result": "PENDING"
         },
