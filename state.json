@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-29T08:52:03.888565+00:00",
+    "last_refresh": "2026-12-29T09:47:56.139242+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -136,7 +136,7 @@
           "match": "Everton vs Manchester City",
           "market": "Manchester City Draw No Bet (2 DNB)",
           "odds": 1.42,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -147,7 +147,7 @@
           "match": "Ipswich Town vs Chelsea",
           "market": "Chelsea Draw No Bet (2 DNB)",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -158,7 +158,7 @@
           "match": "Burnley vs Lincoln City",
           "market": "Burnley Draw No Bet (1 DNB)",
           "odds": 2.05,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -186,7 +186,7 @@
           "match": "Fulham vs Arsenal",
           "market": "Arsenal Draw No Bet (2 DNB)",
           "odds": 1.6,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -197,7 +197,7 @@
           "match": "Manchester United vs Sunderland",
           "market": "Manchester United Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -208,7 +208,7 @@
           "match": "Middlesbrough vs Bolton Wanderers",
           "market": "Middlesbrough Draw No Bet (1 DNB)",
           "odds": 1.85,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -219,7 +219,7 @@
           "match": "Estoril vs Alverca",
           "market": "Estoril Draw No Bet (1 DNB)",
           "odds": 1.95,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
