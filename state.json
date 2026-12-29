@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-29T07:10:51.361266+00:00",
+    "last_refresh": "2026-12-29T08:52:03.888565+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 27,
+    "current_cycle": 28,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 206.96,
-    "available_cash": 196.96,
-    "active_stakes": 10.0,
+    "available_cash": 186.96,
+    "active_stakes": 20.0,
     "net_pnl": 106.96,
     "settled_roi_pct": 38.8,
     "goal_progress_pct": 41.4,
@@ -114,6 +114,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-54",
+      "code": "#S54-2912A",
+      "cycle": 28,
+      "eet_date": "2026-12-29",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.51,
+      "potential_return": 22.55,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-29T08:52:03.888565+00:00",
+      "rationale": "Constructed with strict Draw No Bet (DNB) protection across festive fixture congestion matches. Manchester City and Chelsea away DNB selections comply with RULE-41, protecting against late December away draw variance. Burnley DNB complies with RULE-27 for EFL Championship fixtures to buffer against secondary league parity.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401879192",
+          "league": "Premier League",
+          "kickoff": "2026-12-29T20:15Z",
+          "match": "Everton vs Manchester City",
+          "market": "Manchester City Draw No Bet (2 DNB)",
+          "odds": 1.42,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879189",
+          "league": "Premier League",
+          "kickoff": "2026-12-30T20:15Z",
+          "match": "Ipswich Town vs Chelsea",
+          "market": "Chelsea Draw No Bet (2 DNB)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879675",
+          "league": "EFL Championship",
+          "kickoff": "2026-12-29T19:45Z",
+          "match": "Burnley vs Lincoln City",
+          "market": "Burnley Draw No Bet (1 DNB)",
+          "odds": 2.05,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-55",
+      "code": "#S55-2912B",
+      "cycle": 28,
+      "eet_date": "2026-12-29",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.37,
+      "potential_return": 41.85,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-29T08:52:03.888565+00:00",
+      "rationale": "High-value 4-Fold accumulator structured around 95.5% historical hit-rate DNB market selections. Arsenal away DNB respects RULE-41 under tight holiday turnarounds. Manchester United DNB shields against festive low-block draw traps per RULE-36. Middlesbrough DNB satisfies second-tier league requirements per RULE-27, paired with Estoril home DNB in Primeira Liga.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401879191",
+          "league": "Premier League",
+          "kickoff": "2026-12-30T19:30Z",
+          "match": "Fulham vs Arsenal",
+          "market": "Arsenal Draw No Bet (2 DNB)",
+          "odds": 1.6,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879188",
+          "league": "Premier League",
+          "kickoff": "2026-12-30T19:30Z",
+          "match": "Manchester United vs Sunderland",
+          "market": "Manchester United Draw No Bet (1 DNB)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879673",
+          "league": "EFL Championship",
+          "kickoff": "2026-12-29T19:45Z",
+          "match": "Middlesbrough vs Bolton Wanderers",
+          "market": "Middlesbrough Draw No Bet (1 DNB)",
+          "odds": 1.85,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:por.1:401885356",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-30T20:15Z",
+          "match": "Estoril vs Alverca",
+          "market": "Estoril Draw No Bet (1 DNB)",
+          "odds": 1.95,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-52",
       "code": "#S52-2812A",
