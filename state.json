@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-29T18:44:42.451609+00:00",
+    "last_refresh": "2026-12-29T19:46:15.360953+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -208,8 +208,8 @@
           "match": "Middlesbrough vs Bolton Wanderers",
           "market": "Middlesbrough Draw No Bet (1 DNB)",
           "odds": 1.85,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "1'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -269,8 +269,8 @@
           "match": "Hull City vs Leeds United",
           "market": "Leeds United Draw No Bet (2 DNB)",
           "odds": 1.5,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "16'",
+          "score": "0-1",
           "result": "PENDING"
         }
       ]
@@ -319,8 +319,8 @@
           "match": "Casa Pia vs FC Famalicao",
           "market": "Casa Pia Draw No Bet (1 DNB)",
           "odds": 1.55,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-1",
           "result": "PENDING"
         },
         {
@@ -330,8 +330,8 @@
           "match": "Tottenham Hotspur vs Brighton & Hove Albion",
           "market": "Over 2.5 Goals",
           "odds": 1.95,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "16'",
+          "score": "1-0",
           "result": "PENDING"
         }
       ]
