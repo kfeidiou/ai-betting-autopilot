@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:44:04.726422+00:00",
+  "updated_at": "2026-12-29T20:39:10.941920+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,6 +11,12 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Man City's Donnarumma dropped for Everton game",
+      "summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
+      "published": "Tue, 29 Dec 2026 20:00:14 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "The potential striker signings that could save a club's season",
       "summary": "BBC Sport looks at some of the strikers who could be available this January.",
       "published": "Tue, 29 Dec 2026 08:21:46 GMT"
@@ -20,6 +26,12 @@
       "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
       "summary": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
       "published": "Tue, 29 Dec 2026 14:17:07 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Aluko likely to lead Ipswich in next two games",
+      "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
+      "published": "Tue, 29 Dec 2026 17:20:53 GMT"
     },
     {
       "source": "BBC Sport",
@@ -41,25 +53,49 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Konate on Liverpool exit and wanting to become best in the world",
-      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-      "published": "Tue, 29 Dec 2026 10:11:39 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-      "published": "Mon, 28 Dec 2026 19:25:37 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
-      "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-      "published": "Mon, 28 Dec 2026 16:21:26 GMT"
+      "title": "The amateur goalkeepers with millions of online fans",
+      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+      "published": "Tue, 29 Dec 2026 07:32:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Wrexham vs Blackburn team news LIVE!",
+      "title": "NBA All-Star Davis heading to Warriors in blockbuster trade",
+      "summary": "Anthony Davis is headed to the Golden State Warriors to play alongside Stephen Curry as part of a blockbuster deal that sends four-time NBA champion Draymond Green to the Washington Wizards, <em>The Associated Press</em> have reported.",
+      "published": "Tue, 29 Dec 2026 18:58:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Man Utd latest: Juventus defender on January transfer shortlist",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 18:42:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Gudjohnsen fires Blackburn past Wrexham",
+      "summary": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
+      "published": "Tue, 29 Dec 2026 19:45:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "World Darts Championship: MVG stunned by Joyce, Greaves, Littler to come LIVE!",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 18:30:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Ferrari hold talks with Horner and other candidates",
+      "summary": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, <em>Sky Sports News </em>understands.",
+      "published": "Tue, 29 Dec 2026 17:42:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Bunting ends Van Barneveld's run to cruise into last 16 of Worlds",
+      "summary": "Two-time semi-finalist Stephen Bunting brought Raymond van Barneveld's World Darts Championship campaign to an end with victory over the Dutch icon on Tuesday afternoon.",
+      "published": "Tue, 29 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Southampton vs West Ham LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 16:30:00 GMT"
     },
@@ -70,40 +106,16 @@
       "published": "Tue, 29 Dec 2026 16:11:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Coventry latest: Lampard aiming to address squad balance in January",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 15:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Everton v Manchester City: Premier League – live",
+      "summary": "<p>⚽️ Premier League updates from 8.15pm GMT kick-off<br />⚽️ <a href=\"https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo\">Goals of the year</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www",
+      "published": "Tue, 29 Dec 2026 20:34:10 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "'England batting weak and awful - but Fleming will have serious words'",
-      "summary": "Sky Sports' Nasser Hussain branded England's batting \"awful\" and \"weak\" as they tumbled to a heavy, series-levelling loss to South Africa on the fourth day at Centurion.",
-      "published": "Tue, 29 Dec 2026 15:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Aston Villa latest: Emery 'expects even more' from Manzambi and Jackson",
-      "summary": "",
-      "published": "Mon, 28 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Spurs latest: Tottenham in talks to appoint second sporting director",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 08:28:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Barney pulls one set back against Bunting",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 15:30:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
+      "summary": "<p>⚽️ Updates on Tuesday’s Premier League and EFL games<br />⚽️ <a href=\"https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live\">Everton v Man City</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www.theguardian.com/footb",
+      "published": "Tue, 29 Dec 2026 20:34:38 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,27 +131,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-      "summary": "<p>The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden</p><p>The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut.</p> <a href=\"http",
-      "published": "Tue, 29 Dec 2026 10:00:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "David Squires on … football’s memorable moments and notable people from 2026",
       "summary": "<p>Our cartoonist wraps up another year with a unique recap of the game’s key players and big stories</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97817",
       "published": "Tue, 29 Dec 2026 10:00:45 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-      "summary": "<p>Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue</p><p>Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking",
-      "published": "Tue, 29 Dec 2026 08:00:43 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-      "summary": "<ul><li><p>Arbeloa winless in nine as relegation threat grows</p></li><li><p>Pereira kept up Wolves and Forest in previous roles</p></li></ul><p>Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble.</p><p>Arbelo",
-      "published": "Mon, 28 Dec 2026 23:18:38 GMT"
+      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "summary": "<p>The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden</p><p>The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut.</p> <a href=\"http",
+      "published": "Tue, 29 Dec 2026 10:00:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -155,182 +155,6 @@
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401879190",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-29T19:30Z",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401879186",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-29T19:30Z",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401879192",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-29T20:15Z",
-      "home": "Everton",
-      "away": "Manchester City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879666",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T18:00Z",
-      "home": "Wrexham",
-      "away": "Blackburn Rovers",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879676",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "Bristol City",
-      "away": "Stoke City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879675",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "Burnley",
-      "away": "Lincoln City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879674",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "Derby County",
-      "away": "Sheffield United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879673",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "Middlesbrough",
-      "away": "Bolton Wanderers",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879672",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "Millwall",
-      "away": "Portsmouth",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879671",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "Norwich City",
-      "away": "Charlton Athletic",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879669",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "Swansea City",
-      "away": "Queens Park Rangers",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879668",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "Watford",
-      "away": "Wolverhampton Wanderers",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879667",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T19:45Z",
-      "home": "West Bromwich Albion",
-      "away": "Preston North End",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879677",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T20:00Z",
-      "home": "Birmingham City",
-      "away": "Cardiff City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879670",
-      "league": "EFL Championship",
-      "kickoff_utc": "2026-12-29T20:15Z",
-      "home": "Southampton",
-      "away": "West Ham United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:por.1:401885357",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-29T18:45Z",
-      "home": "Casa Pia",
-      "away": "FC Famalicao",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:por.1:401885350",
       "league": "Primeira Liga",
