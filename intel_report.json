@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:52:03.889553+00:00",
+  "updated_at": "2026-12-29T12:49:53.849040+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,21 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+      "published": "Tue, 29 Dec 2026 10:11:39 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "The potential striker signings that could save a club's season",
       "summary": "BBC Sport looks at some of the strikers who could be available this January.",
       "published": "Tue, 29 Dec 2026 08:21:46 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "published": "Tue, 29 Dec 2026 11:39:58 GMT"
     },
     {
       "source": "BBC Sport",
@@ -46,64 +58,58 @@
       "published": "Mon, 28 Dec 2026 17:40:29 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
-      "published": "Mon, 28 Dec 2026 20:08:37 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "The amateur goalkeepers with millions of online fans",
-      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-      "published": "Tue, 29 Dec 2026 07:32:00 GMT"
+      "source": "SkySports | News",
+      "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 12:19:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "2026 NFL playoff picture: Panthers above Giants in NFC",
-      "summary": "Which teams are on course to reach the 2026 NFL playoffs? We look at the standings on the road to Super Bowl LXI in Inglewood, California...",
-      "published": "Tue, 29 Dec 2026 08:00:00 GMT"
+      "title": "World Darts Championship LIVE! Crabtree in action with Bunting vs Barney to come",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "South Africa lead over England reaches 400 in second Test LIVE!",
+      "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Everton latest: LaLiga striker added to shortlist for January",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 10:23:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "South Africa need two wickets to level series as 'soft' England crumble LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 07:40:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Gibbs stars as Lions beat Giants to set up Bears showdown",
-      "summary": "Jahmyr Gibbs ran for 94 yards and scored two touchdowns as the Detroit Lions held on for a 17-10 win over the New York Giants on Monday night.",
-      "published": "Tue, 29 Dec 2026 07:30:00 GMT"
+      "title": "Forest latest: Glasner warns Forest after Man Utd performance",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 17:45:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Littler, Greaves headline Tuesday's R4 action",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace<em> on Sky Sports Darts</em>.",
-      "published": "Mon, 28 Dec 2026 12:00:00 GMT"
+      "title": "Bournemouth latest: Rose calls for 'energy' ahead of Palace",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 09:10:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Van Veen 'just didn't perform' in shock defeat to resilient Gurney",
-      "summary": "Mark Webster says Gian van Veen \"didn't perform\" and credit must be given to Daryl Gurney after his remarkable comeback in the third round of the World Championship.",
-      "published": "Tue, 29 Dec 2026 07:00:00 GMT"
+      "title": "Festive football continues - all EFL games live tonight!",
+      "summary": "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
+      "published": "Mon, 14 Dec 2026 14:11:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "O'Sullivan beaten in thrilling British Seniors Open final",
-      "summary": "Ronnie O'Sullivan suffered a nail-biting 7-5 defeat to Joe Perry in the final of the British Seniors Open on Monday.",
-      "published": "Mon, 28 Dec 2026 23:20:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Gurney stuns Van Veen in huge shock at World Championship",
-      "summary": "World No 2 Gian van Veen was stunned by Daryl Gurney in a shock 4-3 defeat in the third round of the World Darts Championship.",
-      "published": "Mon, 28 Dec 2026 23:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "How to watch every midweek PL game on Sky Sports this week",
-      "summary": "The festive football continues with a full midweek round of Premier League fixtures on December 29 and 30 &#8211; and you can watch every match on Sky Sports.",
-      "published": "Tue, 29 Dec 2026 07:00:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "David Squires on … football’s memorable moments and notable people from 2026",
+      "summary": "<p>Our cartoonist wraps up another year with a unique recap of the game’s key players and big stories</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97817",
+      "published": "Tue, 29 Dec 2026 10:00:45 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,9 +119,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
-      "summary": "<p>In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup</p><p>On a cold, bright morning at the end of the best year of their lives, Luis&nbsp;de&nbsp;la&nbsp;Fuente strolls across the grass, past the six kilos of gold brought back from America and towa",
-      "published": "Mon, 28 Dec 2026 21:00:29 GMT"
+      "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "summary": "<p>The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden</p><p>The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut.</p> <a href=\"http",
+      "published": "Tue, 29 Dec 2026 10:00:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,21 +137,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary": "<ul><li><p>Former West Brom manager wanted as O’Neil’s successor</p></li><li><p>He hopes to bring Martin Drury from Huddersfield as No 2</p></li></ul><p>Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival.</p><p>The former Valencia and Wes",
-      "published": "Mon, 28 Dec 2026 17:54:04 GMT"
+      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
+      "summary": "<p>In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup</p><p>On a cold, bright morning at the end of the best year of their lives, Luis&nbsp;de&nbsp;la&nbsp;Fuente strolls across the grass, past the six kilos of gold brought back from America and towa",
+      "published": "Mon, 28 Dec 2026 21:00:29 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
       "summary": "<p>Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aEN",
       "published": "Mon, 28 Dec 2026 15:32:15 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
-      "summary": "<p>I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yet</p><p>I know, logically, that the 2026 World Cup happened. Memories remain – of watching England v Mexico in a crowded bar in ",
-      "published": "Mon, 28 Dec 2026 18:00:26 GMT"
     },
     {
       "source": "Football | The Guardian",
