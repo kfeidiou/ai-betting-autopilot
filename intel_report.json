@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:49:53.849040+00:00",
+  "updated_at": "2026-12-29T16:44:04.726422+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Konate on Liverpool exit and wanting to become best in the world",
-      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-      "published": "Tue, 29 Dec 2026 10:11:39 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "The potential striker signings that could save a club's season",
       "summary": "BBC Sport looks at some of the strikers who could be available this January.",
       "published": "Tue, 29 Dec 2026 08:21:46 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "summary": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+      "published": "Tue, 29 Dec 2026 14:17:07 GMT"
     },
     {
       "source": "BBC Sport",
@@ -29,9 +29,21 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+      "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
+      "published": "Tue, 29 Dec 2026 14:00:33 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
       "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
       "published": "Tue, 29 Dec 2026 06:53:11 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+      "published": "Tue, 29 Dec 2026 10:11:39 GMT"
     },
     {
       "source": "BBC Sport",
@@ -46,64 +58,70 @@
       "published": "Mon, 28 Dec 2026 16:21:26 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-      "published": "Mon, 28 Dec 2026 12:02:20 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
-      "published": "Mon, 28 Dec 2026 17:40:29 GMT"
-    },
-    {
       "source": "SkySports | News",
-      "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
+      "title": "Wrexham vs Blackburn team news LIVE!",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 12:19:00 GMT"
+      "published": "Tue, 29 Dec 2026 16:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship LIVE! Crabtree in action with Bunting vs Barney to come",
+      "title": "Smokehouse continues dream season for Snowden and Sheehan",
+      "summary": "Jamie Snowden&#8217;s Smokehouse dug deep to cause a minor surprise in the Coral Challow Novices&#8217; Hurdle at Newbury.",
+      "published": "Tue, 29 Dec 2026 16:11:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Coventry latest: Lampard aiming to address squad balance in January",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 12:00:00 GMT"
+      "published": "Wed, 23 Dec 2026 15:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
+      "title": "'England batting weak and awful - but Fleming will have serious words'",
+      "summary": "Sky Sports' Nasser Hussain branded England's batting \"awful\" and \"weak\" as they tumbled to a heavy, series-levelling loss to South Africa on the fourth day at Centurion.",
+      "published": "Tue, 29 Dec 2026 15:45:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Aston Villa latest: Emery 'expects even more' from Manzambi and Jackson",
       "summary": "",
-      "published": "Mon, 28 Dec 2026 12:00:00 GMT"
+      "published": "Mon, 28 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Everton latest: LaLiga striker added to shortlist for January",
+      "title": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 10:23:00 GMT"
+      "published": "Tue, 29 Dec 2026 14:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "South Africa need two wickets to level series as 'soft' England crumble LIVE!",
+      "title": "Spurs latest: Tottenham in talks to appoint second sporting director",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 07:40:00 GMT"
+      "published": "Sat, 26 Dec 2026 08:28:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Forest latest: Glasner warns Forest after Man Utd performance",
+      "title": "World Darts Championship LIVE! Barney pulls one set back against Bunting",
       "summary": "",
-      "published": "Mon, 28 Dec 2026 17:45:00 GMT"
+      "published": "Tue, 29 Dec 2026 15:30:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Bournemouth latest: Rose calls for 'energy' ahead of Palace",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 09:10:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "summary": "<ul><li><p>Defender acknowledges his comments were ‘a mistake’</p></li><li><p>‘I need to say sorry to the fans, sorry to the club’</p></li></ul><p>Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football b",
+      "published": "Tue, 29 Dec 2026 13:30:54 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Festive football continues - all EFL games live tonight!",
-      "summary": "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
-      "published": "Mon, 14 Dec 2026 14:11:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+      "summary": "<p>Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing\">Continue reading...</a>",
+      "published": "Tue, 29 Dec 2026 14:00:55 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "summary": "<p>The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden</p><p>The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut.</p> <a href=\"http",
+      "published": "Tue, 29 Dec 2026 10:00:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,33 +137,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-      "summary": "<p>The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden</p><p>The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut.</p> <a href=\"http",
-      "published": "Tue, 29 Dec 2026 10:00:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
       "summary": "<ul><li><p>Arbeloa winless in nine as relegation threat grows</p></li><li><p>Pereira kept up Wolves and Forest in previous roles</p></li></ul><p>Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble.</p><p>Arbelo",
       "published": "Mon, 28 Dec 2026 23:18:38 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
-      "summary": "<ul><li><p>Fifa president says he will reveal expenses in March</p></li><li><p>Infantino also plans to detail costs of related court cases</p></li></ul><p>Gianni Infantino has pledged to provide a detailed rundown of the costs incurred by his <a href=\"https://www.theguardian.com/football/2026/jul/28/fifa-world-cup-plan",
-      "published": "Mon, 28 Dec 2026 15:00:22 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
       "summary": "<p>In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup</p><p>On a cold, bright morning at the end of the best year of their lives, Luis&nbsp;de&nbsp;la&nbsp;Fuente strolls across the grass, past the six kilos of gold brought back from America and towa",
       "published": "Mon, 28 Dec 2026 21:00:29 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-      "summary": "<p>Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4znaXqZIXBgACYC9P6aEN",
-      "published": "Mon, 28 Dec 2026 15:32:15 GMT"
     },
     {
       "source": "Football | The Guardian",
