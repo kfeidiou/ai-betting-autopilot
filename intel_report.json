@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:39:10.941920+00:00",
+  "updated_at": "2026-12-30T00:47:51.144337+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,111 +11,129 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Man City's Donnarumma dropped for Everton game",
-      "summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
       "published": "Tue, 29 Dec 2026 20:00:14 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "The potential striker signings that could save a club's season",
-      "summary": "BBC Sport looks at some of the strikers who could be available this January.",
-      "published": "Tue, 29 Dec 2026 08:21:46 GMT"
+      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "published": "Tue, 29 Dec 2026 23:12:26 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-      "summary": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
-      "published": "Tue, 29 Dec 2026 14:17:07 GMT"
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "published": "Tue, 29 Dec 2026 23:23:18 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Aluko likely to lead Ipswich in next two games",
-      "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-      "published": "Tue, 29 Dec 2026 17:20:53 GMT"
+      "title": "'Be careful what you wish for' - Moyes warns fans",
+      "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+      "published": "Tue, 29 Dec 2026 23:54:57 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-      "published": "Tue, 29 Dec 2026 11:39:58 GMT"
+      "title": "Five-star Leeds thrash Hull to move into top four",
+      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "published": "Tue, 29 Dec 2026 22:29:08 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
-      "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-      "published": "Tue, 29 Dec 2026 14:00:33 GMT"
+      "title": "Marmoush scores but Tottenham held at home by Brighton",
+      "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+      "published": "Tue, 29 Dec 2026 22:29:05 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-      "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
-      "published": "Tue, 29 Dec 2026 06:53:11 GMT"
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "published": "Tue, 29 Dec 2026 22:31:51 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "The amateur goalkeepers with millions of online fans",
-      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-      "published": "Tue, 29 Dec 2026 07:32:00 GMT"
+      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+      "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "published": "Tue, 29 Dec 2026 22:32:54 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "NBA All-Star Davis heading to Warriors in blockbuster trade",
-      "summary": "Anthony Davis is headed to the Golden State Warriors to play alongside Stephen Curry as part of a blockbuster deal that sends four-time NBA champion Draymond Green to the Washington Wizards, <em>The Associated Press</em> have reported.",
-      "published": "Tue, 29 Dec 2026 18:58:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Man Utd latest: Juventus defender on January transfer shortlist",
+      "title": "'A big struggle' - MVG drops out of world's top 16 after shock early exit",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 18:42:00 GMT"
+      "published": "Tue, 29 Dec 2026 23:54:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Gudjohnsen fires Blackburn past Wrexham",
-      "summary": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
-      "published": "Tue, 29 Dec 2026 19:45:00 GMT"
+      "title": "Papers: Everton and Man Utd keen on Stones",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "published": "Tue, 29 Dec 2026 23:39:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: MVG stunned by Joyce, Greaves, Littler to come LIVE!",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 18:30:00 GMT"
+      "title": "Littler eases past Dekker to set up quarter-final with Cross",
+      "summary": "Highlights from the fourth round of the World Darts Championship match between Luke Littler and Cor Dekker at Alexandra Palace.",
+      "published": "Tue, 29 Dec 2026 23:19:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Ferrari hold talks with Horner and other candidates",
-      "summary": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, <em>Sky Sports News </em>understands.",
-      "published": "Tue, 29 Dec 2026 17:42:00 GMT"
+      "title": "Everton earn deserved point as Rulli saves Man City",
+      "summary": "FREE TO WATCH: Highlights from Everton&#8217;s match against Manchester City in the Premier League.",
+      "published": "Tue, 29 Dec 2026 22:23:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Bunting ends Van Barneveld's run to cruise into last 16 of Worlds",
-      "summary": "Two-time semi-finalist Stephen Bunting brought Raymond van Barneveld's World Darts Championship campaign to an end with victory over the Dutch icon on Tuesday afternoon.",
-      "published": "Tue, 29 Dec 2026 17:00:00 GMT"
+      "title": "Soucek fires West Ham to win at Southampton",
+      "summary": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
+      "published": "Tue, 29 Dec 2026 22:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Southampton vs West Ham LIVE!",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 16:30:00 GMT"
+      "title": "Cross and Greaves play out Ally Pally thriller!",
+      "summary": "Highlights from the fourth round of the World Darts Championship match between Beau Greaves and Rob Cross at Alexandra Palace.",
+      "published": "Tue, 29 Dec 2026 21:53:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Smokehouse continues dream season for Snowden and Sheehan",
-      "summary": "Jamie Snowden&#8217;s Smokehouse dug deep to cause a minor surprise in the Coral Challow Novices&#8217; Hurdle at Newbury.",
-      "published": "Tue, 29 Dec 2026 16:11:00 GMT"
+      "title": "Stoke rise to second after win at Bristol City",
+      "summary": "Stoke strengthened their bid for automatic promotion from the Sky Bet Championship as second-half goals from Bae Jun-ho, Bosun Lawal and Justin Devenny earned a 3-0 victory over relegation candidates Bristol City at Ashton Gate.",
+      "published": "Tue, 29 Dec 2026 21:45:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Sheff Utd fight back to hold Derby",
+      "summary": "Ben Brereton Diaz dealt a blow to his former club Derby as Sheffield United fought back to earn a 2-2 draw at rain-lashed Pride Park.",
+      "published": "Tue, 29 Dec 2026 21:45:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Everton v Manchester City: Premier League – live",
-      "summary": "<p>⚽️ Premier League updates from 8.15pm GMT kick-off<br />⚽️ <a href=\"https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo\">Goals of the year</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www",
-      "published": "Tue, 29 Dec 2026 20:34:10 GMT"
+      "title": "Manchester City drop Donnarumma then two points at improved Everton",
+      "summary": "<p>Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium. Gianluigi Donnarumma looked on from the bench as his replacement, Gerónimo Rull",
+      "published": "Tue, 29 Dec 2026 22:22:14 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
-      "summary": "<p>⚽️ Updates on Tuesday’s Premier League and EFL games<br />⚽️ <a href=\"https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live\">Everton v Man City</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www.theguardian.com/footb",
-      "published": "Tue, 29 Dec 2026 20:34:38 GMT"
+      "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+      "summary": "<p></p><p>Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style.</p><p>Leeds are sitti",
+      "published": "Tue, 29 Dec 2026 21:37:02 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+      "summary": "<p>For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking distance of the top six.</p><p>Yet after taking an early lead against",
+      "published": "Tue, 29 Dec 2026 21:42:01 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
+      "summary": "<ul><li><p>Clarets win at home in 2026 at final time of asking</p></li><li><p>Preston still bottom despite thrashing West Brom 6-0</p></li></ul><p>Max Alleyne ended <strong>Burnley</strong>’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat <strong>Lincoln</",
+      "published": "Tue, 29 Dec 2026 23:53:50 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "summary": "<p>Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing\">Continue reading...</a>",
+      "published": "Tue, 29 Dec 2026 22:44:54 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -125,27 +143,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
-      "summary": "<p>Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing\">Continue reading...</a>",
-      "published": "Tue, 29 Dec 2026 14:00:55 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "David Squires on … football’s memorable moments and notable people from 2026",
       "summary": "<p>Our cartoonist wraps up another year with a unique recap of the game’s key players and big stories</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97817",
       "published": "Tue, 29 Dec 2026 10:00:45 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-      "summary": "<p>The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden</p><p>The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut.</p> <a href=\"http",
-      "published": "Tue, 29 Dec 2026 10:00:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
-      "summary": "<p>In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup</p><p>On a cold, bright morning at the end of the best year of their lives, Luis&nbsp;de&nbsp;la&nbsp;Fuente strolls across the grass, past the six kilos of gold brought back from America and towa",
-      "published": "Mon, 28 Dec 2026 21:00:29 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -155,17 +155,6 @@
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:por.1:401885350",
-      "league": "Primeira Liga",
-      "kickoff_utc": "2026-12-29T20:45Z",
-      "home": "Benfica",
-      "away": "Sporting CP",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401878730",
       "league": "Premier League",
