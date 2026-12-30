@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-30T21:35:24.935343+00:00",
+    "last_refresh": "2026-12-30T22:36:18.202675+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,13 +13,13 @@
     }
   },
   "metrics": {
-    "total_equity": 207.4,
-    "available_cash": 192.4,
-    "active_stakes": 15.0,
-    "net_pnl": 107.4,
-    "settled_roi_pct": 36.4,
-    "goal_progress_pct": 41.5,
-    "settled_wins": 12,
+    "total_equity": 256.05,
+    "available_cash": 256.05,
+    "active_stakes": 0,
+    "net_pnl": 156.05,
+    "settled_roi_pct": 54.4,
+    "goal_progress_pct": 51.2,
+    "settled_wins": 15,
     "settled_losses": 33,
     "sprint_challenge": {
       "target_wins": 3,
@@ -115,6 +115,18 @@
     {
       "cycle": "C27-SLIP-52",
       "equity": 202.4
+    },
+    {
+      "cycle": "C29-SLIP-57",
+      "equity": 218.7
+    },
+    {
+      "cycle": "C28-SLIP-54",
+      "equity": 234.59
+    },
+    {
+      "cycle": "C28-SLIP-55",
+      "equity": 256.05
     }
   ],
   "slips": [
@@ -182,10 +194,10 @@
       "type": "4-Fold Value",
       "stake": 5.0,
       "total_odds": 8.52,
-      "potential_return": 42.6,
-      "status": "LIVE",
+      "potential_return": 26.3,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 21.3,
       "created_at": "2026-12-30T08:04:54.178493+00:00",
       "rationale": "High-yield 4-fold value accumulator targeting ~8.50 cumulative multiplier. Utilizes DNB shields for Premier League sides Brentford and Crystal Palace to comply with RULE-41 and RULE-36 festive draw protections, alongside Hibernian straight home win (1.82) and Heart of Midlothian DNB in Scottish Premiership fixtures.",
       "legs": [
@@ -218,9 +230,9 @@
           "match": "Hibernian vs St Mirren",
           "market": "Hibernian Win (1)",
           "odds": 1.82,
-          "live_status": "90'+3'",
+          "live_status": "FT",
           "score": "1-0",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:sco.1:401878291",
@@ -229,9 +241,9 @@
           "match": "St Johnstone vs Heart of Midlothian",
           "market": "Heart of Midlothian Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "90'",
+          "live_status": "FT",
           "score": "0-0",
-          "result": "PENDING"
+          "result": "PUSH"
         }
       ]
     },
@@ -243,10 +255,10 @@
       "type": "3-Fold Core",
       "stake": 5.0,
       "total_odds": 4.51,
-      "potential_return": 22.55,
-      "status": "LIVE",
+      "potential_return": 15.89,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 10.89,
       "created_at": "2026-12-29T08:52:03.888565+00:00",
       "rationale": "Constructed with strict Draw No Bet (DNB) protection across festive fixture congestion matches. Manchester City and Chelsea away DNB selections comply with RULE-41, protecting against late December away draw variance. Burnley DNB complies with RULE-27 for EFL Championship fixtures to buffer against secondary league parity.",
       "legs": [
@@ -268,9 +280,9 @@
           "match": "Ipswich Town vs Chelsea",
           "market": "Chelsea Draw No Bet (2 DNB)",
           "odds": 1.55,
-          "live_status": "63'",
-          "score": "0-2",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "0-4",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.2:401879675",
@@ -293,10 +305,10 @@
       "type": "4-Fold Value",
       "stake": 5.0,
       "total_odds": 8.37,
-      "potential_return": 41.85,
-      "status": "LIVE",
+      "potential_return": 21.46,
+      "status": "WON",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": 16.46,
       "created_at": "2026-12-29T08:52:03.888565+00:00",
       "rationale": "High-value 4-Fold accumulator structured around 95.5% historical hit-rate DNB market selections. Arsenal away DNB respects RULE-41 under tight holiday turnarounds. Manchester United DNB shields against festive low-block draw traps per RULE-36. Middlesbrough DNB satisfies second-tier league requirements per RULE-27, paired with Estoril home DNB in Primeira Liga.",
       "legs": [
@@ -340,9 +352,9 @@
           "match": "Estoril vs Alverca",
           "market": "Estoril Draw No Bet (1 DNB)",
           "odds": 1.95,
-          "live_status": "61'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-1",
+          "result": "PUSH"
         }
       ]
     },
