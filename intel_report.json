@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:04:54.179437+00:00",
+  "updated_at": "2026-12-30T12:46:50.511427+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,24 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "'Be careful what you wish for' - Moyes warns fans",
+      "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+      "published": "Tue, 29 Dec 2026 23:54:57 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Santos' Diogenes missing after fatal boat accident",
+      "summary": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+      "published": "Wed, 30 Dec 2026 08:23:09 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "How a South African teenager ended up playing with England's 1966 winners",
+      "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
+      "published": "Wed, 30 Dec 2026 11:16:57 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
@@ -23,93 +41,99 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-      "published": "Tue, 29 Dec 2026 23:23:18 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "'Be careful what you wish for' - Moyes warns fans",
-      "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-      "published": "Tue, 29 Dec 2026 23:54:57 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-      "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
-      "published": "Wed, 30 Dec 2026 07:43:30 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Five-star Leeds thrash Hull to move into top four",
       "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
       "published": "Tue, 29 Dec 2026 22:29:08 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Marmoush scores but Tottenham held at home by Brighton",
-      "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-      "published": "Tue, 29 Dec 2026 22:29:05 GMT"
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "published": "Tue, 29 Dec 2026 23:23:18 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Arsenal must use 'special talent' Dowman - Arteta",
-      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
-      "published": "Tue, 29 Dec 2026 22:31:51 GMT"
+      "title": "Freedman leaves role amid Premier League return links",
+      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
+      "published": "Wed, 30 Dec 2026 11:47:56 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "'I wasn't playing that well' - Littler explains fiery moments in win over Dekker",
-      "summary": "Luke Littler says he was trying to fire himself up in the middle of his 4-1 win over Cor Dekker as he booked a place in the quarter-finals of the World Darts Championship.",
-      "published": "Wed, 30 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Smith cryptic on Australia future as rain prevents thrilling finish vs NZ",
-      "summary": "Steve Smith was cryptic about his Australia future as the third Test against New Zealand drifted to a draw in the Melbourne rain.",
-      "published": "Wed, 30 Dec 2026 07:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'A big struggle' - MVG drops out of world's top 16 after shock early exit",
+      "title": "Brighton latest: Hurzeler happy with 'incredible' set-piece prowess",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 23:54:00 GMT"
+      "published": "Wed, 30 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Papers: Everton and Man Utd keen on Stones",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "published": "Tue, 29 Dec 2026 23:39:00 GMT"
+      "title": "England floored by 'punch in the nose' and must get back up in Cape Town",
+      "summary": "\"We haven't been punched in the nose yet, so everything is fun.\"",
+      "published": "Wed, 30 Dec 2026 11:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Littler eases past Dekker to set up quarter-final with Cross",
-      "summary": "Highlights from the fourth round of the World Darts Championship match between Luke Littler and Cor Dekker at Alexandra Palace.",
-      "published": "Tue, 29 Dec 2026 23:19:00 GMT"
+      "title": "World Darts Championship LIVE! Soutar vs Crabtree up first with Anderson to come",
+      "summary": "",
+      "published": "Wed, 30 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Everton earn deserved point as Rulli saves Man City",
-      "summary": "FREE TO WATCH: Highlights from Everton&#8217;s match against Manchester City in the Premier League.",
-      "published": "Tue, 29 Dec 2026 22:23:00 GMT"
+      "title": "'An opportunity missed' - Van Gerwen must decide what he wants from darts",
+      "summary": "\"Michael van Gerwen has got to decide what he wants\" - three-time world champion John Part assesses what went wrong for the Dutch star at this year's World Darts Championship.",
+      "published": "Wed, 30 Dec 2026 11:05:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Soucek fires West Ham to win at Southampton",
-      "summary": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
-      "published": "Tue, 29 Dec 2026 22:00:00 GMT"
+      "title": "Scot Prem: Under-fire Mackay sacked as Hibs reveal January transfer plans",
+      "summary": "",
+      "published": "Wed, 30 Dec 2026 10:45:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Sky Cricket Podcast: What went wrong for England in second Test?",
-      "summary": "Nasser Hussain, Michael Atherton and Mark Wood join Ian Ward to look back on the final day of the second Test between South Africa and England at Centurion.",
-      "published": "Tue, 29 Dec 2026 15:25:00 GMT"
+      "title": "'Despairingly close' - Gilkes out for 99 in Big Bash!",
+      "summary": "Watch Matthew Gilkes come agonisingly close to a Big Bash century for the Sydney Thunder only to lose his wicket on 99!",
+      "published": "Wed, 30 Dec 2026 09:43:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Birthday boy LeBron James breaks own triple-double record in Kings thrashing",
+      "summary": "LeBron James breaks his own record of becoming the oldest player to record a triple-double on the eve of the 42nd birthday, as his Philadelphia 76ers thrash the Sacramento Kings.",
+      "published": "Wed, 30 Dec 2026 08:17:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Raducanu: I don't have too many expectations of myself on return",
+      "summary": "Emma Raducanu says she doesn't \"have too many expectations\" of herself as she prepares to return to competitive action following her latest lengthy injury lay-off.",
+      "published": "Wed, 30 Dec 2026 07:50:00 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
+      "summary": "<p>A new book explores how a TV show broadened football’s appeal single-handed, just in time for England to win the World Cup</p><p>In 1964, the BBC launched a new channel. BBC2 was created with a remit to offer greater experimentation, supported by a better-quality picture with cameras using the European 625-line UHF ",
+      "published": "Wed, 30 Dec 2026 10:00:17 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "The best sports photos of 2026 and the stories behind them",
+      "summary": "<p>From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers</p><p>Over the past 12 months we’ve received approximately 6 million sports photographs from around the world and we’ve published more than 20,000 acros",
+      "published": "Wed, 30 Dec 2026 08:00:15 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
       "summary": "<p>The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president</p><p>“Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – <strong",
       "published": "Wed, 30 Dec 2026 06:00:14 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Santos goalkeeper Diógenes missing after boat accident at Brazilian resort",
+      "summary": "<ul><li><p>Three confirmed dead after speedboats incidents</p></li><li><p> Diógenes’s teammate Neymar posts emotional plea</p></li></ul><p>The Santos goalkeeper Diógenes is missing after a boat accident in ⁠the resort town of Búzios in Rio de Janeiro state, with Neymar making an emotional plea for ⁠his teammate to ⁠be ",
+      "published": "Wed, 30 Dec 2026 08:32:24 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "summary": "<p>Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement</p><p>Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of",
+      "published": "Wed, 30 Dec 2026 12:13:37 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -122,30 +146,6 @@
       "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
       "summary": "<p></p><p>Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style.</p><p>Leeds are sitti",
       "published": "Tue, 29 Dec 2026 21:37:02 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
-      "summary": "<p>For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking distance of the top six.</p><p>Yet after taking an early lead against",
-      "published": "Tue, 29 Dec 2026 21:42:01 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
-      "summary": "<ul><li><p>Clarets win at home in 2026 at final time of asking</p></li><li><p>Preston still bottom despite thrashing West Brom 6-0</p></li></ul><p>Max Alleyne ended <strong>Burnley</strong>’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat <strong>Lincoln</",
-      "published": "Tue, 29 Dec 2026 23:53:50 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "summary": "<p>Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing\">Continue reading...</a>",
-      "published": "Tue, 29 Dec 2026 22:44:54 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
-      "summary": "<ul><li><p>Defender acknowledges his comments were ‘a mistake’</p></li><li><p>‘I need to say sorry to the fans, sorry to the club’</p></li></ul><p>Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football b",
-      "published": "Tue, 29 Dec 2026 13:30:54 GMT"
     },
     {
       "source": "Football | The Guardian",
