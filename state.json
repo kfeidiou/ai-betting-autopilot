@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-30T19:46:17.172926+00:00",
+    "last_refresh": "2026-12-30T20:39:23.756632+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -140,8 +140,8 @@
           "match": "Newcastle United vs Nottingham Forest",
           "market": "Newcastle United Win (1)",
           "odds": 1.75,
-          "live_status": "16'",
-          "score": "1-0",
+          "live_status": "50'",
+          "score": "2-1",
           "result": "PENDING"
         },
         {
@@ -151,8 +151,8 @@
           "match": "Aberdeen vs Motherwell",
           "market": "Aberdeen Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "1-1",
           "result": "PENDING"
         },
         {
@@ -162,8 +162,8 @@
           "match": "Aston Villa vs Liverpool",
           "market": "Liverpool Draw No Bet (2 DNB)",
           "odds": 1.75,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "23'",
+          "score": "1-0",
           "result": "PENDING"
         }
       ]
@@ -190,8 +190,8 @@
           "match": "Coventry City vs Brentford",
           "market": "Brentford Draw No Bet (2 DNB)",
           "odds": 1.72,
-          "live_status": "16'",
-          "score": "0-1",
+          "live_status": "49'",
+          "score": "1-2",
           "result": "PENDING"
         },
         {
@@ -201,7 +201,7 @@
           "match": "Crystal Palace vs AFC Bournemouth",
           "market": "Crystal Palace Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "16'",
+          "live_status": "46'",
           "score": "0-0",
           "result": "PENDING"
         },
@@ -212,8 +212,8 @@
           "match": "Hibernian vs St Mirren",
           "market": "Hibernian Win (1)",
           "odds": 1.82,
-          "live_status": "1'",
-          "score": "0-0",
+          "live_status": "HT",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -223,8 +223,8 @@
           "match": "St Johnstone vs Heart of Midlothian",
           "market": "Heart of Midlothian Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "HT",
+          "score": "0-0",
           "result": "PENDING"
         }
       ]
@@ -262,8 +262,8 @@
           "match": "Ipswich Town vs Chelsea",
           "market": "Chelsea Draw No Bet (2 DNB)",
           "odds": 1.55,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "24'",
+          "score": "0-0",
           "result": "PENDING"
         },
         {
@@ -301,8 +301,8 @@
           "match": "Fulham vs Arsenal",
           "market": "Arsenal Draw No Bet (2 DNB)",
           "odds": 1.6,
-          "live_status": "16'",
-          "score": "1-0",
+          "live_status": "51'",
+          "score": "1-2",
           "result": "PENDING"
         },
         {
@@ -312,7 +312,7 @@
           "match": "Manchester United vs Sunderland",
           "market": "Manchester United Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "16'",
+          "live_status": "51'",
           "score": "1-0",
           "result": "PENDING"
         },
@@ -334,8 +334,8 @@
           "match": "Estoril vs Alverca",
           "market": "Estoril Draw No Bet (1 DNB)",
           "odds": 1.95,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "22'",
+          "score": "1-0",
           "result": "PENDING"
         }
       ]
