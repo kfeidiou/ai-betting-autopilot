@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:51:58.802875+00:00",
+  "updated_at": "2026-12-30T08:04:54.179437+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -17,7 +17,7 @@
     },
     {
       "source": "BBC Sport",
-      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
       "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
       "published": "Tue, 29 Dec 2026 23:12:26 GMT"
     },
@@ -32,6 +32,12 @@
       "title": "'Be careful what you wish for' - Moyes warns fans",
       "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
       "published": "Tue, 29 Dec 2026 23:54:57 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
+      "published": "Wed, 30 Dec 2026 07:43:30 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,10 +58,16 @@
       "published": "Tue, 29 Dec 2026 22:31:51 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-      "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-      "published": "Tue, 29 Dec 2026 22:32:54 GMT"
+      "source": "SkySports | News",
+      "title": "'I wasn't playing that well' - Littler explains fiery moments in win over Dekker",
+      "summary": "Luke Littler says he was trying to fire himself up in the middle of his 4-1 win over Cor Dekker as he booked a place in the quarter-finals of the World Darts Championship.",
+      "published": "Wed, 30 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Smith cryptic on Australia future as rain prevents thrilling finish vs NZ",
+      "summary": "Steve Smith was cryptic about his Australia future as the third Test against New Zealand drifted to a draw in the Melbourne rain.",
+      "published": "Wed, 30 Dec 2026 07:30:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -89,21 +101,15 @@
     },
     {
       "source": "SkySports | News",
-      "title": "Cross and Greaves play out Ally Pally thriller!",
-      "summary": "Highlights from the fourth round of the World Darts Championship match between Beau Greaves and Rob Cross at Alexandra Palace.",
-      "published": "Tue, 29 Dec 2026 21:53:00 GMT"
+      "title": "Sky Cricket Podcast: What went wrong for England in second Test?",
+      "summary": "Nasser Hussain, Michael Atherton and Mark Wood join Ian Ward to look back on the final day of the second Test between South Africa and England at Centurion.",
+      "published": "Tue, 29 Dec 2026 15:25:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Stoke rise to second after win at Bristol City",
-      "summary": "Stoke strengthened their bid for automatic promotion from the Sky Bet Championship as second-half goals from Bae Jun-ho, Bosun Lawal and Justin Devenny earned a 3-0 victory over relegation candidates Bristol City at Ashton Gate.",
-      "published": "Tue, 29 Dec 2026 21:45:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Sheff Utd fight back to hold Derby",
-      "summary": "Ben Brereton Diaz dealt a blow to his former club Derby as Sheffield United fought back to earn a 2-2 draw at rain-lashed Pride Park.",
-      "published": "Tue, 29 Dec 2026 21:45:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+      "summary": "<p>The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president</p><p>“Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – <strong",
+      "published": "Wed, 30 Dec 2026 06:00:14 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -140,12 +146,6 @@
       "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
       "summary": "<ul><li><p>Defender acknowledges his comments were ‘a mistake’</p></li><li><p>‘I need to say sorry to the fans, sorry to the club’</p></li></ul><p>Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football b",
       "published": "Tue, 29 Dec 2026 13:30:54 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "David Squires on … football’s memorable moments and notable people from 2026",
-      "summary": "<p>Our cartoonist wraps up another year with a unique recap of the game’s key players and big stories</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/chaos-in-the-box-97817",
-      "published": "Tue, 29 Dec 2026 10:00:45 GMT"
     },
     {
       "source": "Football | The Guardian",

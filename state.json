@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-30T06:57:17.246077+00:00",
+    "last_refresh": "2026-12-30T08:04:54.178493+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 28,
+    "current_cycle": 29,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 212.4,
-    "available_cash": 202.4,
-    "active_stakes": 10.0,
+    "available_cash": 192.4,
+    "active_stakes": 20.0,
     "net_pnl": 112.4,
     "settled_roi_pct": 39.5,
     "goal_progress_pct": 42.5,
@@ -118,6 +118,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-56",
+      "code": "#S56-3012A",
+      "cycle": 29,
+      "eet_date": "2026-12-30",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.44,
+      "potential_return": 22.2,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-30T08:04:54.178493+00:00",
+      "rationale": "Constructed to adhere strictly to all festive congestion filters (RULE-36, RULE-40, RULE-41). Newcastle at 1.75 sits above the 1.50-1.70 festive home trap band, while Aberdeen (1 DNB) and Liverpool (2 DNB) are shielded by Draw No Bet protection against high-frequency holiday draw variance.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401879187",
+          "league": "Premier League",
+          "kickoff": "2026-12-30T19:30Z",
+          "match": "Newcastle United vs Nottingham Forest",
+          "market": "Newcastle United Win (1)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:sco.1:401878296",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-30T19:45Z",
+          "match": "Aberdeen vs Motherwell",
+          "market": "Aberdeen Draw No Bet (1 DNB)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879194",
+          "league": "Premier League",
+          "kickoff": "2026-12-30T20:15Z",
+          "match": "Aston Villa vs Liverpool",
+          "market": "Liverpool Draw No Bet (2 DNB)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-57",
+      "code": "#S57-3012B",
+      "cycle": 29,
+      "eet_date": "2026-12-30",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.52,
+      "potential_return": 42.6,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-30T08:04:54.178493+00:00",
+      "rationale": "High-yield 4-fold value accumulator targeting ~8.50 cumulative multiplier. Utilizes DNB shields for Premier League sides Brentford and Crystal Palace to comply with RULE-41 and RULE-36 festive draw protections, alongside Hibernian straight home win (1.82) and Heart of Midlothian DNB in Scottish Premiership fixtures.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401878730",
+          "league": "Premier League",
+          "kickoff": "2026-12-30T19:30Z",
+          "match": "Coventry City vs Brentford",
+          "market": "Brentford Draw No Bet (2 DNB)",
+          "odds": 1.72,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879193",
+          "league": "Premier League",
+          "kickoff": "2026-12-30T19:30Z",
+          "match": "Crystal Palace vs AFC Bournemouth",
+          "market": "Crystal Palace Draw No Bet (1 DNB)",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:sco.1:401878294",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-30T19:45Z",
+          "match": "Hibernian vs St Mirren",
+          "market": "Hibernian Win (1)",
+          "odds": 1.82,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:sco.1:401878291",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-30T19:45Z",
+          "match": "St Johnstone vs Heart of Midlothian",
+          "market": "Heart of Midlothian Draw No Bet (2 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-54",
       "code": "#S54-2912A",
