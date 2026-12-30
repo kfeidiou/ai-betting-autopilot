@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-30T20:39:23.756632+00:00",
+    "last_refresh": "2026-12-30T21:35:24.935343+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -13,14 +13,14 @@
     }
   },
   "metrics": {
-    "total_equity": 212.4,
+    "total_equity": 207.4,
     "available_cash": 192.4,
-    "active_stakes": 20.0,
-    "net_pnl": 112.4,
-    "settled_roi_pct": 39.5,
-    "goal_progress_pct": 42.5,
+    "active_stakes": 15.0,
+    "net_pnl": 107.4,
+    "settled_roi_pct": 36.4,
+    "goal_progress_pct": 41.5,
     "settled_wins": 12,
-    "settled_losses": 32,
+    "settled_losses": 33,
     "sprint_challenge": {
       "target_wins": 3,
       "window_size": 6,
@@ -127,9 +127,9 @@
       "stake": 5.0,
       "total_odds": 4.44,
       "potential_return": 22.2,
-      "status": "LIVE",
+      "status": "LOST",
       "locked": true,
-      "pnl": 0.0,
+      "pnl": -5.0,
       "created_at": "2026-12-30T08:04:54.178493+00:00",
       "rationale": "Constructed to adhere strictly to all festive congestion filters (RULE-36, RULE-40, RULE-41). Newcastle at 1.75 sits above the 1.50-1.70 festive home trap band, while Aberdeen (1 DNB) and Liverpool (2 DNB) are shielded by Draw No Bet protection against high-frequency holiday draw variance.",
       "legs": [
@@ -140,9 +140,9 @@
           "match": "Newcastle United vs Nottingham Forest",
           "market": "Newcastle United Win (1)",
           "odds": 1.75,
-          "live_status": "50'",
-          "score": "2-1",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-2",
+          "result": "LOST"
         },
         {
           "fixture_id": "espn:sco.1:401878296",
@@ -151,7 +151,7 @@
           "match": "Aberdeen vs Motherwell",
           "market": "Aberdeen Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "HT",
+          "live_status": "90'+1'",
           "score": "1-1",
           "result": "PENDING"
         },
@@ -162,11 +162,17 @@
           "match": "Aston Villa vs Liverpool",
           "market": "Liverpool Draw No Bet (2 DNB)",
           "odds": 1.75,
-          "live_status": "23'",
-          "score": "1-0",
+          "live_status": "55'",
+          "score": "2-1",
           "result": "PENDING"
         }
-      ]
+      ],
+      "autopsy_done": true,
+      "post_match_autopsy": {
+        "analyzed_at": "2026-12-30T21:35:33.473871+00:00",
+        "root_cause": "Newcastle United failed to secure victory at home against Nottingham Forest, drawing 2-2 despite being priced at 1.75. Heavy festive fixture congestion combined with defensive vulnerabilities allowed Nottingham Forest to exploit transition moments and salvage a draw, exposing the fragility of straight 1X2 home win selections during high-intensity holiday turnarounds.",
+        "lesson_learned": "Straight 1X2 home win picks on mid-tier or upper-mid-tier Premier League sides priced below 1.80 during heavy festive fixture congestion carry excessive draw and upset risk due to squad fatigue and defensive lapses. All such selections must incorporate Draw No Bet (DNB) or Double Chance protection."
+      }
     },
     {
       "id": "SLIP-57",
@@ -190,9 +196,9 @@
           "match": "Coventry City vs Brentford",
           "market": "Brentford Draw No Bet (2 DNB)",
           "odds": 1.72,
-          "live_status": "49'",
-          "score": "1-2",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "1-3",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401879193",
@@ -201,9 +207,9 @@
           "match": "Crystal Palace vs AFC Bournemouth",
           "market": "Crystal Palace Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "46'",
-          "score": "0-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "0-2",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:sco.1:401878294",
@@ -212,7 +218,7 @@
           "match": "Hibernian vs St Mirren",
           "market": "Hibernian Win (1)",
           "odds": 1.82,
-          "live_status": "HT",
+          "live_status": "90'+3'",
           "score": "1-0",
           "result": "PENDING"
         },
@@ -223,7 +229,7 @@
           "match": "St Johnstone vs Heart of Midlothian",
           "market": "Heart of Midlothian Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "HT",
+          "live_status": "90'",
           "score": "0-0",
           "result": "PENDING"
         }
@@ -262,8 +268,8 @@
           "match": "Ipswich Town vs Chelsea",
           "market": "Chelsea Draw No Bet (2 DNB)",
           "odds": 1.55,
-          "live_status": "24'",
-          "score": "0-0",
+          "live_status": "63'",
+          "score": "0-2",
           "result": "PENDING"
         },
         {
@@ -301,9 +307,9 @@
           "match": "Fulham vs Arsenal",
           "market": "Arsenal Draw No Bet (2 DNB)",
           "odds": 1.6,
-          "live_status": "51'",
+          "live_status": "FT",
           "score": "1-2",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.1:401879188",
@@ -312,9 +318,9 @@
           "match": "Manchester United vs Sunderland",
           "market": "Manchester United Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "51'",
-          "score": "1-0",
-          "result": "PENDING"
+          "live_status": "FT",
+          "score": "2-0",
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.2:401879673",
@@ -334,7 +340,7 @@
           "match": "Estoril vs Alverca",
           "market": "Estoril Draw No Bet (1 DNB)",
           "odds": 1.95,
-          "live_status": "22'",
+          "live_status": "61'",
           "score": "1-0",
           "result": "PENDING"
         }
@@ -3137,9 +3143,24 @@
       "origin": "AUTO-LEARNED",
       "trigger_slip": "SLIP-51",
       "created_at": "2026-12-27T21:28:35.520903+00:00"
+    },
+    {
+      "id": "RULE-42",
+      "title": "Festive Sub-1.80 Premier League Home Favorite DNB Shield",
+      "desc": "Do not select straight 1X2 home win (1) picks priced under 1.80 in Premier League fixtures during heavy December/January festive fixture congestion; mandate Draw No Bet (DNB) or Double Chance protection to hedge against fatigue-induced defensive errors and high-frequency holiday draws.",
+      "origin": "AUTO-LEARNED",
+      "trigger_slip": "SLIP-56",
+      "created_at": "2026-12-30T21:35:33.473871+00:00"
     }
   ],
   "evolution_log": [
+    {
+      "timestamp": "2026-12-30T21:35:33.473871+00:00",
+      "trigger_slip": "SLIP-56",
+      "root_cause": "Newcastle United failed to secure victory at home against Nottingham Forest, drawing 2-2 despite being priced at 1.75. Heavy festive fixture congestion combined with defensive vulnerabilities allowed Nottingham Forest to exploit transition moments and salvage a draw, exposing the fragility of straight 1X2 home win selections during high-intensity holiday turnarounds.",
+      "lesson_learned": "Straight 1X2 home win picks on mid-tier or upper-mid-tier Premier League sides priced below 1.80 during heavy festive fixture congestion carry excessive draw and upset risk due to squad fatigue and defensive lapses. All such selections must incorporate Draw No Bet (DNB) or Double Chance protection.",
+      "rule_added": "RULE-42"
+    },
     {
       "timestamp": "2026-12-29T21:36:05.827341+00:00",
       "trigger_slip": "SLIP-53",
