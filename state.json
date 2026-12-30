@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-30T08:04:54.178493+00:00",
+    "last_refresh": "2026-12-30T09:45:41.534543+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -140,7 +140,7 @@
           "match": "Newcastle United vs Nottingham Forest",
           "market": "Newcastle United Win (1)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -151,7 +151,7 @@
           "match": "Aberdeen vs Motherwell",
           "market": "Aberdeen Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -162,7 +162,7 @@
           "match": "Aston Villa vs Liverpool",
           "market": "Liverpool Draw No Bet (2 DNB)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -190,7 +190,7 @@
           "match": "Coventry City vs Brentford",
           "market": "Brentford Draw No Bet (2 DNB)",
           "odds": 1.72,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -201,7 +201,7 @@
           "match": "Crystal Palace vs AFC Bournemouth",
           "market": "Crystal Palace Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -212,7 +212,7 @@
           "match": "Hibernian vs St Mirren",
           "market": "Hibernian Win (1)",
           "odds": 1.82,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -223,7 +223,7 @@
           "match": "St Johnstone vs Heart of Midlothian",
           "market": "Heart of Midlothian Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
