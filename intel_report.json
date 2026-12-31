@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:46:50.955742+00:00",
+  "updated_at": "2026-12-31T16:43:50.785628+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -9,6 +9,18 @@
     "ESPN Public Soccer Scoreboard API"
   ],
   "news_headlines": [
+    {
+      "source": "BBC Sport",
+      "title": "Real Madrid agree to sign Gabriel on three-year deal",
+      "summary": "Real Madrid agree to sign Manchester United's highly rated striker JJ Gabriel on a three-year contract.",
+      "published": "Thu, 31 Dec 2026 16:28:02 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Farke signs new Leeds deal until 2029",
+      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "published": "Thu, 31 Dec 2026 13:59:50 GMT"
+    },
     {
       "source": "BBC Sport",
       "title": "Man Utd have clicked under Pochettino - Mainoo",
@@ -23,9 +35,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
-      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-      "published": "Thu, 31 Dec 2026 00:58:09 GMT"
+      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+      "published": "Thu, 31 Dec 2026 08:05:56 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,27 +47,33 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-      "published": "Thu, 31 Dec 2026 08:05:56 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Maguire penalty award at Arsenal was incorrect - panel",
       "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
       "published": "Thu, 31 Dec 2026 10:02:13 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "published": "Thu, 31 Dec 2026 00:08:49 GMT"
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "published": "Thu, 31 Dec 2026 15:32:45 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
-      "published": "Wed, 30 Dec 2026 23:56:42 GMT"
+      "source": "SkySports | News",
+      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+      "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
+      "published": "Thu, 31 Dec 2026 16:14:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Everton latest: Moyes keen to get January business done early",
+      "summary": "",
+      "published": "Thu, 31 Dec 2026 14:10:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Farke signs new Leeds contract",
+      "summary": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
+      "published": "Thu, 31 Dec 2026 14:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -88,22 +106,76 @@
       "published": "Thu, 31 Dec 2026 10:13:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Why wide-open draw will create surprise World Championship finalist",
-      "summary": "While Luke Littler and Luke Humphries remain on course to meet in the semi-finals of the World Darts Championship, the other half of the draw has been turned on its head.",
-      "published": "Thu, 31 Dec 2026 08:10:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Key transfer questions Man United must answer this January",
+      "summary": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a risk, what do Man United need?",
+      "published": "Thu, 31 Dec 2026 10:25:14 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
-      "summary": "Dundee's goalkeeper Owen Goodman was dismissed after this drop-ball incident in the game against Rangers.",
-      "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "After a frustrating year, Man United finally have reason for hope in 2027",
+      "summary": "Manchester United's second straight Premier League win suggests the bumps in the road might be flattening out.",
+      "published": "Thu, 31 Dec 2026 10:25:14 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-      "summary": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
-      "published": "Thu, 31 Dec 2026 09:25:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Sources: Real Madrid and Man United agree deal for JJ Gabriel",
+      "summary": "Real Madrid and Manchester United have agreed a deal for JJ Gabriel, sources have told ESPN.",
+      "published": "Thu, 31 Dec 2026 11:10:07 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
+      "summary": "Erling Haaland has revealed that he met David Beckham and presented him with a Manchester City shirt -- but that it wasn't welcomed by the Manchester United legend.",
+      "published": "Thu, 31 Dec 2026 11:10:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
+      "published": "Thu, 31 Dec 2026 11:10:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "United wrongly given penalty at Arsenal after 'exaggerated fall,' panel rules",
+      "summary": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled.",
+      "published": "Thu, 31 Dec 2026 11:10:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Arsenal wonderkid Dowman celebrates 17th birthday with first pro deal",
+      "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Arsenal, the club have confirmed.",
+      "published": "Thu, 31 Dec 2026 11:10:08 EST"
+    },
+    {
+      "source": "www.espn.com - SOCCER",
+      "title": "Wrexham's Parkinson to join Fergie, Guardiola, Mourinho, Klopp in LMA 1,000 Club",
+      "summary": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+      "published": "Thu, 31 Dec 2026 11:10:07 EST"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Aston Villa launch appeal against Tyrone Mings’s red card in Liverpool game",
+      "summary": "<ul><li><p>Defender sent off for foul on Alexis Mac Allister in 5-2 loss</p></li><li><p>Unai Emery unhappy with perceived VAR inconsistencies </p></li></ul><p>Aston Villa have appealed to the Football Association against Tyrone Mings’s red card that triggered <a href=\"https://www.theguardian.com/football/2026/dec/30/as",
+      "published": "Thu, 31 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+      "summary": "<p>England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on</p><p>It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a",
+      "published": "Thu, 31 Dec 2026 13:38:59 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "January transfer window 2027: what every Women’s Super League club wants",
+      "summary": "<p>From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues\">All the deals from the world’s top six leagues</a><",
+      "published": "Thu, 31 Dec 2026 11:25:48 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+      "summary": "<p>Since arriving in Yorkshire, the former Everton striker has found form and fitness while resurrecting his career</p><p>Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago no",
+      "published": "Thu, 31 Dec 2026 14:06:04 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,9 +185,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "January transfer window 2027: what every Women’s Super League club wants",
-      "summary": "<p>From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues\">All the deals from the world’s top six leagues</a><",
-      "published": "Thu, 31 Dec 2026 11:25:48 GMT"
+      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+      "summary": "<ul><li><p>Dowman signs first professional deal on 17th birthday</p></li><li><p>He says his ambition is ‘making history with the team’</p></li></ul><p>Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploi",
+      "published": "Thu, 31 Dec 2026 13:13:57 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -128,30 +200,6 @@
       "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
       "summary": "<ul><li><p>Reasons cited include stadiums and training pitches</p></li><li><p>Women’s team get £1m a year from John Coates and club</p></li></ul><p>Stoke City say their women’s team will not apply for promotion to Women’s Super League 2, despite sitting third in tier three at the halfway stage of the season.</p><p>Step",
       "published": "Thu, 31 Dec 2026 09:24:54 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
-      "summary": "<p>Test your recall of memorable goals (and near misses) with our picture quiz</p> <a href=\"https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz\">Continue reading...</a>",
-      "published": "Thu, 31 Dec 2026 08:00:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
-      "summary": "<ul><li><p>Forward breaks deadlock in 2-0 win over Sunderland</p></li><li><p>Pochettino insists wins will not alter transfer policy</p></li></ul><p>Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s <a href=\"https://www.theguardian.com/footba",
-      "published": "Wed, 30 Dec 2026 23:54:39 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-      "summary": "<p>On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. <a href=\"https://www.theguardian.com/football/2025/aug/15/liverpool-bournemouth-premier-league-match-report\">Liverpool won 4-2 that August night</a>. Andon",
-      "published": "Wed, 30 Dec 2026 22:25:11 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
-      "summary": "<p>The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season.</p><p>In many ways this 2-1 defeat of Fulham was a statement perform",
-      "published": "Wed, 30 Dec 2026 21:47:14 GMT"
     }
   ],
   "verified_fixtures": [
