@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:11:05.377431+00:00",
+  "updated_at": "2026-12-31T12:46:50.955742+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,21 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
-      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-      "published": "Thu, 31 Dec 2026 00:58:09 GMT"
+      "title": "Man Utd have clicked under Pochettino - Mainoo",
+      "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+      "published": "Thu, 31 Dec 2026 12:00:37 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "published": "Thu, 31 Dec 2026 00:08:49 GMT"
+      "title": "Arsenal's Dowman signs first professional contract",
+      "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+      "published": "Thu, 31 Dec 2026 12:01:21 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
+      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "published": "Thu, 31 Dec 2026 00:58:09 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,9 +41,15 @@
     },
     {
       "source": "BBC Sport",
-      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-      "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-      "published": "Wed, 30 Dec 2026 23:45:38 GMT"
+      "title": "Maguire penalty award at Arsenal was incorrect - panel",
+      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+      "published": "Thu, 31 Dec 2026 10:02:13 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "published": "Thu, 31 Dec 2026 00:08:49 GMT"
     },
     {
       "source": "BBC Sport",
@@ -46,82 +58,76 @@
       "published": "Wed, 30 Dec 2026 23:56:42 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "published": "Thu, 31 Dec 2026 00:09:06 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
-      "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
-      "published": "Thu, 31 Dec 2026 00:06:24 GMT"
+      "source": "SkySports | News",
+      "title": "Dowman signs first professional Arsenal contract after turning 17",
+      "summary": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
+      "published": "Thu, 31 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Archer out? Spinner in? How might England attack look in final Test?",
-      "summary": "Could England really drop Jofra Archer for the Cape Town Test?",
-      "published": "Thu, 31 Dec 2026 07:00:00 GMT"
+      "title": "Dev's Digest: Team of the Season race heats up",
+      "summary": "The race to feature in the British South Asians in Football Team of the Season is heating up at the halfway stage of the campaign.",
+      "published": "Thu, 31 Dec 2026 12:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Littler expecting 'absolute best' from Cross in quarter-final clash",
-      "summary": "Luke Littler says he is expecting \"the absolute best\" from Rob Cross in their quarter-final showdown at the World Darts Championship.",
-      "published": "Thu, 31 Dec 2026 07:00:00 GMT"
+      "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
+      "summary": "Jamie Carragher says he is still worried about Liverpool despite their <a href=\"https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614\">5-2 comeback win at Aston Villa</a>.",
+      "published": "Thu, 31 Dec 2026 09:10:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Who has qualified for Premier League Darts and who's in contention?",
-      "summary": "World No 1 and defending champion Luke Littler will headline this year's Premier League Darts alongside Luke Humphries, but who will join them?",
-      "published": "Thu, 31 Dec 2026 08:00:00 GMT"
+      "title": "Williams gets lucrative contract boost from first Pro Bowl selection",
+      "summary": "The San Francisco 49ers had a league-high 10 players picked for the Pro Bowl and Chicago quarterback Caleb Williams got a lucrative reward with his first selection as one of four Bears honoured on Wednesday.",
+      "published": "Thu, 31 Dec 2026 08:40:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
-      "summary": "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
-      "published": "Wed, 30 Dec 2026 21:35:00 GMT"
+      "title": "'Beautiful!' - Stokes hits his first half-century in Big Bash",
+      "summary": "Ben Stokes hit his first half-century in the BBL during the Adelaide Strikers match against the Melbourne Stars.",
+      "published": "Thu, 31 Dec 2026 10:13:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Australia coach urges Smith to play on - and says Lyon 'in plans' for India",
-      "summary": "Australia coach Andrew McDonald has urged Steve Smith to play on after rumours that the batting great is considering retiring.",
-      "published": "Thu, 31 Dec 2026 07:20:00 GMT"
+      "title": "Why wide-open draw will create surprise World Championship finalist",
+      "summary": "While Luke Littler and Luke Humphries remain on course to meet in the semi-finals of the World Darts Championship, the other half of the draw has been turned on its head.",
+      "published": "Thu, 31 Dec 2026 08:10:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "What a way to end 2026! Joyce beats Chisnall in Ally Pally THRILLER!",
-      "summary": "Highlights of Ryan Joyce against Dave Chisnall in a thriller at Ally Pally!",
-      "published": "Wed, 30 Dec 2026 23:52:00 GMT"
+      "title": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
+      "summary": "Dundee's goalkeeper Owen Goodman was dismissed after this drop-ball incident in the game against Rangers.",
+      "published": "Thu, 31 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Hits and misses: Rashford emerges as Poch's main man",
-      "summary": "",
-      "published": "Wed, 30 Dec 2026 23:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
-      "summary": "Hearts goalkeeper Beau Reus made a late penalty save to deny St Johnstone's Josh Campbell in a 0-0 draw at McDiarmid Park.",
-      "published": "Wed, 30 Dec 2026 21:35:00 GMT"
+      "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
+      "summary": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
+      "published": "Thu, 31 Dec 2026 09:25:00 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "January transfer window 2027: what every Premier League club wants",
-      "summary": "<p>A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go</p><p>It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances ",
+      "summary": "<p>A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\">Transfer window: all the deals from Europe’s",
       "published": "Thu, 31 Dec 2026 07:00:46 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-      "summary": "<p>On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. <a href=\"https://www.theguardian.com/football/2025/aug/15/liverpool-bournemouth-premier-league-match-report\">Liverpool won 4-2 that August night</a>. Andon",
-      "published": "Wed, 30 Dec 2026 22:25:11 GMT"
+      "title": "January transfer window 2027: what every Women’s Super League club wants",
+      "summary": "<p>From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues\">All the deals from the world’s top six leagues</a><",
+      "published": "Thu, 31 Dec 2026 11:25:48 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
-      "summary": "<ul><li><p>Forward breaks deadlock in 2-0 win over Sunderland</p></li><li><p>Pochettino insists wins will not alter transfer policy</p></li></ul><p>Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s <a href=\"https://www.theguardian.com/footba",
-      "published": "Wed, 30 Dec 2026 23:54:39 GMT"
+      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+      "summary": "<p>Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive</p><p>At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly grown distant as Marco Rose’s si",
+      "published": "Thu, 31 Dec 2026 11:38:47 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+      "summary": "<ul><li><p>Reasons cited include stadiums and training pitches</p></li><li><p>Women’s team get £1m a year from John Coates and club</p></li></ul><p>Stoke City say their women’s team will not apply for promotion to Women’s Super League 2, despite sitting third in tier three at the halfway stage of the season.</p><p>Step",
+      "published": "Thu, 31 Dec 2026 09:24:54 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -131,27 +137,21 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "summary": "<ul><li><p>Forward breaks deadlock in 2-0 win over Sunderland</p></li><li><p>Pochettino insists wins will not alter transfer policy</p></li></ul><p>Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s <a href=\"https://www.theguardian.com/footba",
+      "published": "Wed, 30 Dec 2026 23:54:39 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+      "summary": "<p>On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. <a href=\"https://www.theguardian.com/football/2025/aug/15/liverpool-bournemouth-premier-league-match-report\">Liverpool won 4-2 that August night</a>. Andon",
+      "published": "Wed, 30 Dec 2026 22:25:11 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
       "summary": "<p>The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season.</p><p>In many ways this 2-1 defeat of Fulham was a statement perform",
       "published": "Wed, 30 Dec 2026 21:47:14 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-      "summary": "<p>Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League.</p><p>Ten days – and two league matches – after the <a href=",
-      "published": "Wed, 30 Dec 2026 22:23:23 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
-      "summary": "<p>Weather reports warned of impending snow and ice in the north-east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late.</p><p>Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander. They had seriously",
-      "published": "Wed, 30 Dec 2026 21:48:05 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
-      "summary": "<p>Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat by a resurgent Bournemouth sucked the wind out of their sails.</p><p>Marco Rose’s side were good value for their first victory in eight matches in all competitions after missing a hatful of chances in the first half b",
-      "published": "Wed, 30 Dec 2026 22:01:00 GMT"
     }
   ],
   "verified_fixtures": [
