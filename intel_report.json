@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:46:00.698274+00:00",
+  "updated_at": "2026-12-31T04:51:45.039527+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -53,9 +53,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "published": "Thu, 31 Dec 2026 00:08:49 GMT"
+      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "published": "Thu, 31 Dec 2026 00:58:09 GMT"
     },
     {
       "source": "SkySports | News",
@@ -104,54 +104,6 @@
       "title": "Norris, Bairstow feature on King's New Year's Honours list",
       "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list. &#160;&#160;",
       "published": "Wed, 30 Dec 2026 22:30:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "After a frustrating year, Man United finally have reason for hope in 2027",
-      "summary": "Manchester United's 2026 has been full of ups and downs, but their second straight Premier League win suggests the bumps in the road might be flattening out.",
-      "published": "Wed, 30 Dec 2026 18:52:30 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Pochettino: Man United still need signings despite easing relegation fears",
-      "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
-      "published": "Wed, 30 Dec 2026 19:09:14 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa",
-      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-      "published": "Wed, 30 Dec 2026 19:09:14 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Arsenal extend lead, Raya's brilliant throw helps to beat Fulham",
-      "summary": "Arsenal defeated Fulham 2-1 on Wednesday night at Craven Cottage to extend their lead at the top of the Premier League to six points.",
-      "published": "Wed, 30 Dec 2026 19:09:14 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
-      "summary": "Fire and rescue services have recovered the body of Santos goalkeeper Diógenes, who went missing following a boating accident on Tuesday that also killed his mother and infant son.",
-      "published": "Wed, 30 Dec 2026 19:09:14 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Inter Miami lands Elías Baez in $1.5M deal; Atlanta United gets Yannick Bright",
-      "summary": "Inter Miami signed Argentine defender Elías Baez from Atlanta United and sent midfielder Yannick Bright to Atlanta in a separate move.",
-      "published": "Wed, 30 Dec 2026 19:09:14 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Alonso praises 'massive impact' of Rogers at Chelsea",
-      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
-      "published": "Wed, 30 Dec 2026 19:09:14 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "LA Galaxy axe GM Kuntz after external review of struggling MLS club",
-      "summary": "The LA Galaxy has announced the findings of a third-party audit of the club's soccer operations, with Will Kuntz exiting his role as general manager.",
-      "published": "Wed, 30 Dec 2026 19:09:14 EST"
     },
     {
       "source": "Football | The Guardian",
