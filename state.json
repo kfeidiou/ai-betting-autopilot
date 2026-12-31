@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2026-12-31T08:11:05.376530+00:00",
+    "last_refresh": "2026-12-31T09:46:31.079511+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -152,7 +152,7 @@
           "match": "Leeds United vs Everton",
           "market": "Leeds United Draw No Bet (1 DNB)",
           "odds": 1.55,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -163,7 +163,7 @@
           "match": "Middlesbrough vs Preston North End",
           "market": "Middlesbrough Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -174,7 +174,7 @@
           "match": "Southampton vs Cardiff City",
           "market": "Southampton Draw No Bet (1 DNB)",
           "odds": 1.7,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -202,7 +202,7 @@
           "match": "Millwall vs Wolverhampton Wanderers",
           "market": "Millwall Draw No Bet (1 DNB)",
           "odds": 1.72,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -213,7 +213,7 @@
           "match": "Birmingham City vs Portsmouth",
           "market": "Birmingham City Draw No Bet (1 DNB)",
           "odds": 1.65,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -224,7 +224,7 @@
           "match": "Norwich City vs Lincoln City",
           "market": "Norwich City Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -235,7 +235,7 @@
           "match": "Swansea City vs Charlton Athletic",
           "market": "Swansea City Draw No Bet (1 DNB)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
