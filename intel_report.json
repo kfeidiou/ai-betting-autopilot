@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:51:45.039527+00:00",
+  "updated_at": "2026-12-31T08:11:05.377431+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,57 +11,81 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Liverpool score five as they fight back to beat 10-man Villa",
-      "summary": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is  sent off in the first half.",
-      "published": "Wed, 30 Dec 2026 23:10:31 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Man Utd beat Sunderland to earn consecutive wins",
-      "summary": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
-      "published": "Wed, 30 Dec 2026 22:28:36 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
-      "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
-      "published": "Wed, 30 Dec 2026 22:28:49 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
-      "summary": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
-      "published": "Wed, 30 Dec 2026 22:42:19 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-      "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
-      "published": "Wed, 30 Dec 2026 22:36:52 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Brentford get back to winning ways after beating Coventry",
-      "summary": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
-      "published": "Wed, 30 Dec 2026 22:28:43 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-      "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
-      "published": "Wed, 30 Dec 2026 22:33:08 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "A sliding doors moment - so will the real Liverpool now stand up?",
       "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
       "published": "Thu, 31 Dec 2026 00:58:09 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "published": "Thu, 31 Dec 2026 00:08:49 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+      "published": "Thu, 31 Dec 2026 07:56:20 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+      "published": "Thu, 31 Dec 2026 08:05:56 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+      "published": "Wed, 30 Dec 2026 23:45:38 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+      "published": "Wed, 30 Dec 2026 23:56:42 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "published": "Thu, 31 Dec 2026 00:09:06 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+      "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+      "published": "Thu, 31 Dec 2026 00:06:24 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Archer out? Spinner in? How might England attack look in final Test?",
+      "summary": "Could England really drop Jofra Archer for the Cape Town Test?",
+      "published": "Thu, 31 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Littler expecting 'absolute best' from Cross in quarter-final clash",
+      "summary": "Luke Littler says he is expecting \"the absolute best\" from Rob Cross in their quarter-final showdown at the World Darts Championship.",
+      "published": "Thu, 31 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Who has qualified for Premier League Darts and who's in contention?",
+      "summary": "World No 1 and defending champion Luke Littler will headline this year's Premier League Darts alongside Luke Humphries, but who will join them?",
+      "published": "Thu, 31 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "SkySports | News",
       "title": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
       "summary": "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
       "published": "Wed, 30 Dec 2026 21:35:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Australia coach urges Smith to play on - and says Lyon 'in plans' for India",
+      "summary": "Australia coach Andrew McDonald has urged Steve Smith to play on after rumours that the batting great is considering retiring.",
+      "published": "Thu, 31 Dec 2026 07:20:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -73,7 +97,7 @@
       "source": "SkySports | News",
       "title": "Hits and misses: Rashford emerges as Poch's main man",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 23:00:00 GMT"
+      "published": "Wed, 30 Dec 2026 23:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -82,28 +106,10 @@
       "published": "Wed, 30 Dec 2026 21:35:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Kilmarnock 2-1 Falkirk",
-      "summary": "Watch Premiership highlights from Scottish Premiership match between Kilmarnock and Falkirk",
-      "published": "Thu, 31 Dec 2026 00:21:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Aberdeen 1-1 Motherwell",
-      "summary": "Watch the highlights from the Scottish Premiership match between Aberdeen and Motherwell.",
-      "published": "Thu, 31 Dec 2026 00:10:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Kilmarnock off the bottom as Hugill's double sees off Falkirk",
-      "summary": "Joe Hugill struck twice to lift Kilmarnock off the foot of the Scottish Premiership table with a 2-1 victory over Falkirk at Rugby Park.",
-      "published": "Wed, 30 Dec 2026 21:35:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Norris, Bairstow feature on King's New Year's Honours list",
-      "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list. &#160;&#160;",
-      "published": "Wed, 30 Dec 2026 22:30:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "summary": "<p>A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go</p><p>It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances ",
+      "published": "Thu, 31 Dec 2026 07:00:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -113,9 +119,15 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-      "summary": "<p>Manchester United are up to 15th after registering a second consecutive league win for the first time this season. Their hero again was Marcus Rashford who, after striking on Sunday in the <a href=\"https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report\">2-0 v",
-      "published": "Wed, 30 Dec 2026 22:03:33 GMT"
+      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "summary": "<ul><li><p>Forward breaks deadlock in 2-0 win over Sunderland</p></li><li><p>Pochettino insists wins will not alter transfer policy</p></li></ul><p>Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s <a href=\"https://www.theguardian.com/footba",
+      "published": "Wed, 30 Dec 2026 23:54:39 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
+      "summary": "<p>Test your recall of memorable goals (and near misses) with our picture quiz</p> <a href=\"https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz\">Continue reading...</a>",
+      "published": "Thu, 31 Dec 2026 08:00:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,21 +149,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
-      "summary": "<ul><li><p>Leaders win 3-0 at Ibrox after Owen Goodman sent off</p></li><li><p>Durán double helps Celtic edge out Dundee United</p></li></ul><p>Relentless <strong>Rangers</strong> warmed up for Sunday’s top-of-the-table clash with Celtic by sweeping aside 10-man <strong>Dundee</strong> 3-0 at Ibrox.</p><p>Owen Goodman,",
-      "published": "Wed, 30 Dec 2026 22:29:47 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
       "summary": "<p>Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat by a resurgent Bournemouth sucked the wind out of their sails.</p><p>Marco Rose’s side were good value for their first victory in eight matches in all competitions after missing a hatful of chances in the first half b",
       "published": "Wed, 30 Dec 2026 22:01:00 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
-      "summary": "<p>Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification.</p><p>The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the refere",
-      "published": "Wed, 30 Dec 2026 21:58:37 GMT"
     }
   ],
   "verified_fixtures": [

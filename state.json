@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2026-12-31T06:58:51.271418+00:00",
+    "last_refresh": "2026-12-31T08:11:05.376530+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 29,
+    "current_cycle": 30,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 256.05,
-    "available_cash": 256.05,
-    "active_stakes": 0,
+    "available_cash": 246.05,
+    "active_stakes": 10.0,
     "net_pnl": 156.05,
     "settled_roi_pct": 54.4,
     "goal_progress_pct": 51.2,
@@ -130,6 +130,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-58",
+      "code": "#S58-3112A",
+      "cycle": 30,
+      "eet_date": "2026-12-31",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.27,
+      "potential_return": 21.35,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-31T08:11:05.376530+00:00",
+      "rationale": "Compliance with RULE-01, RULE-13, RULE-16, RULE-27, and RULE-42. Selecting 3 distinct EFL Championship and Premier League fixtures. Note that under RULE-42, Premier League home favorites priced under 1.80 require DNB protection during festive congestion; thus Leeds United vs Everton utilizes Draw No Bet. In the Championship, second-tier parity rules (RULE-27) require DNB or Double Chance / careful market selection, so we select Middlesbrough Draw No Bet and Southampton Draw No Bet to maintain a combined core odds target around ~4.50.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401879182",
+          "league": "Premier League",
+          "kickoff": "2027-01-01T20:00Z",
+          "match": "Leeds United vs Everton",
+          "market": "Leeds United Draw No Bet (1 DNB)",
+          "odds": 1.55,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879661",
+          "league": "EFL Championship",
+          "kickoff": "2027-01-01T15:00Z",
+          "match": "Middlesbrough vs Preston North End",
+          "market": "Middlesbrough Draw No Bet (1 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879658",
+          "league": "EFL Championship",
+          "kickoff": "2027-01-01T15:00Z",
+          "match": "Southampton vs Cardiff City",
+          "market": "Southampton Draw No Bet (1 DNB)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-59",
+      "code": "#S59-3112B",
+      "cycle": 30,
+      "eet_date": "2026-12-31",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.34,
+      "potential_return": 41.7,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2026-12-31T08:11:05.376530+00:00",
+      "rationale": "Compliance with RULE-01, RULE-13, RULE-16, and RULE-27. Selecting 4 distinct EFL Championship fixtures with zero overlap from Slip 1. Using Draw No Bet (DNB) markets on home/away fixtures across high-parity Championship matches to satisfy second-tier governance shields while building combined odds between 7.50 and 9.20.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.2:401879660",
+          "league": "EFL Championship",
+          "kickoff": "2027-01-01T12:30Z",
+          "match": "Millwall vs Wolverhampton Wanderers",
+          "market": "Millwall Draw No Bet (1 DNB)",
+          "odds": 1.72,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879665",
+          "league": "EFL Championship",
+          "kickoff": "2027-01-01T15:00Z",
+          "match": "Birmingham City vs Portsmouth",
+          "market": "Birmingham City Draw No Bet (1 DNB)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879659",
+          "league": "EFL Championship",
+          "kickoff": "2027-01-01T15:00Z",
+          "match": "Norwich City vs Lincoln City",
+          "market": "Norwich City Draw No Bet (1 DNB)",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.2:401879657",
+          "league": "EFL Championship",
+          "kickoff": "2027-01-01T15:00Z",
+          "match": "Swansea City vs Charlton Athletic",
+          "market": "Swansea City Draw No Bet (1 DNB)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-56",
       "code": "#S56-3012A",
