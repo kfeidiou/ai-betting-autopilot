@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:39:17.346741+00:00",
+  "updated_at": "2026-12-31T00:46:00.698274+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,148 +11,340 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-      "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
-      "published": "Wed, 30 Dec 2026 20:08:01 GMT"
+      "title": "Liverpool score five as they fight back to beat 10-man Villa",
+      "summary": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is  sent off in the first half.",
+      "published": "Wed, 30 Dec 2026 23:10:31 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Bristol City appoint Oxford's Ramsey as head coach",
-      "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-      "published": "Wed, 30 Dec 2026 17:00:58 GMT"
+      "title": "Man Utd beat Sunderland to earn consecutive wins",
+      "summary": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
+      "published": "Wed, 30 Dec 2026 22:28:36 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-      "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
-      "published": "Wed, 30 Dec 2026 07:43:30 GMT"
+      "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+      "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+      "published": "Wed, 30 Dec 2026 22:28:49 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "How a South African teenager ended up playing with England's 1966 winners",
-      "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-      "published": "Wed, 30 Dec 2026 11:16:57 GMT"
+      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+      "summary": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+      "published": "Wed, 30 Dec 2026 22:42:19 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Santos goalkeeper and baby son die in speedboat accident",
-      "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-      "published": "Wed, 30 Dec 2026 08:23:09 GMT"
+      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+      "published": "Wed, 30 Dec 2026 22:36:52 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Freedman leaves role amid Premier League return links",
-      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-      "published": "Wed, 30 Dec 2026 11:47:56 GMT"
+      "title": "Brentford get back to winning ways after beating Coventry",
+      "summary": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+      "published": "Wed, 30 Dec 2026 22:28:43 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'Be careful what you wish for' - Moyes warns fans",
-      "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-      "published": "Tue, 29 Dec 2026 23:54:57 GMT"
+      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+      "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+      "published": "Wed, 30 Dec 2026 22:33:08 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Five-star Leeds thrash Hull to move into top four",
-      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
-      "published": "Tue, 29 Dec 2026 22:29:08 GMT"
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "published": "Thu, 31 Dec 2026 00:08:49 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Tzolis gives Arsenal lead at Fulham LIVE!",
+      "title": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
+      "summary": "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
+      "published": "Wed, 30 Dec 2026 21:35:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "What a way to end 2026! Joyce beats Chisnall in Ally Pally THRILLER!",
+      "summary": "Highlights of Ryan Joyce against Dave Chisnall in a thriller at Ally Pally!",
+      "published": "Wed, 30 Dec 2026 23:52:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hits and misses: Rashford emerges as Poch's main man",
       "summary": "",
-      "published": "Wed, 30 Dec 2026 17:30:00 GMT"
+      "published": "Tue, 29 Dec 2026 23:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Smith beats Bunting with Humphries to come LIVE!",
-      "summary": "",
-      "published": "Wed, 30 Dec 2026 18:40:00 GMT"
+      "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
+      "summary": "Hearts goalkeeper Beau Reus made a late penalty save to deny St Johnstone's Josh Campbell in a 0-0 draw at McDiarmid Park.",
+      "published": "Wed, 30 Dec 2026 21:35:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Bristol City appoint Ramsey as head coach",
-      "summary": "Oxford United boss and former Wales captain Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
-      "published": "Wed, 30 Dec 2026 17:00:00 GMT"
+      "title": "Kilmarnock 2-1 Falkirk",
+      "summary": "Watch Premiership highlights from Scottish Premiership match between Kilmarnock and Falkirk",
+      "published": "Thu, 31 Dec 2026 00:21:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Anderson produces another vintage performance to reach last eight at Worlds",
-      "summary": "Gary Anderson stormed into his 11th PDC World Darts Championship quarter-final with an emphatic 4-0 victory over Daryl Gurney on Wednesday.",
-      "published": "Wed, 30 Dec 2026 16:45:00 GMT"
+      "title": "Aberdeen 1-1 Motherwell",
+      "summary": "Watch the highlights from the Scottish Premiership match between Aberdeen and Motherwell.",
+      "published": "Thu, 31 Dec 2026 00:10:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Wolff reveals 'yellow card' warning from go-karting son",
-      "summary": "Mercedes boss Toto Wolff has opened up on the experience of being a racing parent, admitting he has already received a \"yellow card\" from his young son for showing too much emotion at kart tracks.",
-      "published": "Wed, 30 Dec 2026 15:22:00 GMT"
+      "title": "Kilmarnock off the bottom as Hugill's double sees off Falkirk",
+      "summary": "Joe Hugill struck twice to lift Kilmarnock off the foot of the Scottish Premiership table with a 2-1 victory over Falkirk at Rugby Park.",
+      "published": "Wed, 30 Dec 2026 21:35:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Loughnane breaks record for most winners in a calendar year",
-      "summary": "Billy Loughnane ended his 2026 pursuit of personal milestones on Wednesday, finally passing Sir AP McCoy's 2002 total of 306 winners.",
-      "published": "Wed, 30 Dec 2026 09:44:00 GMT"
+      "title": "Norris, Bairstow feature on King's New Year's Honours list",
+      "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list. &#160;&#160;",
+      "published": "Wed, 30 Dec 2026 22:30:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Anderson thrashes Gurney to reach quarter-finals",
-      "summary": "Highlights of the fourth round match between Gary Anderson and Daryl Gurney at the World Darts Championship.",
-      "published": "Wed, 30 Dec 2026 16:42:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "After a frustrating year, Man United finally have reason for hope in 2027",
+      "summary": "Manchester United's 2026 has been full of ups and downs, but their second straight Premier League win suggests the bumps in the road might be flattening out.",
+      "published": "Wed, 30 Dec 2026 18:52:30 EST"
     },
     {
-      "source": "SkySports | News",
-      "title": "Hull latest: Jakirovic hoping returning trio can boost Tigers",
-      "summary": "",
-      "published": "Wed, 30 Dec 2026 13:00:00 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
+      "published": "Wed, 30 Dec 2026 19:09:14 EST"
     },
     {
-      "source": "Football | The Guardian",
-      "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
-      "summary": "<p>⚽️ Premier League match updates | <a href=\"https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates\">Aston Villa v Liverpool</a><br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierle",
-      "published": "Wed, 30 Dec 2026 20:33:09 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa",
+      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
+      "published": "Wed, 30 Dec 2026 19:09:14 EST"
     },
     {
-      "source": "Football | The Guardian",
-      "title": "Aston Villa v Liverpool: Premier League – live",
-      "summary": "<p>⚽️ Premier League updates from Villa Park | <a href=\"https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live\">Clockwatch</a><br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/fo",
-      "published": "Wed, 30 Dec 2026 20:34:18 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Arsenal extend lead, Raya's brilliant throw helps to beat Fulham",
+      "summary": "Arsenal defeated Fulham 2-1 on Wednesday night at Craven Cottage to extend their lead at the top of the Premier League to six points.",
+      "published": "Wed, 30 Dec 2026 19:09:14 EST"
     },
     {
-      "source": "Football | The Guardian",
-      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
-      "summary": "<p>A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\">Men’s transfer window: all the deals from Europe’s top ",
-      "published": "Wed, 30 Dec 2026 13:04:08 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
+      "summary": "Fire and rescue services have recovered the body of Santos goalkeeper Diógenes, who went missing following a boating accident on Tuesday that also killed his mother and infant son.",
+      "published": "Wed, 30 Dec 2026 19:09:14 EST"
     },
     {
-      "source": "Football | The Guardian",
-      "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
-      "summary": "<ul><li><p>Former Arsenal midfielder joins from Oxford United</p></li><li><p>Championship club without a win since 31 October</p></li></ul><p>Aaron Ramsey has been tasked with preserving Bristol City’s Championship status after being appointed their head coach on a three-and-a-half-year contract. His first game will be",
-      "published": "Wed, 30 Dec 2026 17:00:26 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Inter Miami lands Elías Baez in $1.5M deal; Atlanta United gets Yannick Bright",
+      "summary": "Inter Miami signed Argentine defender Elías Baez from Atlanta United and sent midfielder Yannick Bright to Atlanta in a separate move.",
+      "published": "Wed, 30 Dec 2026 19:09:14 EST"
     },
     {
-      "source": "Football | The Guardian",
-      "title": "The best sports photos of 2026 and the stories behind them",
-      "summary": "<p>From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers</p><ul><li><p><a href=\"https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026\"><strong>Tom Jenkins’s best spor",
-      "published": "Wed, 30 Dec 2026 08:00:15 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "Alonso praises 'massive impact' of Rogers at Chelsea",
+      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
+      "published": "Wed, 30 Dec 2026 19:09:14 EST"
     },
     {
-      "source": "Football | The Guardian",
-      "title": "Aldershot Town sack player after second red card in a month for wild tackles",
-      "summary": "<ul><li><p>Tyrese Dyce’s lunge led to a brawl against Worthing</p></li><li><p>Defender also dismissed in game with Forest Green</p></li></ul><p>Aldershot Town have sacked their defender Tyrese Dyce after two straight red cards this month, one of which sparked a touchline brawl against National League rivals Worthing. T",
-      "published": "Wed, 30 Dec 2026 15:41:34 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "summary": "<ul><li><p>25-year-old dies with infant son, mother and nanny</p></li><li><p>Diógenes had emerged as Santos’s starting goalkeeper</p></li></ul><p>The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coasta",
-      "published": "Wed, 30 Dec 2026 15:43:44 GMT"
+      "source": "www.espn.com - SOCCER",
+      "title": "LA Galaxy axe GM Kuntz after external review of struggling MLS club",
+      "summary": "The LA Galaxy has announced the findings of a third-party audit of the club's soccer operations, with Will Kuntz exiting his role as general manager.",
+      "published": "Wed, 30 Dec 2026 19:09:14 EST"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
-      "summary": "<p>All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\">Continue reading...</a>",
-      "published": "Mon, 28 Dec 2026 10:00:19 GMT"
+      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+      "summary": "<p>On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. <a href=\"https://www.theguardian.com/football/2025/aug/15/liverpool-bournemouth-premier-league-match-report\">Liverpool won 4-2 that August night</a>. Andon",
+      "published": "Wed, 30 Dec 2026 22:25:11 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+      "summary": "<p>Manchester United are up to 15th after registering a second consecutive league win for the first time this season. Their hero again was Marcus Rashford who, after striking on Sunday in the <a href=\"https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report\">2-0 v",
+      "published": "Wed, 30 Dec 2026 22:03:33 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+      "summary": "<p>The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season.</p><p>In many ways this 2-1 defeat of Fulham was a statement perform",
+      "published": "Wed, 30 Dec 2026 21:47:14 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+      "summary": "<p>Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League.</p><p>Ten days – and two league matches – after the <a href=",
+      "published": "Wed, 30 Dec 2026 22:23:23 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+      "summary": "<p>Weather reports warned of impending snow and ice in the north-east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late.</p><p>Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander. They had seriously",
+      "published": "Wed, 30 Dec 2026 21:48:05 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+      "summary": "<ul><li><p>Leaders win 3-0 at Ibrox after Owen Goodman sent off</p></li><li><p>Durán double helps Celtic edge out Dundee United</p></li></ul><p>Relentless <strong>Rangers</strong> warmed up for Sunday’s top-of-the-table clash with Celtic by sweeping aside 10-man <strong>Dundee</strong> 3-0 at Ibrox.</p><p>Owen Goodman,",
+      "published": "Wed, 30 Dec 2026 22:29:47 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
+      "summary": "<p>Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat by a resurgent Bournemouth sucked the wind out of their sails.</p><p>Marco Rose’s side were good value for their first victory in eight matches in all competitions after missing a hatful of chances in the first half b",
+      "published": "Wed, 30 Dec 2026 22:01:00 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "summary": "<p>Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification.</p><p>The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the refere",
+      "published": "Wed, 30 Dec 2026 21:58:37 GMT"
     }
   ],
-  "verified_fixtures": []
+  "verified_fixtures": [
+    {
+      "fixture_id": "espn:eng.1:401879182",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-01T20:00Z",
+      "home": "Leeds United",
+      "away": "Everton",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879660",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T12:30Z",
+      "home": "Millwall",
+      "away": "Wolverhampton Wanderers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879665",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Birmingham City",
+      "away": "Portsmouth",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879664",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879662",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Derby County",
+      "away": "Blackburn Rovers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879661",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Middlesbrough",
+      "away": "Preston North End",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879659",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Norwich City",
+      "away": "Lincoln City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879658",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Southampton",
+      "away": "Cardiff City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879657",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Swansea City",
+      "away": "Charlton Athletic",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880562",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Watford",
+      "away": "Queens Park Rangers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880563",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "West Bromwich Albion",
+      "away": "Stoke City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401880564",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T15:00Z",
+      "home": "Wrexham",
+      "away": "Bolton Wanderers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.2:401879663",
+      "league": "EFL Championship",
+      "kickoff_utc": "2027-01-01T17:30Z",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    }
+  ]
 }
