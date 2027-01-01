@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:54:39.004685+00:00",
+  "updated_at": "2027-01-01T08:47:51.792018+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -17,6 +17,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "published": "Thu, 31 Dec 2026 15:32:45 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Everton to open talks with Espanyol striker Fernandez",
       "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
       "published": "Thu, 31 Dec 2026 20:03:49 GMT"
@@ -26,6 +32,12 @@
       "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
       "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
       "published": "Thu, 31 Dec 2026 16:28:02 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "The key player who never gets Wrexham headlines",
+      "summary": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
+      "published": "Fri, 01 Jan 2027 08:25:39 GMT"
     },
     {
       "source": "BBC Sport",
@@ -41,21 +53,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-      "published": "Thu, 31 Dec 2026 15:32:45 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Transfer sagas and wonder kids - young players to watch in 2027",
       "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
       "published": "Thu, 31 Dec 2026 08:05:56 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Black football pioneer Stacey dies aged 82",
-      "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
-      "published": "Thu, 31 Dec 2026 19:48:17 GMT"
+      "source": "SkySports | News",
+      "title": "Bengals clinch AFC North title as Chase dominates the Ravens",
+      "summary": "The Cincinnati Bengals clinched the AFC North title on New Year's Eve with a thrilling 37-30 overtime victory over the Baltimore Ravens, in which Ja'Marr Chase claimed three of Joe Burrow's four touchdown passes.",
+      "published": "Fri, 01 Jan 2027 07:12:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "When are F1 teams launching 2027 cars and liveries?",
+      "summary": "Keep up with all the latest confirmed dates for Formula 1 pre-season when teams will reveal their new cars and liveries for the 2027 campaign.",
+      "published": "Fri, 01 Jan 2027 07:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -83,8 +95,8 @@
     },
     {
       "source": "SkySports | News",
-      "title": "January transfer window 2027 - all you need to know ahead of opening",
-      "summary": "The 2027 January transfer window is looming and these are the key dates you need to know.",
+      "title": "January transfer window 2027 - all you need to know",
+      "summary": "The 2027 January transfer window is open and these are the key dates you need to know.",
       "published": "Fri, 18 Dec 2026 10:00:00 GMT"
     },
     {
@@ -92,18 +104,6 @@
       "title": "Dowman signs first professional Arsenal contract after turning 17",
       "summary": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
       "published": "Thu, 31 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Dev's Digest: Team of the Season race heats up",
-      "summary": "The race to feature in the British South Asians in Football Team of the Season is heating up at the halfway stage of the campaign.",
-      "published": "Thu, 31 Dec 2026 12:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-      "summary": "Jamie Carragher says he is still worried about Liverpool despite their <a href=\"https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614\">5-2 comeback win at Aston Villa</a>.",
-      "published": "Thu, 31 Dec 2026 09:10:00 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,6 +119,12 @@
     },
     {
       "source": "Football | The Guardian",
+      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "summary": "<ul><li><p>Midfielder released ‘on grounds of gross misconduct’</p></li><li><p>Neal had been suspended since the start of December</p></li></ul><p>Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”.</p><p>The midfielder has not featured for Fleetwood si",
+      "published": "Thu, 31 Dec 2026 22:14:30 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
       "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
       "summary": "<ul><li><p>Forward cut ties with United in September</p></li><li><p>Madrid confirm 16-year-old joining their academy</p></li></ul><p>Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed to be more than the Fifa-regulation £300,000, after the 16-year-old <a href=\"https://www.theguard",
       "published": "Thu, 31 Dec 2026 17:43:10 GMT"
@@ -128,12 +134,6 @@
       "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
       "summary": "<ul><li><p>Blues given permission to talk to Spain striker</p></li><li><p>Everton hope to have new owners for 2027-28 season</p></li></ul><p>Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release sum of €35m (£29m) which is",
       "published": "Thu, 31 Dec 2026 21:00:19 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-      "summary": "<ul><li><p>Midfielder released ‘on grounds of gross misconduct’</p></li><li><p>Neal had been suspended since the start of December</p></li></ul><p>Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”.</p><p>The midfielder has not featured for Fleetwood si",
-      "published": "Thu, 31 Dec 2026 22:14:30 GMT"
     },
     {
       "source": "Football | The Guardian",

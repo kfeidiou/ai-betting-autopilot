@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2027-01-01T07:00:20.897870+00:00",
+    "last_refresh": "2027-01-01T08:47:51.791371+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 30,
+    "current_cycle": 31,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 256.05,
-    "available_cash": 246.05,
-    "active_stakes": 10.0,
+    "available_cash": 236.05,
+    "active_stakes": 20.0,
     "net_pnl": 156.05,
     "settled_roi_pct": 54.4,
     "goal_progress_pct": 51.2,
@@ -130,6 +130,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-60",
+      "code": "#S60-0101A",
+      "cycle": 31,
+      "eet_date": "2027-01-01",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.31,
+      "potential_return": 21.55,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2027-01-01T08:47:51.791371+00:00",
+      "rationale": "Constructed with Draw No Bet (DNB) shields across top European leagues during early January fixture turnarounds. Eliminates festive straight 1X2 vulnerabilities (RULE-36, RULE-42) and maintains high historical telemetry DNB hit-rate protection (96.8%). Combined odds of 4.31 align with target 4.20 - 5.10 band.",
+      "legs": [
+        {
+          "fixture_id": "espn:fra.1:401876361",
+          "league": "Ligue 1",
+          "kickoff": "2027-01-02T20:00Z",
+          "match": "Toulouse vs Angers",
+          "market": "Toulouse Draw No Bet (1 DNB)",
+          "odds": 1.52,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ita.1:401874986",
+          "league": "Serie A",
+          "kickoff": "2027-01-02T19:45Z",
+          "match": "Monza vs AC Milan",
+          "market": "AC Milan Draw No Bet (2 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:fra.1:401876360",
+          "league": "Ligue 1",
+          "kickoff": "2027-01-02T20:00Z",
+          "match": "Troyes vs Stade Rennais",
+          "market": "Stade Rennais Draw No Bet (2 DNB)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-61",
+      "code": "#S61-0101B",
+      "cycle": 31,
+      "eet_date": "2027-01-01",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 7.76,
+      "potential_return": 38.8,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2027-01-01T08:47:51.791371+00:00",
+      "rationale": "High-value 4-fold multi leveraging Draw No Bet protection across La Liga, Premier League, and Ligue 1. Prevents short home win fatigue traps during festive turnarounds (RULE-36, RULE-42) while ensuring zero fixture overlap with SLIP-60. Combined odds of 7.76 land squarely inside the 7.50 - 9.20 value target range.",
+      "legs": [
+        {
+          "fixture_id": "espn:esp.1:401882754",
+          "league": "La Liga",
+          "kickoff": "2027-01-02T20:00Z",
+          "match": "Espanyol vs Barcelona",
+          "market": "Barcelona Draw No Bet (2 DNB)",
+          "odds": 1.52,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.1:401882748",
+          "league": "La Liga",
+          "kickoff": "2027-01-02T17:30Z",
+          "match": "Real Sociedad vs Osasuna",
+          "market": "Real Sociedad Draw No Bet (1 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:eng.1:401879178",
+          "league": "Premier League",
+          "kickoff": "2027-01-02T15:00Z",
+          "match": "Sunderland vs Hull City",
+          "market": "Sunderland Draw No Bet (1 DNB)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:fra.1:401876364",
+          "league": "Ligue 1",
+          "kickoff": "2027-01-02T20:00Z",
+          "match": "Lorient vs AJ Auxerre",
+          "market": "Lorient Draw No Bet (1 DNB)",
+          "odds": 1.8,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-58",
       "code": "#S58-3112A",
