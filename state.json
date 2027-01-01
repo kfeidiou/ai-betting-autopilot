@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2027-01-01T20:32:25.617883+00:00",
+    "last_refresh": "2027-01-01T21:30:24.654728+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -267,8 +267,8 @@
           "match": "Leeds United vs Everton",
           "market": "Leeds United Draw No Bet (1 DNB)",
           "odds": 1.55,
-          "live_status": "32'",
-          "score": "2-0",
+          "live_status": "70'",
+          "score": "3-0",
           "result": "PENDING"
         },
         {
