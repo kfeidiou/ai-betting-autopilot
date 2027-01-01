@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2027-01-01T14:46:02.899531+00:00",
+    "last_refresh": "2027-01-01T15:43:49.937244+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -274,8 +274,8 @@
           "match": "Middlesbrough vs Preston North End",
           "market": "Middlesbrough Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "42'",
+          "score": "4-0",
           "result": "PENDING"
         },
         {
@@ -285,8 +285,8 @@
           "match": "Southampton vs Cardiff City",
           "market": "Southampton Draw No Bet (1 DNB)",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "44'",
+          "score": "1-0",
           "result": "PENDING"
         }
       ]
@@ -324,8 +324,8 @@
           "match": "Birmingham City vs Portsmouth",
           "market": "Birmingham City Draw No Bet (1 DNB)",
           "odds": 1.65,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "43'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
@@ -335,8 +335,8 @@
           "match": "Norwich City vs Lincoln City",
           "market": "Norwich City Draw No Bet (1 DNB)",
           "odds": 1.68,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "43'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -346,8 +346,8 @@
           "match": "Swansea City vs Charlton Athletic",
           "market": "Swansea City Draw No Bet (1 DNB)",
           "odds": 1.75,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "43'",
+          "score": "2-1",
           "result": "PENDING"
         }
       ]
