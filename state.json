@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2027-01-01T13:52:37.800583+00:00",
+    "last_refresh": "2027-01-01T14:46:02.899531+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -313,9 +313,9 @@
           "match": "Millwall vs Wolverhampton Wanderers",
           "market": "Millwall Draw No Bet (1 DNB)",
           "odds": 1.72,
-          "live_status": "64'",
+          "live_status": "FT",
           "score": "2-0",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:eng.2:401879665",
