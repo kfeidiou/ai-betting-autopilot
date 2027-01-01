@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2027-01-01T08:47:51.791371+00:00",
+    "last_refresh": "2027-01-01T09:45:49.181582+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -152,7 +152,7 @@
           "match": "Toulouse vs Angers",
           "market": "Toulouse Draw No Bet (1 DNB)",
           "odds": 1.52,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -163,7 +163,7 @@
           "match": "Monza vs AC Milan",
           "market": "AC Milan Draw No Bet (2 DNB)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -174,7 +174,7 @@
           "match": "Troyes vs Stade Rennais",
           "market": "Stade Rennais Draw No Bet (2 DNB)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
@@ -202,7 +202,7 @@
           "match": "Espanyol vs Barcelona",
           "market": "Barcelona Draw No Bet (2 DNB)",
           "odds": 1.52,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -213,7 +213,7 @@
           "match": "Real Sociedad vs Osasuna",
           "market": "Real Sociedad Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -224,7 +224,7 @@
           "match": "Sunderland vs Hull City",
           "market": "Sunderland Draw No Bet (1 DNB)",
           "odds": 1.75,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         },
@@ -235,7 +235,7 @@
           "match": "Lorient vs AJ Auxerre",
           "market": "Lorient Draw No Bet (1 DNB)",
           "odds": 1.8,
-          "live_status": "NOT STARTED",
+          "live_status": "Scheduled",
           "score": "NS",
           "result": "PENDING"
         }
