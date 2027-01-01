@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:41:00.915753+00:00",
+  "updated_at": "2027-01-01T20:32:17.828741+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,33 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "published": "Fri, 01 Jan 2027 19:08:26 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
       "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
       "published": "Fri, 01 Jan 2027 15:44:39 GMT"
     },
     {
       "source": "BBC Sport",
+      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+      "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+      "published": "Fri, 01 Jan 2027 16:52:59 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "We discussed following legends - Maresca on Moyes chat",
       "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
       "published": "Fri, 01 Jan 2027 12:50:54 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+      "published": "Fri, 01 Jan 2027 20:17:58 GMT"
     },
     {
       "source": "BBC Sport",
@@ -40,34 +58,28 @@
       "published": "Thu, 31 Dec 2026 15:32:45 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Charlton sign former Brighton winger March",
-      "summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
-      "published": "Fri, 01 Jan 2027 13:16:30 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
-      "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
-      "published": "Fri, 01 Jan 2027 08:50:27 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Everton to open talks with Espanyol striker Fernandez",
-      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "published": "Thu, 31 Dec 2026 20:03:49 GMT"
+      "source": "SkySports | News",
+      "title": "World Darts Championship: Humphries beats Gilding, Littler vs Cross to come LIVE!",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 18:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Smith storms past Anderson to set up semi-final date with Joyce",
+      "title": "Championship round-up: Leaders Boro crush Preston; WBA beat Stoke to go second",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 19:50:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Hull latest: Tigers interested in Liverpool's Elliott",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 17:35:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Smith storms past Anderson to set up semi-final with Joyce",
       "summary": "Ross Smith stormed into his maiden World Championship semi-final with a dominant win over two-time world champion Gary Anderson on New Year's Day.",
       "published": "Fri, 01 Jan 2027 16:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Bristol City back on level terms against West Ham LIVE!",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -89,27 +101,15 @@
     },
     {
       "source": "SkySports | News",
-      "title": "World Darts Championship: Get ready for a 'show' between Littler and Cross",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 12:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
       "title": "England to host Ireland, France and Italy ahead of 2027 Rugby World Cup",
       "summary": "England will play three home fixtures against Ireland, France and Italy at the Allianz Stadium later this year as part of their preparations for the 2027 Men's Rugby World Cup in Australia.",
       "published": "Fri, 01 Jan 2027 10:50:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Bengals clinch AFC North title as Chase dominates the Ravens",
-      "summary": "The Cincinnati Bengals clinched the AFC North title on New Year's Eve with a thrilling 37-30 overtime victory over the Baltimore Ravens, in which Ja'Marr Chase claimed three of Joe Burrow's four touchdown passes.",
-      "published": "Fri, 01 Jan 2027 07:12:00 GMT"
-    },
-    {
       "source": "Football | The Guardian",
-      "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
-      "summary": "<p>⚽ All the latest news and updates on busy day of games<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Today’s fixtures</a> | <a href=\"https://www.theguardian.com/football/tables\">Tables</a> | And <a href=\"mailto:Michael.Butler@theguardian.com\">you can email Michael</a></p><p><strong>January is an expensi",
-      "published": "Fri, 01 Jan 2027 16:20:38 GMT"
+      "title": "Leeds United v Everton: Premier League – live",
+      "summary": "<p>⚽ Premier League updates from the 8pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-g",
+      "published": "Fri, 01 Jan 2027 20:23:32 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -119,15 +119,9 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Championship roundup: Millwall’s Mathis Servais adds to Wolves’ worries",
-      "summary": "<ul><li><p>Wolves’ winless run reaches five games in 2-0 defeat</p></li><li><p>League Two fixture list hit by snow and rain</p></li></ul><p>Mathis Servais scored both goals as <strong>Millwall</strong> made it three wins in a row in the Championship by beating a spluttering <strong>Wolves</strong> 2-0 at the Den. Serva",
-      "published": "Fri, 01 Jan 2027 14:58:43 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
-      "summary": "<ul><li><p>Frenchman says former United players ‘killing’ the side</p></li><li><p>Pochettino: ‘The team really appreciate the support’</p></li></ul><p>Mauricio Pochettino has thanked Paul Pogba for his defence of Manchester United’s squad from the criticism of Roy Keane, Gary Neville and other prominent former players,",
-      "published": "Fri, 01 Jan 2027 14:00:21 GMT"
+      "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+      "summary": "<p>South African club ‘deeply saddened’ after player dies of head injury sustained on 19 December</p><p>The Brazilian forward Arthur Sales has died at the age of 24 after sustaining a head injury in training with his South African club Mamelodi Sundowns.</p><p>Sales, who previously played in Brazil, Belgium and Portuga",
+      "published": "Fri, 01 Jan 2027 16:51:59 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -137,46 +131,30 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
-      "summary": "<ul><li><p>The son of a black GI soldier was born in Bristol</p></li><li><p>Defender played 119 times for Wrexham in the 1960s</p></li></ul><p>Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82.</p><p>Stacey,",
-      "published": "Fri, 01 Jan 2027 11:33:45 GMT"
+      "title": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+      "summary": "<ul><li><p>Frenchman says former United players ‘killing’ the side</p></li><li><p>Pochettino: ‘The team really appreciate the support’</p></li></ul><p>Mauricio Pochettino has thanked Paul Pogba for his defence of Manchester United’s squad from the criticism of Roy Keane, Gary Neville and other prominent former players,",
+      "published": "Fri, 01 Jan 2027 14:00:21 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "<p>Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-",
-      "published": "Fri, 01 Jan 2027 00:00:05 GMT"
+      "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+      "summary": "<p>The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Outside, a colourful pop-art poster depicts Aaron Ramsey as a superhero, red cape soaring through the air. Leaning into the West Country thing, the estab",
+      "published": "Fri, 01 Jan 2027 17:10:35 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-      "summary": "<p>Today’s rumours will take a cup o’ kindness yet </p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\"><strong>Transfer window: all the deals from Europe’s top five leagues</strong></a></p></li></ul><p>Goodbye",
-      "published": "Fri, 01 Jan 2027 00:00:05 GMT"
+      "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+      "summary": "<ul><li><p>West Brom defeat Stoke and leapfrog them to second</p></li><li><p>Burnley come from two down to beat Sheffield United</p></li></ul><p><strong>Middlesbrough</strong> strengthened their position at the top of the Championship table as they thrashed <strong>Preston</strong> 7-1 to claim their biggest victory un",
+      "published": "Fri, 01 Jan 2027 17:53:33 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "summary": "<p>It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton</p><p><strong>Saturday</strong> 12.30pm <em>TNT Sports 1 </em><strong>Venue</strong> Amex Stadium</p> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-fo",
+      "published": "Fri, 01 Jan 2027 17:06:44 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401879182",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-01T20:00Z",
-      "home": "Leeds United",
-      "away": "Everton",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.2:401879663",
-      "league": "EFL Championship",
-      "kickoff_utc": "2027-01-01T17:30Z",
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401878728",
       "league": "Premier League",
