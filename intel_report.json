@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:43:00.031443+00:00",
+  "updated_at": "2027-01-02T08:39:27.057910+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -12,8 +12,14 @@
     {
       "source": "BBC Sport",
       "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-      "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
       "published": "Fri, 01 Jan 2027 23:51:39 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "published": "Sat, 02 Jan 2027 06:33:31 GMT"
     },
     {
       "source": "BBC Sport",
@@ -52,15 +58,27 @@
       "published": "Fri, 01 Jan 2027 16:52:59 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "We discussed following legends - Maresca on Moyes chat",
-      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-      "published": "Fri, 01 Jan 2027 12:50:54 GMT"
+      "source": "SkySports | News",
+      "title": "Raducanu makes winning return as GB sweep France at United Cup",
+      "summary": "An \"incredibly happy\" Emma Raducanu won her return match after nearly seven months out before Arthur Fery inflicted a 6-0 6-0 rout on his opponent in a flawless start for Great Britain at the United Cup.",
+      "published": "Sat, 02 Jan 2027 07:15:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "'Shot of the tournament!' - Raducanu's brilliance gets Team GB on their feet!",
+      "summary": "Emma Raducanu produced a brilliant forehand winner during her win over Diane Parry at the United Cup in Sydney.",
+      "published": "Sat, 02 Jan 2027 07:50:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Littler eyes 'revenge' over Humphries in semi-final showdown",
+      "summary": "Luke Littler wants \"revenge\" over Luke Humphries when the pair meet in Saturday's semi-finals at the World Darts Championship.",
+      "published": "Sat, 02 Jan 2027 07:05:00 GMT"
     },
     {
       "source": "SkySports | News",
       "title": "Littler reveals doubts over Premier League Darts participation",
-      "summary": "Luke Littler has admitted he is considering joining Gerwyn Price in pulling out of competing in the Premier League next season.",
+      "summary": "Luke Littler is considering joining Gerwyn Price in pulling out of competing in this year's Premier League.",
       "published": "Fri, 01 Jan 2027 23:11:00 GMT"
     },
     {
@@ -88,82 +106,34 @@
       "published": "Fri, 01 Jan 2027 15:35:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
-      "published": "Fri, 01 Jan 2027 22:04:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
-      "summary": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
-      "published": "Fri, 01 Jan 2027 20:33:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Why Littler vs Humphries semi-final will be 'absolute belter'",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 23:01:00 GMT"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "30 wishes for soccer in 2027: Transparency, Man City justice, United normality",
-      "summary": "To celebrate the new year, Gab Marcotti shares his 30 wishes for world soccer that he'd like to become reality in 2027.",
-      "published": "Fri, 1 Jan 2027 18:00:44 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Early contenders for 2027 Puskás, Marta awards",
-      "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
-      "published": "Fri, 1 Jan 2027 18:00:45 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Sundowns striker Sales dies aged 24 after head injury in training",
-      "summary": "Mamelodi Sundowns announced on Friday that Brazilian forward Arthur Sales has died aged 24, 13 days after sustaining a head injury in a collision during training.",
-      "published": "Fri, 1 Jan 2027 14:53:08 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Ronaldo, Al Nassr suffer title setback with Al Hilal loss; star subbed off",
-      "summary": "Cristiano Ronaldo endured a frustrating start to 2027 as he was substituted late on in Al Nassr's 1-0 defeat to Saudi Pro League title rivals Al Hilal on Friday.",
-      "published": "Fri, 1 Jan 2027 14:53:08 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Pochettino: Man United must accept criticism from club's former stars",
-      "summary": "Mauricio Pochettino has said the Manchester United squad must accept criticism from the club's former stars.",
-      "published": "Fri, 1 Jan 2027 14:53:08 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
-      "summary": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
-      "published": "Fri, 1 Jan 2027 14:53:09 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Montréal rescind contract of Alexis Sánchez amid U of Chile reports",
-      "summary": "CF Montréal said on Friday that it has mutually agreed to terminate the contract of Alexis Sánchez amid reports that he will sign with Universidad de Chile.",
-      "published": "Fri, 1 Jan 2027 14:53:09 EST"
-    },
-    {
-      "source": "www.espn.com - SOCCER",
-      "title": "Flick confirms Lamine Yamal fit for Barcelona vs. Espanyol",
-      "summary": "Barcelona manager Hansi Flick has confirmed that Lamine Yamal is available to start in Saturday's LaLiga derby match against Espanyol.",
-      "published": "Fri, 1 Jan 2027 14:53:09 EST"
+      "source": "Football | The Guardian",
+      "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+      "summary": "<p>⚽ Seven Premier League games in store, 12.30pm GMT start<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Today’s games</a> | <a href=\"https://www.theguardian.com/football/tables\">Latest tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golde",
+      "published": "Sat, 02 Jan 2027 08:25:07 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-      "summary": "<p>Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic. This time 12 months ago, surviving relegation was the target for Daniel Farke’s side but now the goals are much loftier, and much more exciting.</p><p>The glamour of European football u",
-      "published": "Fri, 01 Jan 2027 23:20:45 GMT"
+      "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "summary": "<p>As we turn our focus to 2027 we are looking forward to hosting fans from all over the globe to showcase our culture, cuisine and love for football</p><p>The <a href=\"https://www.theguardian.com/football/2026/jun/24/brazil-working-hard-to-ensure-successful-2027-womens-world-cup\">countdown to the 2027 World Cup</a> is",
+      "published": "Sat, 02 Jan 2027 08:00:44 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+      "summary": "<p>Celtic’s backroom failures leave Martin O’Neill in the firing line as Rangers host on Sunday while unbeaten in 21 games</p><p>Seldom in recent history has it been so appropriate to depict an Old Firm fixture as a tale of two managers. Celtic will cross Glasgow on Sunday with opprobrium swirling around Martin O’Neill",
+      "published": "Sat, 02 Jan 2027 08:00:44 GMT"
     },
     {
       "source": "Football | The Guardian",
       "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
       "summary": "<p>The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard work</p><p><em>The <a href=\"https://www.theguardian.com/football/guardian-footballer-of-the-year\">Guardian Footballer of the Year</a> is an award given to a player who has done something remarkable, whe",
       "published": "Fri, 01 Jan 2027 12:00:18 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+      "summary": "<p>Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic. This time 12 months ago, surviving relegation was the target for Daniel Farke’s side but now the goals are much loftier, and much more exciting.</p><p>The glamour of European football u",
+      "published": "Fri, 01 Jan 2027 23:20:45 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -179,30 +149,177 @@
     },
     {
       "source": "Football | The Guardian",
-      "title": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
-      "summary": "<ul><li><p>Frenchman says former United players ‘killing’ the side</p></li><li><p>Pochettino: ‘The team really appreciate the support’</p></li></ul><p>Mauricio Pochettino has thanked Paul Pogba for his defence of Manchester United’s squad from the criticism of Roy Keane, Gary Neville and other prominent former players,",
-      "published": "Fri, 01 Jan 2027 14:00:21 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
       "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
       "summary": "<p>The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Outside, a colourful pop-art poster depicts Aaron Ramsey as a superhero, red cape soaring through the air. Leaning into the West Country thing, the estab",
       "published": "Fri, 01 Jan 2027 17:10:35 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
-      "summary": "<ul><li><p>West Brom defeat Stoke and leapfrog them to second</p></li><li><p>Burnley come from two down to beat Sheffield United</p></li></ul><p><strong>Middlesbrough</strong> strengthened their position at the top of the Championship table as they thrashed <strong>Preston</strong> 7-1 to claim their biggest victory un",
-      "published": "Fri, 01 Jan 2027 17:53:33 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Premier League team news: predicted lineups for the weekend action",
-      "summary": "<p>It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton</p><p><strong>Saturday</strong> 12.30pm <em>TNT Sports 1 </em><strong>Venue</strong> Amex Stadium</p> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-fo",
-      "published": "Fri, 01 Jan 2027 17:06:44 GMT"
     }
   ],
   "verified_fixtures": [
+    {
+      "fixture_id": "espn:eng.1:401878728",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-02T12:30Z",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879185",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879184",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879181",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879179",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879178",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401878729",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-02T17:30Z",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882750",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-02T13:00Z",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882753",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-02T15:15Z",
+      "home": "Levante",
+      "away": "Valencia",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882748",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-02T17:30Z",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882754",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883077",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-02T13:00Z",
+      "home": "Eibar",
+      "away": "Real Sociedad II",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883075",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-02T15:15Z",
+      "home": "Girona",
+      "away": "CD Sabadell",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401882284",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-02T17:30Z",
+      "home": "Real Valladolid",
+      "away": "Burgos",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883074",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home": "Granada",
+      "away": "Almería",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
     {
       "fixture_id": "espn:ita.1:401875057",
       "league": "Serie A",
@@ -259,11 +376,341 @@
       "away_score": 0
     },
     {
+      "fixture_id": "espn:fra.1:401876367",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T16:00Z",
+      "home": "Brest",
+      "away": "Marseille",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876363",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876364",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876361",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home": "Toulouse",
+      "away": "Angers",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876360",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
       "fixture_id": "espn:por.1:401885340",
       "league": "Primeira Liga",
       "kickoff_utc": "2027-01-02T20:30Z",
       "home": "Sporting CP",
       "away": "Santa Clara",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878290",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2027-01-02T12:30Z",
+      "home": "Dundee",
+      "away": "Dundee United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878289",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home": "Falkirk",
+      "away": "Hibernian",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878288",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home": "Heart of Midlothian",
+      "away": "Kilmarnock",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:sco.1:401878287",
+      "league": "Scottish Premiership",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home": "Motherwell",
+      "away": "St Johnstone",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879183",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-03T14:00Z",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:eng.1:401879180",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-03T16:30Z",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882747",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-03T13:00Z",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882749",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-03T15:15Z",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882752",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-03T17:30Z",
+      "home": "Málaga",
+      "away": "Elche",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882751",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-03T17:30Z",
+      "home": "Racing Santander",
+      "away": "Athletic Club",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.1:401882755",
+      "league": "La Liga",
+      "kickoff_utc": "2027-01-03T20:00Z",
+      "home": "Celta Vigo",
+      "away": "Deportivo",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883078",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-03T13:00Z",
+      "home": "Córdoba",
+      "away": "FC Andorra",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883079",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-03T15:15Z",
+      "home": "Cádiz",
+      "away": "Albacete",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883073",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-03T17:30Z",
+      "home": "Las Palmas",
+      "away": "Tenerife",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883071",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-03T17:30Z",
+      "home": "Real Oviedo",
+      "away": "Castellón",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:esp.2:401883072",
+      "league": "La Liga 2",
+      "kickoff_utc": "2027-01-03T20:00Z",
+      "home": "Mallorca",
+      "away": "Sporting Gijón",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401874793",
+      "league": "Serie A",
+      "kickoff_utc": "2027-01-03T11:30Z",
+      "home": "Internazionale",
+      "away": "Sassuolo",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401874830",
+      "league": "Serie A",
+      "kickoff_utc": "2027-01-03T14:00Z",
+      "home": "Como",
+      "away": "Lecce",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401874770",
+      "league": "Serie A",
+      "kickoff_utc": "2027-01-03T14:00Z",
+      "home": "Udinese",
+      "away": "Atalanta",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875020",
+      "league": "Serie A",
+      "kickoff_utc": "2027-01-03T17:00Z",
+      "home": "Parma",
+      "away": "Napoli",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:ita.1:401875000",
+      "league": "Serie A",
+      "kickoff_utc": "2027-01-03T19:45Z",
+      "home": "Bologna",
+      "away": "Juventus",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876366",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-03T14:00Z",
+      "home": "Le Mans",
+      "away": "Lyon",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876365",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15Z",
+      "home": "Lille",
+      "away": "Strasbourg",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876362",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15Z",
+      "home": "Paris FC",
+      "away": "Le Havre AC",
+      "state": "pre",
+      "detail": "Scheduled",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "fixture_id": "espn:fra.1:401876359",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-03T19:45Z",
+      "home": "Lens",
+      "away": "Paris Saint-Germain",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,

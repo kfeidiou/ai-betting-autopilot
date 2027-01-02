@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_refresh": "2027-01-02T07:48:43.841926+00:00",
+    "last_refresh": "2027-01-02T08:39:27.056819+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
     "target_deadline": "2026-12-31",
-    "current_cycle": 31,
+    "current_cycle": 32,
     "autopilot_schedules": {
       "live_refresh_cron": "0 * * * *",
       "web_intel_cron": "0 */4 * * *",
@@ -14,8 +14,8 @@
   },
   "metrics": {
     "total_equity": 309.11,
-    "available_cash": 299.11,
-    "active_stakes": 10.0,
+    "available_cash": 289.11,
+    "active_stakes": 20.0,
     "net_pnl": 209.11,
     "settled_roi_pct": 73.5,
     "goal_progress_pct": 61.8,
@@ -138,6 +138,117 @@
     }
   ],
   "slips": [
+    {
+      "id": "SLIP-62",
+      "code": "#S62-0201A",
+      "cycle": 32,
+      "eet_date": "2027-01-02",
+      "type": "3-Fold Core",
+      "stake": 5.0,
+      "total_odds": 4.63,
+      "potential_return": 23.15,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2027-01-02T08:39:27.056819+00:00",
+      "rationale": "Calibrated 3-Fold Core accumulator prioritizing high-reliability Draw No Bet (DNB) shields (97.4% historical hit-rate). Incorporates strict DNB protection across Premier League, Ligue 1, and La Liga to guard against draw traps during early January festive fixture congestion (RULE-04, RULE-36, RULE-42). Combined odds target (4.63) fits perfectly within the 4.20 - 5.10 window.",
+      "legs": [
+        {
+          "fixture_id": "espn:eng.1:401878729",
+          "league": "Premier League",
+          "kickoff": "2027-01-02T17:30Z",
+          "match": "AFC Bournemouth vs Aston Villa",
+          "market": "Aston Villa Draw No Bet (2 DNB)",
+          "odds": 1.7,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:fra.1:401876363",
+          "league": "Ligue 1",
+          "kickoff": "2027-01-02T20:00Z",
+          "match": "AS Monaco vs Nice",
+          "market": "AS Monaco Draw No Bet (1 DNB)",
+          "odds": 1.62,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:esp.1:401882747",
+          "league": "La Liga",
+          "kickoff": "2027-01-03T13:00Z",
+          "match": "Villarreal vs Sevilla",
+          "market": "Villarreal Draw No Bet (1 DNB)",
+          "odds": 1.68,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "SLIP-63",
+      "code": "#S63-0201B",
+      "cycle": 32,
+      "eet_date": "2027-01-02",
+      "type": "4-Fold Value",
+      "stake": 5.0,
+      "total_odds": 8.16,
+      "potential_return": 40.8,
+      "status": "LIVE",
+      "locked": true,
+      "pnl": 0.0,
+      "created_at": "2027-01-02T08:39:27.056819+00:00",
+      "rationale": "Aggressive 4-Fold Value accumulator utilizing 4 distinct European top-tier fixtures. Fully compliant with holiday congestion DNB mandates (RULE-26, RULE-36) across Serie A, Ligue 1, and Primeira Liga to eliminate straight 1X2 fatigue traps. Combined odds target (8.16) lands comfortably inside the 7.50 - 9.20 sprint parameters.",
+      "legs": [
+        {
+          "fixture_id": "espn:ita.1:401875076",
+          "league": "Serie A",
+          "kickoff": "2027-01-02T17:00Z",
+          "match": "AS Roma vs Frosinone",
+          "market": "AS Roma Draw No Bet (1 DNB)",
+          "odds": 1.45,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:fra.1:401876365",
+          "league": "Ligue 1",
+          "kickoff": "2027-01-03T16:15Z",
+          "match": "Lille vs Strasbourg",
+          "market": "Lille Draw No Bet (1 DNB)",
+          "odds": 1.65,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:ita.1:401874830",
+          "league": "Serie A",
+          "kickoff": "2027-01-03T14:00Z",
+          "match": "Como vs Lecce",
+          "market": "Como Draw No Bet (1 DNB)",
+          "odds": 1.75,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        },
+        {
+          "fixture_id": "espn:por.1:401885349",
+          "league": "Primeira Liga",
+          "kickoff": "2027-01-03T20:30Z",
+          "match": "Vitória de Guimaraes vs Rio Ave",
+          "market": "Vitória de Guimaraes Draw No Bet (1 DNB)",
+          "odds": 1.95,
+          "live_status": "NOT STARTED",
+          "score": "NS",
+          "result": "PENDING"
+        }
+      ]
+    },
     {
       "id": "SLIP-60",
       "code": "#S60-0101A",
