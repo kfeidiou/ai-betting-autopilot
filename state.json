@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2027-01-02T17:28:11.973189+00:00",
+    "last_refresh": "2027-01-02T18:36:28.764454+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -160,8 +160,8 @@
           "match": "AFC Bournemouth vs Aston Villa",
           "market": "Aston Villa Draw No Bet (2 DNB)",
           "odds": 1.7,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "49'",
+          "score": "1-0",
           "result": "PENDING"
         },
         {
@@ -210,8 +210,8 @@
           "match": "AS Roma vs Frosinone",
           "market": "AS Roma Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "26'",
-          "score": "0-1",
+          "live_status": "76'",
+          "score": "2-1",
           "result": "PENDING"
         },
         {
@@ -332,8 +332,8 @@
           "match": "Real Sociedad vs Osasuna",
           "market": "Real Sociedad Draw No Bet (1 DNB)",
           "odds": 1.62,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "46'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
