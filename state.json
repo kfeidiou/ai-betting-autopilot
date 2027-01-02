@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2027-01-02T15:29:18.672740+00:00",
+    "last_refresh": "2027-01-02T16:31:19.030635+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -343,8 +343,8 @@
           "match": "Sunderland vs Hull City",
           "market": "Sunderland Draw No Bet (1 DNB)",
           "odds": 1.75,
-          "live_status": "28'",
-          "score": "0-0",
+          "live_status": "71'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {

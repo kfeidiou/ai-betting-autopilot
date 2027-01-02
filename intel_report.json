@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:38:35.253274+00:00",
+  "updated_at": "2027-01-02T16:31:14.766024+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,9 +11,21 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
+      "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+      "summary": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+      "published": "Sat, 02 Jan 2027 16:26:39 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Who shone on landmark day and who looked rusty? Brighton v Man Utd ratings",
+      "summary": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+      "published": "Sat, 02 Jan 2027 14:28:09 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Benitez appointed as Ipswich boss",
       "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
-      "published": "Sat, 02 Jan 2027 12:17:37 GMT"
+      "published": "Sat, 02 Jan 2027 12:48:39 GMT"
     },
     {
       "source": "BBC Sport",
@@ -35,27 +47,33 @@
     },
     {
       "source": "BBC Sport",
-      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
-      "published": "Sat, 02 Jan 2027 06:33:31 GMT"
+      "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
+      "summary": "Mauricio Pochettino believes Manchester United are \"moving in the right direction,\" despite suffering a 4-2 away defeat to Brighton in the Premier League.",
+      "published": "Sat, 02 Jan 2027 15:23:25 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "Leeds beat struggling Everton to jump into top four",
-      "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-      "published": "Fri, 01 Jan 2027 22:39:12 GMT"
+      "title": "35-year-old Gross ageing like 'good wine' - Hurzeler",
+      "summary": "Brighton manager Fabian Hurzeler likens 35-year-old midfielder Pascal Gross to \"fine wine,\" after another impressive showing in their win over Manchester United.",
+      "published": "Sat, 02 Jan 2027 15:02:49 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Ipswich reject Forest's bid for defender Davis",
-      "summary": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
-      "published": "Sat, 02 Jan 2027 11:11:40 GMT"
+      "source": "SkySports | News",
+      "title": "Brentford hit back to lead Palace LIVE!",
+      "summary": "",
+      "published": "Sat, 02 Jan 2027 13:30:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-      "published": "Fri, 01 Jan 2027 19:08:26 GMT"
+      "source": "SkySports | News",
+      "title": "Brighton win thriller with Man Utd to go second",
+      "summary": "Brighton won a 4-2 thriller with Man Utd to go second in the Premier League table and stall their visitors' recent revival under Mauricio Pochettino.",
+      "published": "Sat, 02 Jan 2027 14:15:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "Root quiet on No 3 spot - and says Brook not 'scared' of high pace",
+      "summary": "Joe Root declined to reveal who will bat at No 3 for England in the series-deciding third Test against South Africa in Cape Town, where spinner Liam Patterson-White is poised for a debut.",
+      "published": "Sat, 02 Jan 2027 13:30:00 GMT"
     },
     {
       "source": "SkySports | News",
@@ -65,57 +83,57 @@
     },
     {
       "source": "SkySports | News",
+      "title": "Man Utd latest: Poch stresses need for quality buys after Brighton loss",
+      "summary": "",
+      "published": "Sat, 02 Jan 2027 15:00:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
       "title": "Ipswich appoint Benitez as manager",
       "summary": "Ipswich have appointed Rafa Benitez as their new manager.",
       "published": "Sat, 02 Jan 2027 11:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Man Utd latest: Pochettino without 10 first-team players for Brighton game",
+      "title": "Scott starts for Bournemouth at Villa LIVE!",
       "summary": "",
-      "published": "Sat, 02 Jan 2027 11:30:00 GMT"
+      "published": "Sat, 02 Jan 2027 16:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Arsenal vs Ipswich LIVE! Have your say on Town's shock Benitez appointment...",
+      "title": "Odegaard makes breakthrough for Arsenal against Ipswich LIVE!",
       "summary": "",
       "published": "Wed, 11 Nov 2026 10:05:00 GMT"
     },
     {
-      "source": "SkySports | News",
-      "title": "Everton latest: O'Hara fears 'no encouraging signs' for Toffees",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 22:20:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Villa latest: Chelsea feel onus on Villa to sort Garnacho future amid Roma interest",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 22:00:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Ipswich latest: 'An honour' - Benitez on his shock Town appointment",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 14:27:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "India urged to give Sooryavanshi, 15, Test debut against Australia",
-      "summary": "India should give 15-year-old batting star Vaibhav Sooryavanshi a Test debut in the five-match series at home to Australia, says former Baggy Greens captain Greg Chappell.",
-      "published": "Sat, 02 Jan 2027 08:45:00 GMT"
+      "source": "Football | The Guardian",
+      "title": "Arsenal v Ipswich Town, Liverpool v Coventry City, and more: Premier League – live",
+      "summary": "<p>⚽️ Goals and updates from all of the 3pm GMT kick-offs<br />⚽️ <a href=\"https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job\">Benítez makes shock return after taking Ipswich job</a><br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live sco",
+      "published": "Sat, 02 Jan 2027 16:29:41 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Brighton v Manchester United: Premier League – live",
-      "summary": "<p>⚽ Premier League updates from the 12.30pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www.instagram.com/guardian_sport/\">Follow us on Instagram</a> | <a href=\"mailto:barry.gle",
-      "published": "Sat, 02 Jan 2027 12:14:44 GMT"
+      "title": "Brighton put brakes on Manchester United revival with thrilling 4-2 victory",
+      "summary": "<p>Manchester United have no cure for their travel sickness. They continue to labour under the worst away record in the Premier League. They remain the only team without a win on the road. And the first thing to say about this latest setback was that it was wholly inevitable. Even after Bryan Mbeumo equalised for 2-2 i",
+      "published": "Sat, 02 Jan 2027 14:43:07 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
-      "summary": "<p>⚽ Seven Premier League games in store, 12.30pm GMT start<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Today’s games</a> | <a href=\"https://www.theguardian.com/football/tables\">Latest tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golde",
-      "published": "Sat, 02 Jan 2027 12:14:39 GMT"
+      "title": "Bournemouth v Aston Villa: Premier League – live",
+      "summary": "<ul><li><p>Premier League news from the 5.30pm GMT kick-off</p></li><li><p><a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www.instagram.com/guardian_sport/\">Follow us on Instagram</a> | <a href=\"mailto",
+      "published": "Sat, 02 Jan 2027 16:25:54 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
+      "summary": "<ul><li><p>Spaniard takes over from O’Neil with team bottom</p></li><li><p>66-year-old agrees deal at Portman Road until 2029</p></li></ul><p>Ipswich Town have confirmed the appointment of Rafael Benítez as their manager. The former Liverpool, Chelsea and Newcastle manager takes over the Premier League’s bottom club af",
+      "published": "Sat, 02 Jan 2027 11:16:33 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Harrison Neal apologises after Fleetwood sacking for ‘discriminatory behaviour’",
+      "summary": "<ul><li><p>Player joined Cheltenham day after New Year’s Eve sack</p></li><li><p>Midfielder says: ‘I made a serious and stupid error’</p></li></ul><p>Harrison Neal has issued an apology after being dismissed by Fleetwood Town for an incident of “discriminatory behaviour” towards a teammate, in a statement released afte",
+      "published": "Sat, 02 Jan 2027 15:31:46 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -134,110 +152,15 @@
       "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
       "summary": "<p>The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard work</p><p><em>The <a href=\"https://www.theguardian.com/football/guardian-footballer-of-the-year\">Guardian Footballer of the Year</a> is an award given to a player who has done something remarkable, whe",
       "published": "Fri, 01 Jan 2027 12:00:18 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-      "summary": "<p>Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic. This time 12 months ago, surviving relegation was the target for Daniel Farke’s side but now the goals are much loftier, and much more exciting.</p><p>The glamour of European football u",
-      "published": "Fri, 01 Jan 2027 23:20:45 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
-      "summary": "<p>South African club ‘deeply saddened’ after player dies of head injury sustained on 19 December</p><p>The Brazilian forward Arthur Sales has died at the age of 24 after sustaining a head injury in training with his South African club Mamelodi Sundowns.</p><p>Sales, who previously played in Brazil, Belgium and Portuga",
-      "published": "Fri, 01 Jan 2027 16:51:59 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
-      "summary": "<ul><li><p>Manchester City to decide on Donnarumma on Saturday</p></li><li><p>Arsenal manager says midfielder can ‘raise temperature’</p></li></ul> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea\">Continue rea",
-      "published": "Fri, 01 Jan 2027 22:30:46 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401879185",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home": "Arsenal",
-      "away": "Ipswich Town",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401879184",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home": "Brentford",
-      "away": "Crystal Palace",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401879181",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home": "Liverpool",
-      "away": "Coventry City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401879179",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home": "Nottingham Forest",
-      "away": "Fulham",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:eng.1:401879178",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home": "Sunderland",
-      "away": "Hull City",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401878729",
       "league": "Premier League",
       "kickoff_utc": "2027-01-02T17:30Z",
       "home": "AFC Bournemouth",
       "away": "Aston Villa",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.1:401882750",
-      "league": "La Liga",
-      "kickoff_utc": "2027-01-02T13:00Z",
-      "home": "Rayo Vallecano",
-      "away": "Atlético Madrid",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.1:401882753",
-      "league": "La Liga",
-      "kickoff_utc": "2027-01-02T15:15Z",
-      "home": "Levante",
-      "away": "Valencia",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
@@ -266,28 +189,6 @@
       "away_score": 0
     },
     {
-      "fixture_id": "espn:esp.2:401883077",
-      "league": "La Liga 2",
-      "kickoff_utc": "2027-01-02T13:00Z",
-      "home": "Eibar",
-      "away": "Real Sociedad II",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:esp.2:401883075",
-      "league": "La Liga 2",
-      "kickoff_utc": "2027-01-02T15:15Z",
-      "home": "Girona",
-      "away": "CD Sabadell",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:esp.2:401882284",
       "league": "La Liga 2",
       "kickoff_utc": "2027-01-02T17:30Z",
@@ -310,28 +211,6 @@
       "away_score": 0
     },
     {
-      "fixture_id": "espn:ita.1:401875014",
-      "league": "Serie A",
-      "kickoff_utc": "2027-01-02T14:00Z",
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:ita.1:401875042",
-      "league": "Serie A",
-      "kickoff_utc": "2027-01-02T14:00Z",
-      "home": "Torino",
-      "away": "Venezia",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:ita.1:401875076",
       "league": "Serie A",
       "kickoff_utc": "2027-01-02T17:00Z",
@@ -348,17 +227,6 @@
       "kickoff_utc": "2027-01-02T19:45Z",
       "home": "Monza",
       "away": "AC Milan",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:fra.1:401876367",
-      "league": "Ligue 1",
-      "kickoff_utc": "2027-01-02T16:00Z",
-      "home": "Brest",
-      "away": "Marseille",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
@@ -414,39 +282,6 @@
       "kickoff_utc": "2027-01-02T20:30Z",
       "home": "Sporting CP",
       "away": "Santa Clara",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878289",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home": "Falkirk",
-      "away": "Hibernian",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878288",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home": "Heart of Midlothian",
-      "away": "Kilmarnock",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878287",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home": "Motherwell",
-      "away": "St Johnstone",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
