@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:39:27.057910+00:00",
+  "updated_at": "2027-01-02T12:38:35.253274+00:00",
   "schedule": "Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)",
   "sources_monitored": [
     "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -11,15 +11,15 @@
   "news_headlines": [
     {
       "source": "BBC Sport",
-      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-      "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-      "published": "Fri, 01 Jan 2027 23:51:39 GMT"
+      "title": "Benitez appointed as Ipswich boss",
+      "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+      "published": "Sat, 02 Jan 2027 12:17:37 GMT"
     },
     {
       "source": "BBC Sport",
-      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
-      "published": "Sat, 02 Jan 2027 06:33:31 GMT"
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "published": "Fri, 01 Jan 2027 23:51:39 GMT"
     },
     {
       "source": "BBC Sport",
@@ -29,9 +29,27 @@
     },
     {
       "source": "BBC Sport",
+      "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+      "summary": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+      "published": "Sat, 02 Jan 2027 09:26:07 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "published": "Sat, 02 Jan 2027 06:33:31 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Leeds beat struggling Everton to jump into top four",
       "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
       "published": "Fri, 01 Jan 2027 22:39:12 GMT"
+    },
+    {
+      "source": "BBC Sport",
+      "title": "Ipswich reject Forest's bid for defender Davis",
+      "summary": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
+      "published": "Sat, 02 Jan 2027 11:11:40 GMT"
     },
     {
       "source": "BBC Sport",
@@ -40,76 +58,64 @@
       "published": "Fri, 01 Jan 2027 19:08:26 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-      "published": "Fri, 01 Jan 2027 15:44:39 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
-      "published": "Fri, 01 Jan 2027 23:17:56 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-      "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-      "published": "Fri, 01 Jan 2027 16:52:59 GMT"
+      "source": "SkySports | News",
+      "title": "Sutton: First time in recent memory I feel Rangers will beat Celtic",
+      "summary": "<em>Sky Sports&#8217;</em> Chris Sutton admits it is the first time in recent years that he believes Rangers will beat Celtic &#8211; and feels striker Camilo Duran would be the only Hoops player to make it into a combined XI.",
+      "published": "Sat, 02 Jan 2027 12:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Raducanu makes winning return as GB sweep France at United Cup",
-      "summary": "An \"incredibly happy\" Emma Raducanu won her return match after nearly seven months out before Arthur Fery inflicted a 6-0 6-0 rout on his opponent in a flawless start for Great Britain at the United Cup.",
-      "published": "Sat, 02 Jan 2027 07:15:00 GMT"
+      "title": "Ipswich appoint Benitez as manager",
+      "summary": "Ipswich have appointed Rafa Benitez as their new manager.",
+      "published": "Sat, 02 Jan 2027 11:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "'Shot of the tournament!' - Raducanu's brilliance gets Team GB on their feet!",
-      "summary": "Emma Raducanu produced a brilliant forehand winner during her win over Diane Parry at the United Cup in Sydney.",
-      "published": "Sat, 02 Jan 2027 07:50:00 GMT"
+      "title": "Man Utd latest: Pochettino without 10 first-team players for Brighton game",
+      "summary": "",
+      "published": "Sat, 02 Jan 2027 11:30:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Littler eyes 'revenge' over Humphries in semi-final showdown",
-      "summary": "Luke Littler wants \"revenge\" over Luke Humphries when the pair meet in Saturday's semi-finals at the World Darts Championship.",
-      "published": "Sat, 02 Jan 2027 07:05:00 GMT"
+      "title": "Arsenal vs Ipswich LIVE! Have your say on Town's shock Benitez appointment...",
+      "summary": "",
+      "published": "Wed, 11 Nov 2026 10:05:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Littler reveals doubts over Premier League Darts participation",
-      "summary": "Luke Littler is considering joining Gerwyn Price in pulling out of competing in this year's Premier League.",
-      "published": "Fri, 01 Jan 2027 23:11:00 GMT"
+      "title": "Everton latest: O'Hara fears 'no encouraging signs' for Toffees",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 22:20:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
-      "summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
-      "published": "Fri, 01 Jan 2027 22:30:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
-      "summary": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
-      "published": "Fri, 01 Jan 2027 22:17:00 GMT"
-    },
-    {
-      "source": "SkySports | News",
-      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
-      "summary": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+      "title": "Villa latest: Chelsea feel onus on Villa to sort Garnacho future amid Roma interest",
+      "summary": "",
       "published": "Fri, 01 Jan 2027 22:00:00 GMT"
     },
     {
       "source": "SkySports | News",
-      "title": "Teenager Knight scores four as Gloucester rout Bristol after snow delay",
-      "summary": "Gloucester wing Will Knight had a night to remember with four tries as his side convincingly won a West Country derby against Bristol in front of a sold-out crowd at Kingsholm.",
-      "published": "Fri, 01 Jan 2027 15:35:00 GMT"
+      "title": "Ipswich latest: 'An honour' - Benitez on his shock Town appointment",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 14:27:00 GMT"
+    },
+    {
+      "source": "SkySports | News",
+      "title": "India urged to give Sooryavanshi, 15, Test debut against Australia",
+      "summary": "India should give 15-year-old batting star Vaibhav Sooryavanshi a Test debut in the five-match series at home to Australia, says former Baggy Greens captain Greg Chappell.",
+      "published": "Sat, 02 Jan 2027 08:45:00 GMT"
     },
     {
       "source": "Football | The Guardian",
-      "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+      "title": "Brighton v Manchester United: Premier League – live",
+      "summary": "<p>⚽ Premier League updates from the 12.30pm GMT kick-off<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www.instagram.com/guardian_sport/\">Follow us on Instagram</a> | <a href=\"mailto:barry.gle",
+      "published": "Sat, 02 Jan 2027 12:14:44 GMT"
+    },
+    {
+      "source": "Football | The Guardian",
+      "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
       "summary": "<p>⚽ Seven Premier League games in store, 12.30pm GMT start<br />⚽ <a href=\"https://www.theguardian.com/football/live\">Today’s games</a> | <a href=\"https://www.theguardian.com/football/tables\">Latest tables</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golde",
-      "published": "Sat, 02 Jan 2027 08:25:07 GMT"
+      "published": "Sat, 02 Jan 2027 12:14:39 GMT"
     },
     {
       "source": "Football | The Guardian",
@@ -146,26 +152,9 @@
       "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
       "summary": "<ul><li><p>Manchester City to decide on Donnarumma on Saturday</p></li><li><p>Arsenal manager says midfielder can ‘raise temperature’</p></li></ul> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea\">Continue rea",
       "published": "Fri, 01 Jan 2027 22:30:46 GMT"
-    },
-    {
-      "source": "Football | The Guardian",
-      "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
-      "summary": "<p>The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Outside, a colourful pop-art poster depicts Aaron Ramsey as a superhero, red cape soaring through the air. Leaning into the West Country thing, the estab",
-      "published": "Fri, 01 Jan 2027 17:10:35 GMT"
     }
   ],
   "verified_fixtures": [
-    {
-      "fixture_id": "espn:eng.1:401878728",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-02T12:30Z",
-      "home": "Brighton & Hove Albion",
-      "away": "Manchester United",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
     {
       "fixture_id": "espn:eng.1:401879185",
       "league": "Premier League",
@@ -321,17 +310,6 @@
       "away_score": 0
     },
     {
-      "fixture_id": "espn:ita.1:401875057",
-      "league": "Serie A",
-      "kickoff_utc": "2027-01-02T11:30Z",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "fixture_id": "espn:ita.1:401875014",
       "league": "Serie A",
       "kickoff_utc": "2027-01-02T14:00Z",
@@ -436,17 +414,6 @@
       "kickoff_utc": "2027-01-02T20:30Z",
       "home": "Sporting CP",
       "away": "Santa Clara",
-      "state": "pre",
-      "detail": "Scheduled",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "fixture_id": "espn:sco.1:401878290",
-      "league": "Scottish Premiership",
-      "kickoff_utc": "2027-01-02T12:30Z",
-      "home": "Dundee",
-      "away": "Dundee United",
       "state": "pre",
       "detail": "Scheduled",
       "home_score": 0,
