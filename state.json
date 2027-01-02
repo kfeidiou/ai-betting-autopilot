@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_refresh": "2027-01-02T16:31:19.030635+00:00",
+    "last_refresh": "2027-01-02T17:28:11.973189+00:00",
     "timezone": "Europe/Nicosia (EET)",
     "starting_bankroll": 100.0,
     "target_bankroll": 500.0,
@@ -210,8 +210,8 @@
           "match": "AS Roma vs Frosinone",
           "market": "AS Roma Draw No Bet (1 DNB)",
           "odds": 1.45,
-          "live_status": "Scheduled",
-          "score": "NS",
+          "live_status": "26'",
+          "score": "0-1",
           "result": "PENDING"
         },
         {
@@ -343,9 +343,9 @@
           "match": "Sunderland vs Hull City",
           "market": "Sunderland Draw No Bet (1 DNB)",
           "odds": 1.75,
-          "live_status": "71'",
+          "live_status": "FT",
           "score": "0-1",
-          "result": "PENDING"
+          "result": "WON"
         },
         {
           "fixture_id": "espn:fra.1:401876364",
